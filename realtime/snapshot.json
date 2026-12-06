@@ -3,13 +3,13 @@
   "format_version": 1,
   "meta": {
     "counts": {
-      "estimaciones": 536,
+      "estimaciones": 291,
       "failed": 0,
-      "ok": 432,
-      "requested": 432,
+      "ok": 245,
+      "requested": 245,
       "skipped_no_realtime_id": 77,
-      "skipped_no_scheduled_service": 647,
-      "stops_with_estimations": 273
+      "skipped_no_scheduled_service": 834,
+      "stops_with_estimations": 146
     },
     "description": "Vitrasa realtime snapshot: next-arrival estimations for every queried stop. Git-scraped: one commit per run.",
     "encoding": "ISO-8859-1",
@@ -57,14 +57,7 @@
   },
   "stops": {
     "0010061": {
-      "e": [
-        [
-          9,
-          "Estrada da Balsa, 3",
-          "17",
-          4540
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.185277472,
         "lon": -8.741558953,
@@ -75,16 +68,16 @@
     "001010": {
       "e": [
         [
-          23,
+          13,
           "SAMIL por T. ALONSO",
           "15C",
-          7281
+          4963
         ],
         [
-          59,
+          44,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          18914
+          14157
         ]
       ],
       "p": {
@@ -97,16 +90,16 @@
     "001020": {
       "e": [
         [
-          23,
+          14,
           "SAMIL por T. ALONSO",
           "15C",
-          7428
+          5369
         ],
         [
-          59,
+          44,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          19122
+          14364
         ]
       ],
       "p": {
@@ -119,16 +112,16 @@
     "001040": {
       "e": [
         [
-          19,
+          11,
           "SAMIL por T. ALONSO",
           "15C",
-          6071
+          4093
         ],
         [
-          57,
+          42,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          17875
+          13111
         ]
       ],
       "p": {
@@ -141,16 +134,16 @@
     "001060": {
       "e": [
         [
-          21,
+          11,
           "SAMIL por T. ALONSO",
           "15C",
-          6566
+          4302
         ],
         [
-          58,
+          43,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          18266
+          13504
         ]
       ],
       "p": {
@@ -163,16 +156,16 @@
     "001070": {
       "e": [
         [
-          22,
+          12,
           "SAMIL por T. ALONSO",
           "15C",
-          6978
+          4718
         ],
         [
-          58,
+          43,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          18676
+          13916
         ]
       ],
       "p": {
@@ -183,14 +176,7 @@
       }
     },
     "001150": {
-      "e": [
-        [
-          8,
-          "Praza de América, 1",
-          "C1",
-          2248
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.237384264,
         "lon": -8.729603006,
@@ -199,14 +185,7 @@
       }
     },
     "001220": {
-      "e": [
-        [
-          7,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          1704
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.247097055,
         "lon": -8.693109251,
@@ -217,16 +196,16 @@
     "001230": {
       "e": [
         [
-          35,
+          20,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          10009
+          5265
         ],
         [
-          113,
+          98,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          31984
+          27714
         ]
       ],
       "p": {
@@ -236,53 +215,37 @@
         "sv": 1230
       }
     },
-    "001240": {
-      "e": [
-        [
-          5,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          1309
-        ]
-      ],
-      "p": {
-        "lat": 42.249128205,
-        "lon": -8.69514773,
-        "n": "Avda. de Buenos Aires  8",
-        "sv": 1240
-      }
-    },
     "001250": {
       "e": [
         [
-          16,
+          2,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          3657
+          572
         ],
         [
-          24,
+          11,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          9512
+          3173
         ],
         [
-          26,
+          14,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          8993
+          4107
         ],
         [
-          29,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          6887
-        ],
-        [
-          30,
+          16,
           "Rúa das Teixugueiras, 38",
           "5B",
-          6348
+          4306
+        ],
+        [
+          17,
+          "Rúa do Porriño (fronte 9)",
+          "4C",
+          3739
         ]
       ],
       "p": {
@@ -295,16 +258,10 @@
     "001260": {
       "e": [
         [
-          6,
+          68,
           "URZAIZ - T.VIGO",
           "N1",
-          1911
-        ],
-        [
-          83,
-          "URZAIZ - T.VIGO",
-          "N1",
-          24300
+          19930
         ]
       ],
       "p": {
@@ -317,34 +274,34 @@
     "001270": {
       "e": [
         [
-          16,
+          2,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          3839
+          621
         ],
         [
-          24,
+          12,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          8981
+          3385
         ],
         [
-          26,
+          13,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          9186
+          3705
         ],
         [
-          30,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          6910
-        ],
-        [
-          30,
+          15,
           "Rúa das Teixugueiras, 38",
           "5B",
-          7123
+          4689
+        ],
+        [
+          16,
+          "Rúa do Porriño (fronte 9)",
+          "4C",
+          4019
         ]
       ],
       "p": {
@@ -357,16 +314,10 @@
     "001280": {
       "e": [
         [
-          4,
+          66,
           "URZAIZ - T.VIGO",
           "N1",
-          1350
-        ],
-        [
-          81,
-          "URZAIZ - T.VIGO",
-          "N1",
-          23788
+          19422
         ]
       ],
       "p": {
@@ -379,34 +330,34 @@
     "001290": {
       "e": [
         [
-          17,
+          3,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          4172
+          829
         ],
         [
-          26,
+          13,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          9939
+          3684
         ],
         [
-          28,
+          14,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          9741
+          4001
         ],
         [
-          31,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          7392
-        ],
-        [
-          32,
+          16,
           "Rúa das Teixugueiras, 38",
           "5B",
-          7278
+          5130
+        ],
+        [
+          17,
+          "Rúa do Porriño (fronte 9)",
+          "4C",
+          4315
         ]
       ],
       "p": {
@@ -419,34 +370,34 @@
     "001300": {
       "e": [
         [
-          19,
+          6,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          4641
+          1520
         ],
         [
-          28,
+          14,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          10778
+          3944
         ],
         [
-          30,
+          16,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          10249
+          4807
         ],
         [
-          33,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          7857
-        ],
-        [
-          33,
+          18,
           "Rúa das Teixugueiras, 38",
           "5B",
-          7742
+          5792
+        ],
+        [
+          20,
+          "Rúa do Porriño (fronte 9)",
+          "4C",
+          4931
         ]
       ],
       "p": {
@@ -459,16 +410,10 @@
     "001310": {
       "e": [
         [
-          3,
+          66,
           "URZAIZ - T.VIGO",
           "N1",
-          1155
-        ],
-        [
-          80,
-          "URZAIZ - T.VIGO",
-          "N1",
-          23505
+          19395
         ]
       ],
       "p": {
@@ -481,16 +426,10 @@
     "001320": {
       "e": [
         [
-          1,
+          64,
           "URZAIZ - T.VIGO",
           "N1",
-          569
-        ],
-        [
-          78,
-          "URZAIZ - T.VIGO",
-          "N1",
-          23026
+          18673
         ]
       ],
       "p": {
@@ -503,10 +442,10 @@
     "001350": {
       "e": [
         [
-          15,
+          3,
           "RETIRA EN PORTANET",
           "7",
-          8657
+          1472
         ]
       ],
       "p": {
@@ -519,10 +458,10 @@
     "001360": {
       "e": [
         [
-          19,
+          6,
           "REMATA EN PORTANET",
           "12B",
-          5415
+          1888
         ]
       ],
       "p": {
@@ -535,10 +474,10 @@
     "001380": {
       "e": [
         [
-          15,
+          3,
           "RETIRA EN PORTANET",
           "7",
-          8364
+          2091
         ]
       ],
       "p": {
@@ -551,10 +490,10 @@
     "001390": {
       "e": [
         [
-          23,
+          11,
           "REMATA EN PORTANET",
           "12B",
-          7181
+          3190
         ]
       ],
       "p": {
@@ -564,49 +503,8 @@
         "sv": 1390
       }
     },
-    "001400": {
-      "e": [],
-      "p": {
-        "lat": 42.210706683,
-        "lon": -8.732237372,
-        "n": "Avda. de Castrelos  202",
-        "sv": 1400
-      }
-    },
-    "0014105": {
-      "e": [
-        [
-          1,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          672
-        ]
-      ],
-      "p": {
-        "lat": 42.167237978,
-        "lon": -8.681135704,
-        "n": "Ciencias Xurídicas (CUVI)",
-        "sv": 14105
-      }
-    },
-    "0014112": {
-      "e": [],
-      "p": {
-        "lat": 42.204047198,
-        "lon": -8.684697288,
-        "n": "Estrada de Bembrive (Alameda)",
-        "sv": 14112
-      }
-    },
     "0014122": {
-      "e": [
-        [
-          5,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          1363
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.231584097,
         "lon": -8.706968521,
@@ -614,22 +512,13 @@
         "sv": 14122
       }
     },
-    "0014124": {
-      "e": [],
-      "p": {
-        "lat": 42.226569499,
-        "lon": -8.752773946,
-        "n": "Rúa de Eduardo Cabello (fronte Igrexa)",
-        "sv": 14124
-      }
-    },
     "0014125": {
       "e": [
         [
-          30,
+          18,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          10506
+          5429
         ]
       ],
       "p": {
@@ -642,16 +531,16 @@
     "0014126": {
       "e": [
         [
-          32,
+          17,
           "URZAIZ - T.VIGO",
           "N1",
-          9041
+          4469
         ],
         [
-          108,
+          93,
           "URZAIZ - T.VIGO",
           "N1",
-          31009
+          26806
         ]
       ],
       "p": {
@@ -664,10 +553,10 @@
     "0014127": {
       "e": [
         [
-          36,
+          21,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          10167
+          5483
         ]
       ],
       "p": {
@@ -680,16 +569,10 @@
     "0014128": {
       "e": [
         [
-          10,
+          25,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          3217
-        ],
-        [
-          40,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          10874
+          6624
         ]
       ],
       "p": {
@@ -700,14 +583,7 @@
       }
     },
     "0014131": {
-      "e": [
-        [
-          11,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          3778
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.221948768,
         "lon": -8.753171211,
@@ -715,38 +591,13 @@
         "sv": 14131
       }
     },
-    "0014132": {
-      "e": [
-        [
-          4,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          1019
-        ]
-      ],
-      "p": {
-        "lat": 42.249307631,
-        "lon": -8.696542008,
-        "n": "Rúa de Sanjurjo Badía  252",
-        "sv": 14132
-      }
-    },
-    "0014134": {
-      "e": [],
-      "p": {
-        "lat": 42.253208793,
-        "lon": -8.686995591,
-        "n": "Avda. de Galicia  182",
-        "sv": 14134
-      }
-    },
     "0014135": {
       "e": [
         [
-          20,
+          2,
           "Praza de América, 1",
           "C1",
-          4943
+          483
         ]
       ],
       "p": {
@@ -756,48 +607,8 @@
         "sv": 14135
       }
     },
-    "0014136": {
-      "e": [],
-      "p": {
-        "lat": 42.250484372,
-        "lon": -8.694878804,
-        "n": "Avda. de Galicia  18",
-        "sv": 14136
-      }
-    },
-    "0014138": {
-      "e": [],
-      "p": {
-        "lat": 42.216459201,
-        "lon": -8.678591709,
-        "n": "Estrada de Madrid (Campo de Fútbol)",
-        "sv": 14138
-      }
-    },
-    "0014140": {
-      "e": [],
-      "p": {
-        "lat": 42.228210877,
-        "lon": -8.699999354,
-        "n": "Avda. de E. Martínez Garrido  30",
-        "sv": 14140
-      }
-    },
     "0014141": {
-      "e": [
-        [
-          5,
-          "Estrada de Camposancos, 214",
-          "11",
-          1953
-        ],
-        [
-          10,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          4267
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.231379202,
         "lon": -8.699876213,
@@ -817,28 +628,16 @@
     "0014162": {
       "e": [
         [
-          8,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          2564
-        ],
-        [
-          14,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          3886
-        ],
-        [
-          35,
+          15,
           "Estrada de Camposancos, 214",
           "11",
-          9080
+          4421
         ],
         [
-          39,
+          24,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          10195
+          6291
         ]
       ],
       "p": {
@@ -852,21 +651,15 @@
       "e": [
         [
           9,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          2985
-        ],
-        [
-          18,
           "SAMIL por T. ALONSO",
           "15C",
-          5101
+          3129
         ],
         [
-          55,
+          41,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          16800
+          12310
         ]
       ],
       "p": {
@@ -879,22 +672,16 @@
     "0014166": {
       "e": [
         [
-          10,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          2451
-        ],
-        [
-          14,
+          4,
           "REMATA EN PORTANET",
           "12B",
-          4076
+          1068
         ],
         [
-          24,
+          10,
           "Rúa do Porriño (fronte 9)",
           "4C",
-          5387
+          2418
         ]
       ],
       "p": {
@@ -907,16 +694,10 @@
     "0014168": {
       "e": [
         [
-          9,
+          71,
           "URZAIZ - T.VIGO",
           "N1",
-          2810
-        ],
-        [
-          86,
-          "URZAIZ - T.VIGO",
-          "N1",
-          25150
+          20845
         ]
       ],
       "p": {
@@ -929,28 +710,22 @@
     "0014169": {
       "e": [
         [
-          12,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          2808
-        ],
-        [
-          16,
+          6,
           "REMATA EN PORTANET",
           "12B",
-          4527
+          1688
         ],
         [
-          22,
+          8,
           "Praza de América, 1",
           "C1",
-          5684
+          1786
         ],
         [
-          26,
+          13,
           "Rúa do Porriño (fronte 9)",
           "4C",
-          5831
+          3116
         ]
       ],
       "p": {
@@ -963,10 +738,10 @@
     "0014170": {
       "e": [
         [
-          24,
+          14,
           "SAMIL por T. ALONSO",
           "15C",
-          8084
+          5752
         ]
       ],
       "p": {
@@ -977,14 +752,7 @@
       }
     },
     "0014173": {
-      "e": [
-        [
-          5,
-          "Praza de América, 1",
-          "C1",
-          1658
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.235900754,
         "lon": -8.731391435,
@@ -993,14 +761,7 @@
       }
     },
     "0014180": {
-      "e": [
-        [
-          0,
-          "GREGORIO ESPINO por URZÁIZ",
-          "4C",
-          108
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.224749197,
         "lon": -8.707320585,
@@ -1009,14 +770,7 @@
       }
     },
     "0014182": {
-      "e": [
-        [
-          10,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          7494
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.211618245,
         "lon": -8.72147159,
@@ -1024,22 +778,13 @@
         "sv": 14182
       }
     },
-    "0014189": {
-      "e": [],
-      "p": {
-        "lat": 42.226081487,
-        "lon": -8.654133203,
-        "n": "Rúa Molais  84",
-        "sv": 14189
-      }
-    },
     "001420": {
       "e": [
         [
-          13,
+          1,
           "RETIRA EN PORTANET",
           "7",
-          7561
+          578
         ]
       ],
       "p": {
@@ -1049,64 +794,43 @@
         "sv": 1420
       }
     },
-    "0014203": {
-      "e": [],
-      "p": {
-        "lat": 42.226524401,
-        "lon": -8.661251786,
-        "n": "Avda. do Tranvía S/N (despois Camiño Lugar)",
-        "sv": 14203
-      }
-    },
     "0014223": {
       "e": [
         [
-          1,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          474
-        ],
-        [
           3,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          896
-        ],
-        [
-          11,
           "SAMIL por T. ALONSO",
           "15C",
-          2845
+          820
         ],
         [
-          22,
+          4,
           "Estrada de Camposancos, 214",
           "11",
-          5800
+          1223
         ],
         [
-          23,
+          9,
           "Rúa das Teixugueiras, 38",
           "5B",
-          3876
+          2143
         ],
         [
-          27,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          11845
-        ],
-        [
-          28,
+          12,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          6852
+          2789
         ],
         [
-          49,
+          18,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          6711
+        ],
+        [
+          35,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          14531
+          10025
         ]
       ],
       "p": {
@@ -1119,52 +843,40 @@
     "0014224": {
       "e": [
         [
-          2,
-          "Avda. de Ricardo Mella, 518",
+          4,
+          "Estrada de Camposancos, 214",
           "11",
-          751
+          1352
         ],
         [
           4,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          1161
+          "SAMIL por T. ALONSO",
+          "15C",
+          1170
+        ],
+        [
+          9,
+          "Rúa das Teixugueiras, 38",
+          "5B",
+          2463
         ],
         [
           12,
-          "SAMIL por T. ALONSO",
-          "15C",
-          3114
-        ],
-        [
-          23,
-          "Estrada de Camposancos, 214",
-          "11",
-          6077
-        ],
-        [
-          24,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          4270
-        ],
-        [
-          28,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          6905
+          2878
         ],
         [
-          28,
+          18,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          12097
+          6702
         ],
         [
-          50,
+          35,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          14795
+          10092
         ]
       ],
       "p": {
@@ -1177,64 +889,40 @@
     "0014225": {
       "e": [
         [
-          1,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          215
-        ],
-        [
-          1,
-          "Avda. do Fragoso, 86",
-          "A",
-          206
-        ],
-        [
-          6,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          1573
-        ],
-        [
-          6,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          1754
-        ],
-        [
-          15,
-          "SAMIL por T. ALONSO",
-          "15C",
-          3895
-        ],
-        [
-          26,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          5065
-        ],
-        [
-          27,
+          5,
           "Estrada de Camposancos, 214",
           "11",
-          7278
+          1645
         ],
         [
-          30,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          13209
+          5,
+          "SAMIL por T. ALONSO",
+          "15C",
+          1465
         ],
         [
-          33,
+          10,
+          "Rúa das Teixugueiras, 38",
+          "5B",
+          2889
+        ],
+        [
+          13,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          7958
+          3154
         ],
         [
-          52,
+          19,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          7119
+        ],
+        [
+          36,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          15647
+          10383
         ]
       ],
       "p": {
@@ -1247,52 +935,40 @@
     "0014226": {
       "e": [
         [
-          4,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          1289
+          5,
+          "SAMIL por T. ALONSO",
+          "15C",
+          1569
         ],
         [
-          5,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          1690
+          6,
+          "Estrada de Camposancos, 214",
+          "11",
+          1920
+        ],
+        [
+          11,
+          "Rúa das Teixugueiras, 38",
+          "5B",
+          3133
         ],
         [
           14,
-          "SAMIL por T. ALONSO",
-          "15C",
-          3646
-        ],
-        [
-          25,
-          "Estrada de Camposancos, 214",
-          "11",
-          6615
-        ],
-        [
-          25,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          4932
-        ],
-        [
-          29,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          12640
-        ],
-        [
-          30,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          7533
+          3397
         ],
         [
-          51,
+          19,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          7239
+        ],
+        [
+          37,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          15330
+          10625
         ]
       ],
       "p": {
@@ -1305,64 +981,40 @@
     "0014227": {
       "e": [
         [
-          1,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          328
-        ],
-        [
-          1,
-          "Avda. do Fragoso, 86",
-          "A",
-          223
-        ],
-        [
-          6,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          1687
-        ],
-        [
           7,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          2082
-        ],
-        [
-          15,
           "SAMIL por T. ALONSO",
           "15C",
-          4023
+          2020
         ],
         [
-          26,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          5115
-        ],
-        [
-          27,
+          8,
           "Estrada de Camposancos, 214",
           "11",
-          6997
+          2513
         ],
         [
-          30,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          13058
+          12,
+          "Rúa das Teixugueiras, 38",
+          "5B",
+          3440
         ],
         [
-          32,
+          16,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          7912
+          3934
         ],
         [
-          52,
+          21,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          8038
+        ],
+        [
+          38,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          15714
+          11213
         ]
       ],
       "p": {
@@ -1372,22 +1024,13 @@
         "sv": 14227
       }
     },
-    "0014228": {
-      "e": [],
-      "p": {
-        "lat": 42.221696342,
-        "lon": -8.632840997,
-        "n": "Avda. de Peinador  100",
-        "sv": 14228
-      }
-    },
     "0014245": {
       "e": [
         [
-          44,
+          29,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          12713
+          7955
         ]
       ],
       "p": {
@@ -1398,14 +1041,7 @@
       }
     },
     "0014250": {
-      "e": [
-        [
-          6,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          3483
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.234914814,
         "lon": -8.658983411,
@@ -1416,28 +1052,16 @@
     "0014264": {
       "e": [
         [
-          7,
-          "REMATA EN PORTANET",
-          "12B",
-          2118
-        ],
-        [
-          14,
-          "Praza de América, 1",
-          "C1",
-          3705
-        ],
-        [
-          22,
+          8,
           "URZAIZ - T.VIGO",
           "N1",
-          6618
+          2213
         ],
         [
-          98,
+          84,
           "URZAIZ - T.VIGO",
           "N1",
-          28643
+          24554
         ]
       ],
       "p": {
@@ -1450,16 +1074,16 @@
     "0014267": {
       "e": [
         [
-          21,
+          11,
           "SAMIL por T. ALONSO",
           "15C",
-          6430
+          4245
         ],
         [
-          57,
+          42,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          17971
+          13276
         ]
       ],
       "p": {
@@ -1470,14 +1094,7 @@
       }
     },
     "0014270": {
-      "e": [
-        [
-          14,
-          "Estrada da Balsa, 3",
-          "17",
-          7195
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.196619218,
         "lon": -8.743240048,
@@ -1486,14 +1103,7 @@
       }
     },
     "0014271": {
-      "e": [
-        [
-          13,
-          "Estrada da Balsa, 3",
-          "17",
-          6966
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.196050474,
         "lon": -8.745105715,
@@ -1504,16 +1114,16 @@
     "0014299": {
       "e": [
         [
-          26,
+          17,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          9037
+          6893
         ],
         [
-          61,
+          47,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          20347
+          15901
         ]
       ],
       "p": {
@@ -1523,40 +1133,19 @@
         "sv": 14299
       }
     },
-    "001430": {
-      "e": [],
-      "p": {
-        "lat": 42.203408408,
-        "lon": -8.728817983,
-        "n": "Avda. de Castrelos  318",
-        "sv": 1430
-      }
-    },
     "0014300": {
       "e": [
         [
-          5,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          1511
-        ],
-        [
           11,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          2821
-        ],
-        [
-          31,
           "Estrada de Camposancos, 214",
           "11",
-          8004
+          3471
         ],
         [
-          36,
+          20,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          9123
+          5055
         ]
       ],
       "p": {
@@ -1566,37 +1155,13 @@
         "sv": 14300
       }
     },
-    "0014302": {
-      "e": [],
-      "p": {
-        "lat": 42.214542094,
-        "lon": -8.696431619,
-        "n": "Estrada Vella de Madrid  7",
-        "sv": 14302
-      }
-    },
-    "0014304": {
-      "e": [],
-      "p": {
-        "lat": 42.221313975,
-        "lon": -8.681944471,
-        "n": "Estrada Vella de Madrid  145",
-        "sv": 14304
-      }
-    },
     "0014331": {
       "e": [
         [
-          9,
+          70,
           "URZAIZ - T.VIGO",
           "N1",
-          2641
-        ],
-        [
-          85,
-          "URZAIZ - T.VIGO",
-          "N1",
-          24978
+          20670
         ]
       ],
       "p": {
@@ -1607,14 +1172,7 @@
       }
     },
     "0014333": {
-      "e": [
-        [
-          9,
-          "Praza de América, 1",
-          "C1",
-          2565
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.240189011,
         "lon": -8.726765331,
@@ -1625,10 +1183,10 @@
     "0014336": {
       "e": [
         [
-          31,
+          22,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          11422
+          9237
         ]
       ],
       "p": {
@@ -1647,24 +1205,8 @@
         "sv": 14337
       }
     },
-    "0014354": {
-      "e": [],
-      "p": {
-        "lat": 42.225911433,
-        "lon": -8.675526243,
-        "n": "Avda. de Ramón Nieto (fronte Igrexa)",
-        "sv": 14354
-      }
-    },
     "0014355": {
-      "e": [
-        [
-          5,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          2401
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.226638363,
         "lon": -8.676135104,
@@ -1675,22 +1217,22 @@
     "0014358": {
       "e": [
         [
-          13,
+          0,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          4635
+          191
         ],
         [
-          35,
+          20,
           "Rúa das Teixugueiras, 38",
           "5B",
-          8896
+          7167
         ],
         [
-          44,
+          29,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          12337
+          8104
         ]
       ],
       "p": {
@@ -1703,22 +1245,16 @@
     "0014359": {
       "e": [
         [
-          12,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          4181
-        ],
-        [
-          34,
+          19,
           "Rúa das Teixugueiras, 38",
           "5B",
-          8459
+          6709
         ],
         [
-          43,
+          28,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          11878
+          7974
         ]
       ],
       "p": {
@@ -1731,10 +1267,10 @@
     "0014361": {
       "e": [
         [
-          33,
+          20,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          11418
+          5938
         ]
       ],
       "p": {
@@ -1744,29 +1280,13 @@
         "sv": 14361
       }
     },
-    "0014381": {
-      "e": [
-        [
-          4,
-          "Estrada da Balsa, 3",
-          "17",
-          1936
-        ]
-      ],
-      "p": {
-        "lat": 42.195647685,
-        "lon": -8.728974153,
-        "n": "Rúa do Abade Juan de Bastos  6",
-        "sv": 14381
-      }
-    },
     "0014388": {
       "e": [
         [
-          34,
+          20,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          11655
+          6167
         ]
       ],
       "p": {
@@ -1779,22 +1299,16 @@
     "0014389": {
       "e": [
         [
-          13,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          4417
-        ],
-        [
-          34,
+          20,
           "Rúa das Teixugueiras, 38",
           "5B",
-          8688
+          6949
         ],
         [
-          43,
+          28,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          12118
+          7898
         ]
       ],
       "p": {
@@ -1813,31 +1327,13 @@
         "sv": 14393
       }
     },
-    "0014395": {
-      "e": [],
-      "p": {
-        "lat": 42.215601037,
-        "lon": -8.675477665,
-        "n": "Estrada de Madrid  217",
-        "sv": 14395
-      }
-    },
-    "0014396": {
-      "e": [],
-      "p": {
-        "lat": 42.239965365,
-        "lon": -8.708024282,
-        "n": "Avda. de García Barbón  106",
-        "sv": 14396
-      }
-    },
     "0014397": {
       "e": [
         [
-          41,
+          27,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          11890
+          7383
         ]
       ],
       "p": {
@@ -1850,16 +1346,16 @@
     "0014398": {
       "e": [
         [
-          18,
+          6,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          6865
+          1458
         ],
         [
-          20,
+          8,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          7192
+          2079
         ]
       ],
       "p": {
@@ -1872,10 +1368,10 @@
     "001440": {
       "e": [
         [
-          13,
+          0,
           "RETIRA EN PORTANET",
           "7",
-          7641
+          203
         ]
       ],
       "p": {
@@ -1885,60 +1381,8 @@
         "sv": 1440
       }
     },
-    "0014401": {
-      "e": [],
-      "p": {
-        "lat": 42.21072167,
-        "lon": -8.76212542,
-        "n": "Rúa de San Paio (cruce Camiño Barroca)",
-        "sv": 14401
-      }
-    },
-    "0014415": {
-      "e": [],
-      "p": {
-        "lat": 42.221557416,
-        "lon": -8.665381534,
-        "n": "Avda. de Santa Mariña (antes 49)",
-        "sv": 14415
-      }
-    },
-    "0014420": {
-      "e": [],
-      "p": {
-        "lat": 42.201419233,
-        "lon": -8.688526069,
-        "n": "Estrada de Bembrive  318",
-        "sv": 14420
-      }
-    },
-    "001450": {
-      "e": [],
-      "p": {
-        "lat": 42.201044695,
-        "lon": -8.726112037,
-        "n": "Avda. de Castrelos  366",
-        "sv": 1450
-      }
-    },
-    "001460": {
-      "e": [],
-      "p": {
-        "lat": 42.198867605,
-        "lon": -8.72460549,
-        "n": "Avda. de Castrelos  396",
-        "sv": 1460
-      }
-    },
     "001470": {
-      "e": [
-        [
-          12,
-          "RETIRA EN PORTANET",
-          "7",
-          7173
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.194996678,
         "lon": -8.72097155,
@@ -1946,24 +1390,8 @@
         "sv": 1470
       }
     },
-    "001480": {
-      "e": [],
-      "p": {
-        "lat": 42.19015727,
-        "lon": -8.72109012,
-        "n": "Avda. de Castrelos  526",
-        "sv": 1480
-      }
-    },
     "0014892": {
-      "e": [
-        [
-          3,
-          "Praza de América, 1",
-          "C1",
-          715
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.224929414,
         "lon": -8.735414067,
@@ -1971,28 +1399,19 @@
         "sv": 14892
       }
     },
-    "0014893": {
-      "e": [],
-      "p": {
-        "lat": 42.243157956,
-        "lon": -8.666962176,
-        "n": "Rúa de Manuel Costas Bastos  26",
-        "sv": 14893
-      }
-    },
     "0014894": {
       "e": [
         [
-          17,
+          6,
           "RETIRA EN PORTANET",
           "7",
-          9569
+          2912
         ],
         [
-          23,
+          12,
           "REMATA EN PORTANET",
           "12B",
-          6533
+          3341
         ]
       ],
       "p": {
@@ -2005,10 +1424,10 @@
     "001490": {
       "e": [
         [
-          16,
+          3,
           "RETIRA EN PORTANET",
           "7",
-          8960
+          1790
         ]
       ],
       "p": {
@@ -2018,22 +1437,13 @@
         "sv": 1490
       }
     },
-    "0014903": {
-      "e": [],
-      "p": {
-        "lat": 42.23174719,
-        "lon": -8.731081308,
-        "n": "Rúa de Pi i Margall  66",
-        "sv": 14903
-      }
-    },
     "001500": {
       "e": [
         [
-          20,
+          7,
           "REMATA EN PORTANET",
           "12B",
-          5690
+          2164
         ]
       ],
       "p": {
@@ -2043,150 +1453,8 @@
         "sv": 1500
       }
     },
-    "001510": {
-      "e": [],
-      "p": {
-        "lat": 42.215203365,
-        "lon": -8.670416197,
-        "n": "Avda. da Ponte  80",
-        "sv": 1510
-      }
-    },
-    "001520": {
-      "e": [],
-      "p": {
-        "lat": 42.215400704,
-        "lon": -8.671308533,
-        "n": "Avda. da Ponte  83",
-        "sv": 1520
-      }
-    },
-    "001540": {
-      "e": [],
-      "p": {
-        "lat": 42.221677429,
-        "lon": -8.66978207,
-        "n": "Avda. da Ponte  15",
-        "sv": 1540
-      }
-    },
-    "001560": {
-      "e": [],
-      "p": {
-        "lat": 42.219388605,
-        "lon": -8.669172606,
-        "n": "Avda. da Ponte  31",
-        "sv": 1560
-      }
-    },
-    "001570": {
-      "e": [],
-      "p": {
-        "lat": 42.217957539,
-        "lon": -8.669369577,
-        "n": "Avda. da Ponte  47",
-        "sv": 1570
-      }
-    },
-    "001610": {
-      "e": [],
-      "p": {
-        "lat": 42.251376198,
-        "lon": -8.68920404,
-        "n": "Avda. de Galicia  146",
-        "sv": 1610
-      }
-    },
-    "001640": {
-      "e": [],
-      "p": {
-        "lat": 42.254950083,
-        "lon": -8.684862748,
-        "n": "Avda. de Galicia  200",
-        "sv": 1640
-      }
-    },
-    "001650": {
-      "e": [],
-      "p": {
-        "lat": 42.256910715,
-        "lon": -8.68201353,
-        "n": "Avda. de Galicia  238",
-        "sv": 1650
-      }
-    },
-    "001660": {
-      "e": [],
-      "p": {
-        "lat": 42.259217959,
-        "lon": -8.679666503,
-        "n": "Avda. de Galicia  280",
-        "sv": 1660
-      }
-    },
-    "001680": {
-      "e": [],
-      "p": {
-        "lat": 42.251327471,
-        "lon": -8.69260735,
-        "n": "Avda. de Galicia (Parque Cruce Balbarda)",
-        "sv": 1680
-      }
-    },
-    "001720": {
-      "e": [],
-      "p": {
-        "lat": 42.270480988,
-        "lon": -8.667726374,
-        "n": "Avda. de Vigo  95",
-        "sv": 1720
-      }
-    },
-    "001730": {
-      "e": [],
-      "p": {
-        "lat": 42.267833798,
-        "lon": -8.671345739,
-        "n": "Avda. de Vigo  129",
-        "sv": 1730
-      }
-    },
-    "001750": {
-      "e": [],
-      "p": {
-        "lat": 42.266305919,
-        "lon": -8.672818918,
-        "n": "Avda. de Vigo  161",
-        "sv": 1750
-      }
-    },
-    "001760": {
-      "e": [],
-      "p": {
-        "lat": 42.26408966,
-        "lon": -8.674082239,
-        "n": "Avda. de Vigo  201",
-        "sv": 1760
-      }
-    },
-    "001790": {
-      "e": [],
-      "p": {
-        "lat": 42.261621089,
-        "lon": -8.677207279,
-        "n": "Avda. de Vigo  261 (Cuatro Puentes)",
-        "sv": 1790
-      }
-    },
     "00180": {
-      "e": [
-        [
-          6,
-          "RETIRA EN PORTANET",
-          "7",
-          3386
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.166144986,
         "lon": -8.720162371,
@@ -2194,61 +1462,19 @@
         "sv": 180
       }
     },
-    "001820": {
-      "e": [],
-      "p": {
-        "lat": 42.271878394,
-        "lon": -8.666356304,
-        "n": "Avda. de Vigo  49",
-        "sv": 1820
-      }
-    },
-    "001830": {
-      "e": [],
-      "p": {
-        "lat": 42.274038501,
-        "lon": -8.666949932,
-        "n": "Avda. de Vigo  11",
-        "sv": 1830
-      }
-    },
-    "001850": {
-      "e": [],
-      "p": {
-        "lat": 42.216135691,
-        "lon": -8.759632243,
-        "n": "Avda. de Europa (antes Camiño Freixeiro)",
-        "sv": 1850
-      }
-    },
-    "001860": {
-      "e": [],
-      "p": {
-        "lat": 42.216741568,
-        "lon": -8.757129742,
-        "n": "Avda. de Europa (cruce Rúa da Pardaíña)",
-        "sv": 1860
-      }
-    },
     "001880": {
       "e": [
         [
-          1,
-          "URZAIZ - T.VIGO",
-          "N1",
-          357
-        ],
-        [
-          30,
+          22,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          10948
+          9197
         ],
         [
-          78,
+          64,
           "URZAIZ - T.VIGO",
           "N1",
-          22752
+          18679
         ]
       ],
       "p": {
@@ -2261,16 +1487,16 @@
     "001890": {
       "e": [
         [
-          30,
+          21,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          10768
+          8765
         ],
         [
-          77,
+          62,
           "URZAIZ - T.VIGO",
           "N1",
-          22276
+          17990
         ]
       ],
       "p": {
@@ -2283,16 +1509,16 @@
     "001900": {
       "e": [
         [
-          29,
+          18,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          10353
+          7614
         ],
         [
-          76,
+          61,
           "URZAIZ - T.VIGO",
           "N1",
-          21809
+          17528
         ]
       ],
       "p": {
@@ -2305,16 +1531,16 @@
     "001920": {
       "e": [
         [
-          27,
+          17,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          9518
+          7296
         ],
         [
-          74,
+          60,
           "URZAIZ - T.VIGO",
           "N1",
-          20798
+          16064
         ]
       ],
       "p": {
@@ -2324,49 +1550,8 @@
         "sv": 1920
       }
     },
-    "001930": {
-      "e": [],
-      "p": {
-        "lat": 42.21474886,
-        "lon": -8.69897918,
-        "n": "Estrada de Madrid (fronte Seminario)",
-        "sv": 1930
-      }
-    },
-    "00195": {
-      "e": [
-        [
-          2,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          1268
-        ]
-      ],
-      "p": {
-        "lat": 42.256624708,
-        "lon": -8.677490797,
-        "n": "Rúa de Ángel de Lema  247",
-        "sv": 195
-      }
-    },
-    "001970": {
-      "e": [],
-      "p": {
-        "lat": 42.223965709,
-        "lon": -8.710062068,
-        "n": "Avda. de Madrid  57",
-        "sv": 1970
-      }
-    },
     "0020": {
-      "e": [
-        [
-          8,
-          "Estrada da Balsa, 3",
-          "17",
-          4015
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.187593499,
         "lon": -8.741246641,
@@ -2374,22 +1559,13 @@
         "sv": 20
       }
     },
-    "002000": {
-      "e": [],
-      "p": {
-        "lat": 42.220728012,
-        "lon": -8.70612292,
-        "n": "Avda. de Madrid  133",
-        "sv": 2000
-      }
-    },
     "0020013": {
       "e": [
         [
-          20,
+          7,
           "REMATA EN PORTANET",
           "12B",
-          5682
+          2212
         ]
       ],
       "p": {
@@ -2402,10 +1578,10 @@
     "0020024": {
       "e": [
         [
-          35,
+          21,
           "Rúa das Teixugueiras, 38",
           "5B",
-          9101
+          7562
         ]
       ],
       "p": {
@@ -2427,34 +1603,34 @@
     "0020027": {
       "e": [
         [
-          17,
+          4,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          4185
+          1131
         ],
         [
-          26,
+          14,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          9411
+          3917
         ],
         [
-          28,
+          15,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          9650
+          4569
         ],
         [
-          31,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          7504
-        ],
-        [
-          31,
+          16,
           "Rúa das Teixugueiras, 38",
           "5B",
-          7300
+          5348
+        ],
+        [
+          18,
+          "Rúa do Porriño (fronte 9)",
+          "4C",
+          4556
         ]
       ],
       "p": {
@@ -2465,14 +1641,7 @@
       }
     },
     "0020054": {
-      "e": [
-        [
-          4,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          2396
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.248897377,
         "lon": -8.689150714,
@@ -2483,10 +1652,10 @@
     "0020057": {
       "e": [
         [
-          18,
+          4,
           "Rúa das Teixugueiras, 38",
           "5B",
-          1778
+          0
         ]
       ],
       "p": {
@@ -2499,10 +1668,10 @@
     "0020058": {
       "e": [
         [
-          17,
+          3,
           "Rúa das Teixugueiras, 38",
           "5B",
-          1672
+          133
         ]
       ],
       "p": {
@@ -2515,16 +1684,10 @@
     "0020075": {
       "e": [
         [
-          3,
+          66,
           "URZAIZ - T.VIGO",
           "N1",
-          995
-        ],
-        [
-          80,
-          "URZAIZ - T.VIGO",
-          "N1",
-          23428
+          19336
         ]
       ],
       "p": {
@@ -2537,16 +1700,10 @@
     "0020076": {
       "e": [
         [
-          5,
+          68,
           "URZAIZ - T.VIGO",
           "N1",
-          1777
-        ],
-        [
-          82,
-          "URZAIZ - T.VIGO",
-          "N1",
-          24161
+          20045
         ]
       ],
       "p": {
@@ -2559,34 +1716,34 @@
     "0020077": {
       "e": [
         [
-          15,
+          1,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          3558
+          248
         ],
         [
-          23,
+          11,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          8553
+          3070
         ],
         [
-          25,
+          12,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          8776
+          3446
         ],
         [
-          29,
+          15,
           "Rúa do Porriño (fronte 9)",
           "4C",
-          6573
+          3717
         ],
         [
-          29,
+          15,
           "Rúa das Teixugueiras, 38",
           "5B",
-          6783
+          4817
         ]
       ],
       "p": {
@@ -2599,16 +1756,10 @@
     "0020078": {
       "e": [
         [
-          13,
+          74,
           "URZAIZ - T.VIGO",
           "N1",
-          3719
-        ],
-        [
-          89,
-          "URZAIZ - T.VIGO",
-          "N1",
-          26108
+          21815
         ]
       ],
       "p": {
@@ -2621,22 +1772,16 @@
     "0020079": {
       "e": [
         [
-          5,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          1360
-        ],
-        [
-          11,
+          0,
           "REMATA EN PORTANET",
           "12B",
-          3096
+          96
         ],
         [
-          19,
+          6,
           "Rúa do Porriño (fronte 9)",
           "4C",
-          4338
+          1423
         ]
       ],
       "p": {
@@ -2644,15 +1789,6 @@
         "lon": -8.729045156,
         "n": "Avda. das Camelias  8",
         "sv": 20079
-      }
-    },
-    "0020082": {
-      "e": [],
-      "p": {
-        "lat": 42.221758032,
-        "lon": -8.661135597,
-        "n": "Avda. de Santa Mariña (fronte 66)",
-        "sv": 20082
       }
     },
     "0020091": {
@@ -2664,151 +1800,8 @@
         "sv": 20091
       }
     },
-    "0020095": {
-      "e": [],
-      "p": {
-        "lat": 42.219212419,
-        "lon": -8.685836356,
-        "n": "Estrada Vella de Madrid  107A",
-        "sv": 20095
-      }
-    },
-    "002010": {
-      "e": [],
-      "p": {
-        "lat": 42.218213283,
-        "lon": -8.703163426,
-        "n": "Avda. de Madrid  195",
-        "sv": 2010
-      }
-    },
-    "002040": {
-      "e": [],
-      "p": {
-        "lat": 42.226835791,
-        "lon": -8.715823453,
-        "n": "Avda. de Madrid (trasera Colexio Hogar)",
-        "sv": 2040
-      }
-    },
-    "002060": {
-      "e": [
-        [
-          1,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          657
-        ]
-      ],
-      "p": {
-        "lat": 42.259945558,
-        "lon": -8.672608434,
-        "n": "Avda. de Redondela  122",
-        "sv": 2060
-      }
-    },
-    "002090": {
-      "e": [
-        [
-          0,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          43
-        ]
-      ],
-      "p": {
-        "lat": 42.272074281,
-        "lon": -8.664593691,
-        "n": "Avda. de Redondela  32",
-        "sv": 2090
-      }
-    },
-    "002110": {
-      "e": [
-        [
-          0,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          132
-        ]
-      ],
-      "p": {
-        "lat": 42.263286688,
-        "lon": -8.668985036,
-        "n": "Avda. de Redondela  70",
-        "sv": 2110
-      }
-    },
-    "002130": {
-      "e": [],
-      "p": {
-        "lat": 42.266758811,
-        "lon": -8.667247828,
-        "n": "Avda. de Redondela (Instituto)",
-        "sv": 2130
-      }
-    },
-    "00220": {
-      "e": [
-        [
-          3,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          2118
-        ]
-      ],
-      "p": {
-        "lat": 42.252694363,
-        "lon": -8.68302903,
-        "n": "Rúa de Ángel de Lema  163",
-        "sv": 220
-      }
-    },
-    "002210": {
-      "e": [],
-      "p": {
-        "lat": 42.222538699,
-        "lon": -8.656616496,
-        "n": "Avda. de Santa Mariña  137",
-        "sv": 2210
-      }
-    },
-    "002220": {
-      "e": [],
-      "p": {
-        "lat": 42.220338634,
-        "lon": -8.668666271,
-        "n": "Avda. de Santa Mariña  17",
-        "sv": 2220
-      }
-    },
-    "002240": {
-      "e": [],
-      "p": {
-        "lat": 42.222432209,
-        "lon": -8.662773458,
-        "n": "Avda. de Santa Mariña  77",
-        "sv": 2240
-      }
-    },
-    "002270": {
-      "e": [],
-      "p": {
-        "lat": 42.22113201,
-        "lon": -8.658591621,
-        "n": "Avda. de Santa Mariña  103",
-        "sv": 2270
-      }
-    },
     "00240": {
-      "e": [
-        [
-          5,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          3077
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.247513476,
         "lon": -8.691874301,
@@ -2819,10 +1812,10 @@
     "002430": {
       "e": [
         [
-          22,
+          5,
           "Praza de América, 1",
           "C1",
-          5391
+          1278
         ]
       ],
       "p": {
@@ -2835,10 +1828,10 @@
     "002440": {
       "e": [
         [
-          19,
+          3,
           "Praza de América, 1",
           "C1",
-          4751
+          658
         ]
       ],
       "p": {
@@ -2851,10 +1844,10 @@
     "002450": {
       "e": [
         [
-          20,
+          4,
           "Praza de América, 1",
           "C1",
-          5022
+          918
         ]
       ],
       "p": {
@@ -2864,40 +1857,8 @@
         "sv": 2450
       }
     },
-    "002490": {
-      "e": [],
-      "p": {
-        "lat": 42.194635725,
-        "lon": -8.699504032,
-        "n": "Rúa das Coutadas  57",
-        "sv": 2490
-      }
-    },
-    "00250": {
-      "e": [
-        [
-          2,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          1483
-        ]
-      ],
-      "p": {
-        "lat": 42.255252085,
-        "lon": -8.679480662,
-        "n": "Rúa de Ángel de Lema  221",
-        "sv": 250
-      }
-    },
     "002510": {
-      "e": [
-        [
-          11,
-          "RETIRA EN PORTANET",
-          "7",
-          6574
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.191323803,
         "lon": -8.721049887,
@@ -2905,44 +1866,13 @@
         "sv": 2510
       }
     },
-    "002520": {
-      "e": [],
-      "p": {
-        "lat": 42.204563665,
-        "lon": -8.687025359,
-        "n": "Estrada de Bembrive  238",
-        "sv": 2520
-      }
-    },
-    "00260": {
-      "e": [
-        [
-          4,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          2433
-        ]
-      ],
-      "p": {
-        "lat": 42.250421216,
-        "lon": -8.685464716,
-        "n": "Rúa de Ángel de Lema  91",
-        "sv": 260
-      }
-    },
     "002780": {
       "e": [
         [
-          9,
+          70,
           "URZAIZ - T.VIGO",
           "N1",
-          2741
-        ],
-        [
-          85,
-          "URZAIZ - T.VIGO",
-          "N1",
-          25069
+          20651
         ]
       ],
       "p": {
@@ -2955,16 +1885,10 @@
     "002790": {
       "e": [
         [
-          12,
+          73,
           "URZAIZ - T.VIGO",
           "N1",
-          3517
-        ],
-        [
-          88,
-          "URZAIZ - T.VIGO",
-          "N1",
-          25907
+          21562
         ]
       ],
       "p": {
@@ -2977,22 +1901,16 @@
     "002800": {
       "e": [
         [
-          8,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          1946
-        ],
-        [
-          13,
+          1,
           "REMATA EN PORTANET",
           "12B",
-          3569
+          447
         ],
         [
-          21,
+          8,
           "Rúa do Porriño (fronte 9)",
           "4C",
-          4792
+          1859
         ]
       ],
       "p": {
@@ -3005,22 +1923,16 @@
     "002810": {
       "e": [
         [
-          9,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          2246
-        ],
-        [
-          14,
+          3,
           "REMATA EN PORTANET",
           "12B",
-          3881
+          839
         ],
         [
-          23,
+          9,
           "Rúa do Porriño (fronte 9)",
           "4C",
-          5172
+          2174
         ]
       ],
       "p": {
@@ -3033,16 +1945,10 @@
     "002820": {
       "e": [
         [
-          11,
+          72,
           "URZAIZ - T.VIGO",
           "N1",
-          3199
-        ],
-        [
-          87,
-          "URZAIZ - T.VIGO",
-          "N1",
-          25532
+          21185
         ]
       ],
       "p": {
@@ -3050,104 +1956,6 @@
         "lon": -8.729948584,
         "n": "Avda. das Camelias (Praza 8 de Marzo)",
         "sv": 2820
-      }
-    },
-    "002830": {
-      "e": [
-        [
-          2,
-          "Rúa de Eduardo Cabello (fronte Igrexa)",
-          "C3d",
-          533
-        ]
-      ],
-      "p": {
-        "lat": 42.22243855,
-        "lon": -8.751978552,
-        "n": "Rúa de Camilo Veiga  33",
-        "sv": 2830
-      }
-    },
-    "002840": {
-      "e": [],
-      "p": {
-        "lat": 42.241698248,
-        "lon": -8.665209215,
-        "n": "Rúa da Goleta  3",
-        "sv": 2840
-      }
-    },
-    "002950": {
-      "e": [
-        [
-          1,
-          "FREIXO",
-          "17",
-          422
-        ]
-      ],
-      "p": {
-        "lat": 42.204307169,
-        "lon": -8.729719236,
-        "n": "Rúa dos Canteiros  4",
-        "sv": 2950
-      }
-    },
-    "002970": {
-      "e": [
-        [
-          2,
-          "FREIXO",
-          "17",
-          814
-        ]
-      ],
-      "p": {
-        "lat": 42.201317829,
-        "lon": -8.735636365,
-        "n": "Rúa dos Canteiros  116",
-        "sv": 2970
-      }
-    },
-    "002980": {
-      "e": [
-        [
-          4,
-          "FREIXO",
-          "17",
-          1444
-        ]
-      ],
-      "p": {
-        "lat": 42.200758846,
-        "lon": -8.739043037,
-        "n": "Rúa dos Canteiros  164",
-        "sv": 2980
-      }
-    },
-    "003020": {
-      "e": [
-        [
-          2,
-          "FREIXO",
-          "17",
-          622
-        ]
-      ],
-      "p": {
-        "lat": 42.201218481,
-        "lon": -8.733509374,
-        "n": "Rúa dos Canteiros  76",
-        "sv": 3020
-      }
-    },
-    "003030": {
-      "e": [],
-      "p": {
-        "lat": 42.194702579,
-        "lon": -8.721025195,
-        "n": "Avda. de Castrelos  458",
-        "sv": 3030
       }
     },
     "003052": {
@@ -3162,16 +1970,10 @@
     "003130": {
       "e": [
         [
-          5,
+          9,
           "Avda. de Ricardo Mella, 518",
           "11",
-          2068
-        ],
-        [
-          27,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          9794
+          5378
         ]
       ],
       "p": {
@@ -3184,40 +1986,22 @@
     "003240": {
       "e": [
         [
-          3,
-          "Avda. do Fragoso, 86",
-          "A",
-          1128
-        ],
-        [
-          4,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          1213
-        ],
-        [
-          9,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          2578
-        ],
-        [
-          29,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          5822
-        ],
-        [
-          31,
+          12,
           "Estrada de Camposancos, 214",
           "11",
-          8392
+          3308
         ],
         [
-          37,
+          15,
+          "Rúa das Teixugueiras, 38",
+          "5B",
+          4026
+        ],
+        [
+          19,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          8968
+          4777
         ]
       ],
       "p": {
@@ -3228,14 +2012,7 @@
       }
     },
     "003250": {
-      "e": [
-        [
-          2,
-          "Praza de América, 1",
-          "C1",
-          388
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.222378625,
         "lon": -8.734134247,
@@ -3244,14 +2021,7 @@
       }
     },
     "003290": {
-      "e": [
-        [
-          11,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          7947
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.213397685,
         "lon": -8.72248211,
@@ -3260,14 +2030,7 @@
       }
     },
     "003320": {
-      "e": [
-        [
-          10,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          7565
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.210154848,
         "lon": -8.720902403,
@@ -3275,56 +2038,13 @@
         "sv": 3320
       }
     },
-    "003380": {
-      "e": [],
-      "p": {
-        "lat": 42.205623108,
-        "lon": -8.693239335,
-        "n": "Cruce Eifonso",
-        "sv": 3380
-      }
-    },
-    "003390": {
-      "e": [],
-      "p": {
-        "lat": 42.205296644,
-        "lon": -8.692558914,
-        "n": "Estrada de Bembrive  160",
-        "sv": 3390
-      }
-    },
-    "003400": {
-      "e": [
-        [
-          3,
-          "SEOANE por CAMELIAS",
-          "7",
-          1426
-        ]
-      ],
-      "p": {
-        "lat": 42.163584451,
-        "lon": -8.716088728,
-        "n": "Estrada da Gándara  22",
-        "sv": 3400
-      }
-    },
-    "003420": {
-      "e": [],
-      "p": {
-        "lat": 42.208071495,
-        "lon": -8.731366082,
-        "n": "Avda. de Castrelos (Cemiterio de Pereiró)",
-        "sv": 3420
-      }
-    },
     "003470": {
       "e": [
         [
-          20,
+          5,
           "Avda. de Ricardo Mella, 518",
           "11",
-          6949
+          2741
         ]
       ],
       "p": {
@@ -3337,16 +2057,16 @@
     "003500": {
       "e": [
         [
-          20,
+          5,
           "Avda. de Ricardo Mella, 518",
           "11",
-          6744
+          2534
         ],
         [
-          40,
+          21,
           "Estrada de Camposancos, 214",
           "11",
-          11980
+          7079
         ]
       ],
       "p": {
@@ -3359,16 +2079,16 @@
     "003510": {
       "e": [
         [
-          17,
+          2,
           "Avda. de Ricardo Mella, 518",
           "11",
-          5114
+          825
         ],
         [
-          38,
+          17,
           "Estrada de Camposancos, 214",
           "11",
-          10514
+          5541
         ]
       ],
       "p": {
@@ -3381,16 +2101,16 @@
     "003530": {
       "e": [
         [
-          20,
+          4,
           "Avda. de Ricardo Mella, 518",
           "11",
-          6135
+          1796
         ],
         [
-          41,
+          20,
           "Estrada de Camposancos, 214",
           "11",
-          12238
+          6611
         ]
       ],
       "p": {
@@ -3403,16 +2123,16 @@
     "003540": {
       "e": [
         [
-          21,
+          5,
           "Avda. de Ricardo Mella, 518",
           "11",
-          6828
+          2269
         ],
         [
-          42,
+          21,
           "Estrada de Camposancos, 214",
           "11",
-          12700
+          6963
         ]
       ],
       "p": {
@@ -3422,73 +2142,13 @@
         "sv": 3540
       }
     },
-    "003550": {
-      "e": [],
-      "p": {
-        "lat": 42.19747765,
-        "lon": -8.688158543,
-        "n": "Estrada de Bembrive (cruce Camiño Cova)",
-        "sv": 3550
-      }
-    },
-    "003580": {
-      "e": [],
-      "p": {
-        "lat": 42.204440318,
-        "lon": -8.690871804,
-        "n": "Estrada de Bembrive  180",
-        "sv": 3580
-      }
-    },
-    "003620": {
-      "e": [],
-      "p": {
-        "lat": 42.202562995,
-        "lon": -8.685437577,
-        "n": "Estrada de Bembrive  278",
-        "sv": 3620
-      }
-    },
-    "003650": {
-      "e": [],
-      "p": {
-        "lat": 42.199275919,
-        "lon": -8.689032944,
-        "n": "Estrada de Bembrive  346",
-        "sv": 3650
-      }
-    },
-    "003670": {
-      "e": [],
-      "p": {
-        "lat": 42.194968863,
-        "lon": -8.689201981,
-        "n": "Estrada de Bembrive  398",
-        "sv": 3670
-      }
-    },
-    "003700": {
-      "e": [],
-      "p": {
-        "lat": 42.194055385,
-        "lon": -8.692079677,
-        "n": "Estrada de Bembrive (cruce Camiño Riomao)",
-        "sv": 3700
-      }
-    },
     "003750": {
       "e": [
         [
-          4,
+          9,
           "Avda. de Ricardo Mella, 518",
           "11",
-          1715
-        ],
-        [
-          26,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          9446
+          5041
         ]
       ],
       "p": {
@@ -3501,16 +2161,10 @@
     "003760": {
       "e": [
         [
-          3,
+          10,
           "Avda. de Ricardo Mella, 518",
           "11",
-          1460
-        ],
-        [
-          26,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          9369
+          5029
         ]
       ],
       "p": {
@@ -3520,33 +2174,8 @@
         "sv": 3760
       }
     },
-    "003820": {
-      "e": [],
-      "p": {
-        "lat": 42.182659954,
-        "lon": -8.699663442,
-        "n": "Rúa do Falcoído  16",
-        "sv": 3820
-      }
-    },
-    "003830": {
-      "e": [],
-      "p": {
-        "lat": 42.180635405,
-        "lon": -8.696958243,
-        "n": "Rúa do Falcoído (cruce Camiño Goaldino)",
-        "sv": 3830
-      }
-    },
     "003840": {
-      "e": [
-        [
-          5,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          3220
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.181019011,
         "lon": -8.696918009,
@@ -3554,24 +2183,8 @@
         "sv": 3840
       }
     },
-    "003850": {
-      "e": [],
-      "p": {
-        "lat": 42.167933917,
-        "lon": -8.692758811,
-        "n": "Estrada Clara Campoamor (cruce Estrada Marcosende)",
-        "sv": 3850
-      }
-    },
     "003860": {
-      "e": [
-        [
-          4,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          2174
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.168248021,
         "lon": -8.692608608,
@@ -3580,14 +2193,7 @@
       }
     },
     "003870": {
-      "e": [
-        [
-          6,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          3725
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.182749988,
         "lon": -8.699953254,
@@ -3595,49 +2201,8 @@
         "sv": 3870
       }
     },
-    "003920": {
-      "e": [],
-      "p": {
-        "lat": 42.195725689,
-        "lon": -8.697154293,
-        "n": "Estrada da Coutada  65",
-        "sv": 3920
-      }
-    },
-    "003970": {
-      "e": [],
-      "p": {
-        "lat": 42.215872123,
-        "lon": -8.679765298,
-        "n": "Estrada Vella de Madrid  190",
-        "sv": 3970
-      }
-    },
-    "0040": {
-      "e": [
-        [
-          6,
-          "Estrada da Balsa, 3",
-          "17",
-          2657
-        ]
-      ],
-      "p": {
-        "lat": 42.192126677,
-        "lon": -8.72901589,
-        "n": "Rúa do Abade Juan de Bastos (cruce Baixada da Moo)",
-        "sv": 40
-      }
-    },
     "004060": {
-      "e": [
-        [
-          5,
-          "RETIRA EN PORTANET",
-          "7",
-          2714
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.164326088,
         "lon": -8.716892619,
@@ -3646,14 +2211,7 @@
       }
     },
     "004070": {
-      "e": [
-        [
-          5,
-          "RETIRA EN PORTANET",
-          "7",
-          2365
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.162254659,
         "lon": -8.713740793,
@@ -3661,59 +2219,37 @@
         "sv": 4070
       }
     },
-    "004080": {
-      "e": [
-        [
-          3,
-          "SEOANE por CAMELIAS",
-          "7",
-          1647
-        ]
-      ],
-      "p": {
-        "lat": 42.162252671,
-        "lon": -8.71400365,
-        "n": "Estrada da Gándara  48",
-        "sv": 4080
-      }
-    },
     "00430": {
       "e": [
         [
-          8,
-          "SAMIL por T. ALONSO",
-          "15C",
-          1819
-        ],
-        [
-          19,
+          0,
           "Estrada de Camposancos, 214",
           "11",
-          5282
+          1
         ],
         [
-          21,
+          6,
           "Rúa das Teixugueiras, 38",
           "5B",
-          2876
+          992
         ],
         [
-          24,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          10936
-        ],
-        [
-          25,
+          7,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          5899
+          1467
         ],
         [
-          46,
+          13,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          5217
+        ],
+        [
+          31,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          13542
+          8612
         ]
       ],
       "p": {
@@ -3724,14 +2260,7 @@
       }
     },
     "004440": {
-      "e": [
-        [
-          9,
-          "Estrada da Balsa, 3",
-          "17",
-          4370
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.183275038,
         "lon": -8.742437444,
@@ -3740,14 +2269,7 @@
       }
     },
     "004450": {
-      "e": [
-        [
-          10,
-          "Estrada da Balsa, 3",
-          "17",
-          4988
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.185081179,
         "lon": -8.748029634,
@@ -3756,14 +2278,7 @@
       }
     },
     "004460": {
-      "e": [
-        [
-          9,
-          "Estrada da Balsa, 3",
-          "17",
-          4638
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.18366712,
         "lon": -8.744402777,
@@ -3772,14 +2287,7 @@
       }
     },
     "004560": {
-      "e": [
-        [
-          8,
-          "RETIRA EN PORTANET",
-          "7",
-          4413
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.177017792,
         "lon": -8.721519832,
@@ -3787,33 +2295,8 @@
         "sv": 4560
       }
     },
-    "004570": {
-      "e": [],
-      "p": {
-        "lat": 42.183987864,
-        "lon": -8.724154939,
-        "n": "Estrada de Valadares  100",
-        "sv": 4570
-      }
-    },
-    "004580": {
-      "e": [],
-      "p": {
-        "lat": 42.180249473,
-        "lon": -8.721850007,
-        "n": "Estrada de Valadares  146",
-        "sv": 4580
-      }
-    },
     "004590": {
-      "e": [
-        [
-          9,
-          "RETIRA EN PORTANET",
-          "7",
-          5034
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.180670846,
         "lon": -8.721533506,
@@ -3821,33 +2304,8 @@
         "sv": 4590
       }
     },
-    "004600": {
-      "e": [],
-      "p": {
-        "lat": 42.176419487,
-        "lon": -8.72197849,
-        "n": "Estrada de Valadares  212",
-        "sv": 4600
-      }
-    },
-    "004610": {
-      "e": [],
-      "p": {
-        "lat": 42.172481228,
-        "lon": -8.723905842,
-        "n": "Estrada de Valadares  262",
-        "sv": 4610
-      }
-    },
     "004620": {
-      "e": [
-        [
-          7,
-          "RETIRA EN PORTANET",
-          "7",
-          3806
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.172330151,
         "lon": -8.723766367,
@@ -3855,31 +2313,8 @@
         "sv": 4620
       }
     },
-    "004630": {
-      "e": [
-        [
-          2,
-          "SEOANE por CAMELIAS",
-          "7",
-          964
-        ]
-      ],
-      "p": {
-        "lat": 42.165721529,
-        "lon": -8.720146278,
-        "n": "Estrada de Valadares  406",
-        "sv": 4630
-      }
-    },
     "004640": {
-      "e": [
-        [
-          10,
-          "RETIRA EN PORTANET",
-          "7",
-          5836
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.18659932,
         "lon": -8.719619913,
@@ -3887,24 +2322,8 @@
         "sv": 4640
       }
     },
-    "004650": {
-      "e": [],
-      "p": {
-        "lat": 42.186641056,
-        "lon": -8.719853265,
-        "n": "Estrada de Valadares  48",
-        "sv": 4650
-      }
-    },
     "004660": {
-      "e": [
-        [
-          10,
-          "RETIRA EN PORTANET",
-          "7",
-          5382
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.183997801,
         "lon": -8.723857214,
@@ -3915,16 +2334,10 @@
     "004680": {
       "e": [
         [
-          2,
+          7,
           "Avda. de Ricardo Mella, 518",
           "11",
-          527
-        ],
-        [
-          24,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          8254
+          3848
         ]
       ],
       "p": {
@@ -3937,10 +2350,10 @@
     "004700": {
       "e": [
         [
-          22,
+          6,
           "Avda. de Ricardo Mella, 518",
           "11",
-          7451
+          2858
         ]
       ],
       "p": {
@@ -3953,16 +2366,10 @@
     "004720": {
       "e": [
         [
-          1,
+          6,
           "Avda. de Ricardo Mella, 518",
           "11",
-          144
-        ],
-        [
-          23,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          7838
+          3253
         ]
       ],
       "p": {
@@ -3975,16 +2382,10 @@
     "004740": {
       "e": [
         [
-          3,
+          8,
           "Avda. de Ricardo Mella, 518",
           "11",
-          956
-        ],
-        [
-          24,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          8692
+          4287
         ]
       ],
       "p": {
@@ -3994,60 +2395,8 @@
         "sv": 4740
       }
     },
-    "004790": {
-      "e": [],
-      "p": {
-        "lat": 42.220436017,
-        "lon": -8.683690589,
-        "n": "Estrada Vella de Madrid  123",
-        "sv": 4790
-      }
-    },
-    "004810": {
-      "e": [],
-      "p": {
-        "lat": 42.21827574,
-        "lon": -8.679588272,
-        "n": "Estrada Vella de Madrid  177",
-        "sv": 4810
-      }
-    },
-    "004820": {
-      "e": [],
-      "p": {
-        "lat": 42.216687676,
-        "lon": -8.693917852,
-        "n": "Estrada Vella de Madrid  31",
-        "sv": 4820
-      }
-    },
-    "004830": {
-      "e": [],
-      "p": {
-        "lat": 42.218719793,
-        "lon": -8.690012555,
-        "n": "Estrada Vella de Madrid  81",
-        "sv": 4830
-      }
-    },
-    "004860": {
-      "e": [],
-      "p": {
-        "lat": 42.182744465,
-        "lon": -8.70286123,
-        "n": "Estrada da Venda (cruce Camiño da Coutadiña)",
-        "sv": 4860
-      }
-    },
     "004870": {
-      "e": [
-        [
-          8,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          5321
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.192029809,
         "lon": -8.712623715,
@@ -4055,33 +2404,8 @@
         "sv": 4870
       }
     },
-    "004880": {
-      "e": [],
-      "p": {
-        "lat": 42.188021902,
-        "lon": -8.711457595,
-        "n": "Estrada da Venda  240",
-        "sv": 4880
-      }
-    },
-    "004890": {
-      "e": [],
-      "p": {
-        "lat": 42.186610014,
-        "lon": -8.710023944,
-        "n": "Estrada da Venda  238",
-        "sv": 4890
-      }
-    },
     "004900": {
-      "e": [
-        [
-          8,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          4904
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.188304845,
         "lon": -8.711474749,
@@ -4089,24 +2413,8 @@
         "sv": 4900
       }
     },
-    "004910": {
-      "e": [],
-      "p": {
-        "lat": 42.19205763,
-        "lon": -8.712722956,
-        "n": "Estrada da Venda  4",
-        "sv": 4910
-      }
-    },
     "004920": {
-      "e": [
-        [
-          7,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          4672
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.186610342,
         "lon": -8.709937804,
@@ -4114,183 +2422,19 @@
         "sv": 4920
       }
     },
-    "004930": {
-      "e": [],
-      "p": {
-        "lat": 42.246018558,
-        "lon": -8.669287042,
-        "n": "Travesía da Devesa (Asociación Veciños)",
-        "sv": 4930
-      }
-    },
-    "004940": {
-      "e": [],
-      "p": {
-        "lat": 42.245450719,
-        "lon": -8.672406783,
-        "n": "Camiño da Devesa (fronte 55)",
-        "sv": 4940
-      }
-    },
-    "0050": {
-      "e": [
-        [
-          6,
-          "Estrada da Balsa, 3",
-          "17",
-          2788
-        ]
-      ],
-      "p": {
-        "lat": 42.19287042,
-        "lon": -8.727513924,
-        "n": "Rúa do Abade Juan de Bastos  24",
-        "sv": 50
-      }
-    },
-    "005170": {
-      "e": [
-        [
-          2,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          898
-        ]
-      ],
-      "p": {
-        "lat": 42.227529644,
-        "lon": -8.66169041,
-        "n": "Rúa das Figueiras (Praza da Feira)",
-        "sv": 5170
-      }
-    },
-    "005180": {
-      "e": [],
-      "p": {
-        "lat": 42.224562288,
-        "lon": -8.66579419,
-        "n": "Rúa das Figueiras  96",
-        "sv": 5180
-      }
-    },
-    "005190": {
-      "e": [],
-      "p": {
-        "lat": 42.226051942,
-        "lon": -8.663629647,
-        "n": "Rúa das Figueiras  124",
-        "sv": 5190
-      }
-    },
-    "005200": {
-      "e": [],
-      "p": {
-        "lat": 42.227533616,
-        "lon": -8.661561664,
-        "n": "Rúa das Figueiras  138",
-        "sv": 5200
-      }
-    },
-    "005220": {
-      "e": [],
-      "p": {
-        "lat": 42.228984217,
-        "lon": -8.658438326,
-        "n": "Rúa das Figueiras  190",
-        "sv": 5220
-      }
-    },
-    "005230": {
-      "e": [],
-      "p": {
-        "lat": 42.230261894,
-        "lon": -8.653683012,
-        "n": "Rúa das Figueiras  254",
-        "sv": 5230
-      }
-    },
-    "005250": {
-      "e": [
-        [
-          2,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          1328
-        ]
-      ],
-      "p": {
-        "lat": 42.223048763,
-        "lon": -8.667374011,
-        "n": "Rúa das Figueiras  29",
-        "sv": 5250
-      }
-    },
-    "005260": {
-      "e": [],
-      "p": {
-        "lat": 42.222838218,
-        "lon": -8.667795118,
-        "n": "Rúa das Figueiras  22",
-        "sv": 5260
-      }
-    },
-    "005270": {
-      "e": [
-        [
-          2,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          1136
-        ]
-      ],
-      "p": {
-        "lat": 42.224367639,
-        "lon": -8.665989991,
-        "n": "Rúa das Figueiras  65",
-        "sv": 5270
-      }
-    },
-    "005280": {
-      "e": [
-        [
-          1,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          835
-        ]
-      ],
-      "p": {
-        "lat": 42.225940716,
-        "lon": -8.663830813,
-        "n": "Rúa das Figueiras  113",
-        "sv": 5280
-      }
-    },
     "005290": {
       "e": [
         [
-          7,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          2025
-        ],
-        [
-          12,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          3352
-        ],
-        [
-          34,
+          14,
           "Estrada de Camposancos, 214",
           "11",
-          8737
+          3899
         ],
         [
-          37,
+          22,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          9657
+          5471
         ]
       ],
       "p": {
@@ -4303,28 +2447,22 @@
     "005310": {
       "e": [
         [
-          11,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          3444
-        ],
-        [
-          18,
+          1,
           "Avda. de Ricardo Mella, 518",
           "11",
-          4944
+          521
         ],
         [
-          39,
+          17,
           "Estrada de Camposancos, 214",
           "11",
-          11176
+          5148
         ],
         [
-          43,
+          25,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          11147
+          6688
         ]
       ],
       "p": {
@@ -4337,28 +2475,16 @@
     "005350": {
       "e": [
         [
-          6,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          1755
-        ],
-        [
-          12,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          3073
-        ],
-        [
-          32,
+          13,
           "Estrada de Camposancos, 214",
           "11",
-          8253
+          3642
         ],
         [
-          37,
+          21,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          9369
+          5281
         ]
       ],
       "p": {
@@ -4371,28 +2497,16 @@
     "005360": {
       "e": [
         [
-          8,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          2418
-        ],
-        [
           14,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          3717
-        ],
-        [
-          34,
           "Estrada de Camposancos, 214",
           "11",
-          8907
+          4241
         ],
         [
-          38,
+          23,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          10023
+          5932
         ]
       ],
       "p": {
@@ -4405,28 +2519,16 @@
     "005380": {
       "e": [
         [
-          5,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          1297
-        ],
-        [
-          11,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          2645
-        ],
-        [
-          31,
+          12,
           "Estrada de Camposancos, 214",
           "11",
-          7764
+          3181
         ],
         [
-          35,
+          19,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          8882
+          4703
         ]
       ],
       "p": {
@@ -4436,72 +2538,8 @@
         "sv": 5380
       }
     },
-    "005410": {
-      "e": [
-        [
-          4,
-          "Avda. do Fragoso, 86",
-          "A",
-          1426
-        ]
-      ],
-      "p": {
-        "lat": 42.219689698,
-        "lon": -8.733384686,
-        "n": "Avda. do Fragoso  12",
-        "sv": 5410
-      }
-    },
-    "005430": {
-      "e": [
-        [
-          5,
-          "Avda. do Fragoso, 86",
-          "A",
-          1884
-        ]
-      ],
-      "p": {
-        "lat": 42.217381871,
-        "lon": -8.734669814,
-        "n": "Avda. do Fragoso  36",
-        "sv": 5430
-      }
-    },
-    "005450": {
-      "e": [
-        [
-          6,
-          "Avda. do Fragoso, 86",
-          "A",
-          2209
-        ]
-      ],
-      "p": {
-        "lat": 42.215348678,
-        "lon": -8.736273638,
-        "n": "Avda. do Fragoso  54",
-        "sv": 5450
-      }
-    },
-    "005470": {
-      "e": [],
-      "p": {
-        "lat": 42.21315264,
-        "lon": -8.738470803,
-        "n": "Avda. do Fragoso  86",
-        "sv": 5470
-      }
-    },
     "005480": {
-      "e": [
-        [
-          10,
-          "Estrada da Balsa, 3",
-          "17",
-          5116
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.186179757,
         "lon": -8.748888329,
@@ -4512,10 +2550,10 @@
     "005490": {
       "e": [
         [
-          40,
+          26,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          11675
+          6956
         ]
       ],
       "p": {
@@ -4525,22 +2563,13 @@
         "sv": 5490
       }
     },
-    "005500": {
-      "e": [],
-      "p": {
-        "lat": 42.24178025,
-        "lon": -8.706720936,
-        "n": "Avda. de García Barbón  126",
-        "sv": 5500
-      }
-    },
     "005510": {
       "e": [
         [
-          43,
+          28,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          12418
+          7605
         ]
       ],
       "p": {
@@ -4554,51 +2583,27 @@
       "e": [
         [
           6,
-          "REMATA EN PORTANET",
-          "12B",
-          1849
+          "Rúa das Teixugueiras, 38",
+          "5B",
+          631
         ],
         [
           7,
-          "SAMIL por T. ALONSO",
-          "15C",
-          1499
-        ],
-        [
-          12,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          2932
-        ],
-        [
-          18,
-          "Estrada de Camposancos, 214",
-          "11",
-          4938
-        ],
-        [
-          20,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          2565
-        ],
-        [
-          23,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          10554
-        ],
-        [
-          24,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          5562
+          1418
         ],
         [
-          45,
+          14,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          5413
+        ],
+        [
+          31,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          13206
+          8664
         ]
       ],
       "p": {
@@ -4608,40 +2613,13 @@
         "sv": 5520
       }
     },
-    "005530": {
-      "e": [],
-      "p": {
-        "lat": 42.23720456,
-        "lon": -8.718680736,
-        "n": "Avda. de García Barbón  18",
-        "sv": 5530
-      }
-    },
-    "005540": {
-      "e": [],
-      "p": {
-        "lat": 42.236759685,
-        "lon": -8.716384581,
-        "n": "Avda. de García Barbón  28",
-        "sv": 5540
-      }
-    },
-    "005560": {
-      "e": [],
-      "p": {
-        "lat": 42.236896919,
-        "lon": -8.712902905,
-        "n": "Avda. de García Barbón  60",
-        "sv": 5560
-      }
-    },
     "005570": {
       "e": [
         [
-          44,
+          30,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          12717
+          8175
         ]
       ],
       "p": {
@@ -4649,24 +2627,6 @@
         "lon": -8.713586994,
         "n": "Avda. de García Barbón  87",
         "sv": 5570
-      }
-    },
-    "005580": {
-      "e": [],
-      "p": {
-        "lat": 42.238267348,
-        "lon": -8.709873166,
-        "n": "Avda. de García Barbón  90",
-        "sv": 5580
-      }
-    },
-    "005590": {
-      "e": [],
-      "p": {
-        "lat": 42.213057463,
-        "lon": -8.670479203,
-        "n": "Avda. da Ponte (Grupo S. Gorxal)",
-        "sv": 5590
       }
     },
     "00560": {
@@ -4681,28 +2641,16 @@
     "005610": {
       "e": [
         [
-          2,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          568
-        ],
-        [
-          9,
-          "REMATA EN PORTANET",
-          "12B",
-          2582
-        ],
-        [
-          15,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          3660
-        ],
-        [
-          17,
+          1,
           "Praza de América, 1",
           "C1",
-          4246
+          198
+        ],
+        [
+          3,
+          "Rúa do Porriño (fronte 9)",
+          "4C",
+          633
         ]
       ],
       "p": {
@@ -4715,16 +2663,16 @@
     "005620": {
       "e": [
         [
-          20,
+          8,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          7264
+          1925
         ],
         [
-          21,
+          9,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          7607
+          2428
         ]
       ],
       "p": {
@@ -4737,16 +2685,16 @@
     "005640": {
       "e": [
         [
-          21,
+          9,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          7620
+          2278
         ],
         [
-          22,
+          10,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          7986
+          2664
         ]
       ],
       "p": {
@@ -4759,22 +2707,16 @@
     "005660": {
       "e": [
         [
-          4,
-          "REMATA EN PORTANET",
-          "12B",
-          1119
-        ],
-        [
-          18,
+          5,
           "URZAIZ - T.VIGO",
           "N1",
-          5628
+          1248
         ],
         [
-          95,
+          81,
           "URZAIZ - T.VIGO",
           "N1",
-          27669
+          23569
         ]
       ],
       "p": {
@@ -4787,10 +2729,10 @@
     "005670": {
       "e": [
         [
-          17,
+          2,
           "Praza de América, 1",
           "C1",
-          4342
+          499
         ]
       ],
       "p": {
@@ -4803,16 +2745,16 @@
     "005680": {
       "e": [
         [
-          18,
+          5,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          6679
+          1401
         ],
         [
-          18,
+          5,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          6874
+          1078
         ]
       ],
       "p": {
@@ -4825,16 +2767,16 @@
     "005700": {
       "e": [
         [
-          20,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          7397
-        ],
-        [
-          20,
+          6,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          7576
+          1471
+        ],
+        [
+          7,
+          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
+          "15A",
+          1925
         ]
       ],
       "p": {
@@ -4844,24 +2786,8 @@
         "sv": 5700
       }
     },
-    "00572": {
-      "e": [],
-      "p": {
-        "lat": 42.214058797,
-        "lon": -8.672946954,
-        "n": "Estrada de Madrid  210",
-        "sv": 572
-      }
-    },
     "005720": {
-      "e": [
-        [
-          5,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          1118
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.230134504,
         "lon": -8.706992656,
@@ -4870,14 +2796,7 @@
       }
     },
     "005740": {
-      "e": [
-        [
-          4,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          917
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.227831786,
         "lon": -8.707855407,
@@ -4886,14 +2805,7 @@
       }
     },
     "005750": {
-      "e": [
-        [
-          3,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          666
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.225785485,
         "lon": -8.708786105,
@@ -4902,14 +2814,7 @@
       }
     },
     "005760": {
-      "e": [
-        [
-          6,
-          "RETIRA EN PORTANET",
-          "7",
-          3370
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.16929549,
         "lon": -8.723249687,
@@ -4917,34 +2822,13 @@
         "sv": 5760
       }
     },
-    "005770": {
-      "e": [],
-      "p": {
-        "lat": 42.16911061,
-        "lon": -8.723904146,
-        "n": "Estrada de Valadares  310",
-        "sv": 5770
-      }
-    },
     "005800": {
       "e": [
         [
-          8,
-          "Estrada de Camposancos, 214",
-          "11",
-          2423
-        ],
-        [
-          12,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          4762
-        ],
-        [
-          15,
+          6,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          8068
+          3410
         ]
       ],
       "p": {
@@ -4954,43 +2838,19 @@
         "sv": 5800
       }
     },
-    "005810": {
-      "e": [],
-      "p": {
-        "lat": 42.232258514,
-        "lon": -8.705770621,
-        "n": "Rúa de Jenaro de la Fuente  10",
-        "sv": 5810
-      }
-    },
-    "005820": {
-      "e": [],
-      "p": {
-        "lat": 42.232042043,
-        "lon": -8.703616807,
-        "n": "Rúa de Jenaro de la Fuente  22",
-        "sv": 5820
-      }
-    },
     "005830": {
       "e": [
         [
-          10,
-          "Estrada de Camposancos, 214",
-          "11",
-          3282
-        ],
-        [
-          13,
+          2,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          5294
+          521
         ],
         [
-          16,
+          6,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          8718
+          3577
         ]
       ],
       "p": {
@@ -5021,16 +2881,10 @@
     "00600": {
       "e": [
         [
-          5,
+          10,
           "Avda. de Ricardo Mella, 518",
           "11",
-          2228
-        ],
-        [
-          27,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          10014
+          5593
         ]
       ],
       "p": {
@@ -5038,81 +2892,6 @@
         "lon": -8.800634184,
         "n": "Avda. de Ricardo Mella  273",
         "sv": 600
-      }
-    },
-    "006050": {
-      "e": [
-        [
-          5,
-          "Estrada da Balsa, 3",
-          "17",
-          1733
-        ]
-      ],
-      "p": {
-        "lat": 42.19890849,
-        "lon": -8.73623433,
-        "n": "Rúa de Manuel Cominges  22",
-        "sv": 6050
-      }
-    },
-    "006080": {
-      "e": [
-        [
-          4,
-          "Estrada da Balsa, 3",
-          "17",
-          1741
-        ]
-      ],
-      "p": {
-        "lat": 42.197736144,
-        "lon": -8.732267294,
-        "n": "Rúa de Manuel Cominges  64",
-        "sv": 6080
-      }
-    },
-    "006100": {
-      "e": [
-        [
-          4,
-          "Estrada da Balsa, 3",
-          "17",
-          1847
-        ]
-      ],
-      "p": {
-        "lat": 42.197066521,
-        "lon": -8.730468609,
-        "n": "Rúa de Manuel Cominges  80",
-        "sv": 6100
-      }
-    },
-    "006110": {
-      "e": [],
-      "p": {
-        "lat": 42.243941636,
-        "lon": -8.669169025,
-        "n": "Camiño da Devesa  6",
-        "sv": 6110
-      }
-    },
-    "006210": {
-      "e": [],
-      "p": {
-        "lat": 42.229259529,
-        "lon": -8.699964485,
-        "n": "Avda. de E. Martínez Garrido  16",
-        "sv": 6210
-      }
-    },
-    "006250": {
-      "e": [],
-      "p": {
-        "lat": 42.22667463,
-        "lon": -8.702581423,
-        "n": "Avda. de E. Martínez Garrido  80",
-        "sv": 6250
       }
     },
     "006260": {
@@ -5124,67 +2903,43 @@
         "sv": 6260
       }
     },
-    "006280": {
-      "e": [],
-      "p": {
-        "lat": 42.223843943,
-        "lon": -8.65334865,
-        "n": "Rúa Molais (Parque da Grileira)",
-        "sv": 6280
-      }
-    },
-    "006290": {
-      "e": [],
-      "p": {
-        "lat": 42.202031781,
-        "lon": -8.769502424,
-        "n": "Rúa de San Paio (cruce Rúa Muíños)",
-        "sv": 6290
-      }
-    },
     "006300": {
       "e": [
         [
           1,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          339
-        ],
-        [
-          9,
           "SAMIL por T. ALONSO",
           "15C",
-          2289
+          178
         ],
         [
-          21,
+          2,
           "Estrada de Camposancos, 214",
           "11",
-          5234
+          605
         ],
         [
-          22,
+          7,
           "Rúa das Teixugueiras, 38",
           "5B",
-          3485
+          1742
         ],
         [
-          26,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          11266
-        ],
-        [
-          27,
+          10,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          6363
+          2114
         ],
         [
-          47,
+          15,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          5852
+        ],
+        [
+          33,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          13968
+          9247
         ]
       ],
       "p": {
@@ -5192,49 +2947,6 @@
         "lon": -8.727159759,
         "n": "Rúa de Cánovas del Castillo (Centro Comercial)",
         "sv": 6300
-      }
-    },
-    "006440": {
-      "e": [],
-      "p": {
-        "lat": 42.222951208,
-        "lon": -8.635051581,
-        "n": "Camiño do Pino Manso  6",
-        "sv": 6440
-      }
-    },
-    "006460": {
-      "e": [
-        [
-          4,
-          "Rúa de Eduardo Cabello (fronte Igrexa)",
-          "C3d",
-          1262
-        ]
-      ],
-      "p": {
-        "lat": 42.224853579,
-        "lon": -8.752608542,
-        "n": "Rúa dos Pescadores  10",
-        "sv": 6460
-      }
-    },
-    "006470": {
-      "e": [],
-      "p": {
-        "lat": 42.228458938,
-        "lon": -8.732202674,
-        "n": "Rúa de Pi i Margall  108",
-        "sv": 6470
-      }
-    },
-    "006490": {
-      "e": [],
-      "p": {
-        "lat": 42.233972514,
-        "lon": -8.729963004,
-        "n": "Rúa de Pi i Margall  32",
-        "sv": 6490
       }
     },
     "00650": {
@@ -5246,22 +2958,13 @@
         "sv": 650
       }
     },
-    "006510": {
-      "e": [],
-      "p": {
-        "lat": 42.230584487,
-        "lon": -8.731459155,
-        "n": "Rúa de Pi i Margall  86",
-        "sv": 6510
-      }
-    },
     "006530": {
       "e": [
         [
-          22,
+          7,
           "Praza de América, 1",
           "C1",
-          5522
+          1634
         ]
       ],
       "p": {
@@ -5274,16 +2977,16 @@
     "006570": {
       "e": [
         [
-          15,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          5736
-        ],
-        [
-          15,
+          1,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          6052
+          273
+        ],
+        [
+          3,
+          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
+          "15A",
+          869
         ]
       ],
       "p": {
@@ -5296,16 +2999,16 @@
     "006580": {
       "e": [
         [
-          16,
+          3,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          6076
+          788
         ],
         [
-          17,
+          5,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          6291
+          1288
         ]
       ],
       "p": {
@@ -5327,34 +3030,28 @@
     "006640": {
       "e": [
         [
-          13,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          4516
-        ],
-        [
-          19,
+          7,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          4792
+          1909
         ],
         [
-          28,
+          15,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          10075
+          4365
         ],
         [
-          30,
+          18,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          10314
+          5229
         ],
         [
-          33,
+          21,
           "Rúa do Porriño (fronte 9)",
           "4C",
-          8109
+          5358
         ]
       ],
       "p": {
@@ -5365,14 +3062,7 @@
       }
     },
     "006670": {
-      "e": [
-        [
-          6,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          3883
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.183004832,
         "lon": -8.702601056,
@@ -5381,14 +3071,7 @@
       }
     },
     "006700": {
-      "e": [
-        [
-          9,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          6683
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.204947406,
         "lon": -8.715589643,
@@ -5397,14 +3080,7 @@
       }
     },
     "006720": {
-      "e": [
-        [
-          10,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          7032
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.207385347,
         "lon": -8.718127604,
@@ -5415,10 +3091,10 @@
     "006750": {
       "e": [
         [
-          23,
+          14,
           "SAMIL por T. ALONSO",
           "15C",
-          7705
+          5696
         ]
       ],
       "p": {
@@ -5429,14 +3105,7 @@
       }
     },
     "00680": {
-      "e": [
-        [
-          3,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          1054
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.229005723,
         "lon": -8.634356866,
@@ -5447,40 +3116,34 @@
     "006860": {
       "e": [
         [
-          8,
-          "SAMIL por T. ALONSO",
-          "15C",
-          2001
-        ],
-        [
-          20,
+          2,
           "Estrada de Camposancos, 214",
           "11",
-          5470
+          442
         ],
         [
-          22,
+          8,
           "Rúa das Teixugueiras, 38",
           "5B",
-          3051
+          1105
         ],
         [
-          25,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          11122
-        ],
-        [
-          26,
+          9,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          6086
+          1955
         ],
         [
-          47,
+          16,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          5937
+        ],
+        [
+          33,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          13721
+          9181
         ]
       ],
       "p": {
@@ -5488,15 +3151,6 @@
         "lon": -8.722531274,
         "n": "Praza de Compostela",
         "sv": 6860
-      }
-    },
-    "00690": {
-      "e": [],
-      "p": {
-        "lat": 42.233064093,
-        "lon": -8.642742935,
-        "n": "Avda. do Aeroporto  656",
-        "sv": 690
       }
     },
     "006930": {
@@ -5511,64 +3165,52 @@
     "006940": {
       "e": [
         [
-          5,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          1418
+          1,
+          "Rúa do Porriño (fronte 9)",
+          "4A",
+          233
+        ],
+        [
+          8,
+          "REMATA EN PORTANET",
+          "12B",
+          2242
         ],
         [
           10,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          2696
-        ],
-        [
-          14,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          3325
-        ],
-        [
-          19,
-          "REMATA EN PORTANET",
-          "12B",
-          5442
-        ],
-        [
-          23,
           "Rúa do Porriño (fronte 9)",
           "C3d",
-          8434
+          2721
         ],
         [
-          25,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          8636
-        ],
-        [
-          28,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          6321
-        ],
-        [
-          29,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          6010
-        ],
-        [
-          32,
+          13,
           "Estrada de Camposancos, 214",
           "11",
-          8335
+          3481
         ],
         [
-          38,
+          13,
+          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
+          "15A",
+          3756
+        ],
+        [
+          15,
+          "Rúa das Teixugueiras, 38",
+          "5B",
+          4213
+        ],
+        [
+          16,
+          "Rúa do Porriño (fronte 9)",
+          "4C",
+          3422
+        ],
+        [
+          20,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          9166
+          4963
         ]
       ],
       "p": {
@@ -5578,34 +3220,19 @@
         "sv": 6940
       }
     },
-    "006950": {
-      "e": [],
-      "p": {
-        "lat": 42.229280401,
-        "lon": -8.719123549,
-        "n": "Praza de España (cruce Rúa de Pizarro)",
-        "sv": 6950
-      }
-    },
     "006960": {
       "e": [
         [
-          6,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          1453
-        ],
-        [
-          12,
+          1,
           "REMATA EN PORTANET",
           "12B",
-          3542
+          316
         ],
         [
-          19,
+          7,
           "Rúa do Porriño (fronte 9)",
           "4C",
-          4603
+          1571
         ]
       ],
       "p": {
@@ -5616,14 +3243,7 @@
       }
     },
     "006970": {
-      "e": [
-        [
-          3,
-          "Praza de América, 1",
-          "C1",
-          589
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.223781999,
         "lon": -8.735258991,
@@ -5634,22 +3254,16 @@
     "006980": {
       "e": [
         [
-          8,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          2428
-        ],
-        [
-          16,
+          7,
           "SAMIL por T. ALONSO",
           "15C",
-          4325
+          2097
         ],
         [
-          53,
+          38,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          16013
+          11292
         ]
       ],
       "p": {
@@ -5668,28 +3282,19 @@
         "sv": 6990
       }
     },
-    "00700": {
-      "e": [],
-      "p": {
-        "lat": 42.228674047,
-        "lon": -8.633340309,
-        "n": "Avda. do Aeroporto (Colexio)",
-        "sv": 700
-      }
-    },
     "007000": {
       "e": [
         [
-          25,
+          10,
           "URZAIZ - T.VIGO",
           "N1",
-          7235
+          2390
         ],
         [
-          101,
+          87,
           "URZAIZ - T.VIGO",
           "N1",
-          29211
+          24982
         ]
       ],
       "p": {
@@ -5702,10 +3307,10 @@
     "00720": {
       "e": [
         [
-          11,
+          2,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          5880
+          1002
         ]
       ],
       "p": {
@@ -5716,20 +3321,7 @@
       }
     },
     "007200": {
-      "e": [
-        [
-          3,
-          "Estrada de Camposancos, 214",
-          "11",
-          1271
-        ],
-        [
-          10,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          4106
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.231023929,
         "lon": -8.69459232,
@@ -5738,20 +3330,7 @@
       }
     },
     "007220": {
-      "e": [
-        [
-          3,
-          "Estrada de Camposancos, 214",
-          "11",
-          990
-        ],
-        [
-          9,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          3812
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.229736581,
         "lon": -8.691879077,
@@ -5760,20 +3339,7 @@
       }
     },
     "007250": {
-      "e": [
-        [
-          3,
-          "Estrada de Camposancos, 214",
-          "11",
-          1180
-        ],
-        [
-          8,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          3478
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.229533333,
         "lon": -8.684593198,
@@ -5782,20 +3348,7 @@
       }
     },
     "007270": {
-      "e": [
-        [
-          0,
-          "Estrada de Camposancos, 214",
-          "11",
-          67
-        ],
-        [
-          6,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          2726
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.229570145,
         "lon": -8.681232237,
@@ -5804,14 +3357,7 @@
       }
     },
     "007280": {
-      "e": [
-        [
-          5,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          2528
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.228432118,
         "lon": -8.67827376,
@@ -5819,80 +3365,8 @@
         "sv": 7280
       }
     },
-    "007290": {
-      "e": [],
-      "p": {
-        "lat": 42.228411862,
-        "lon": -8.678489489,
-        "n": "Avda. de Ramón Nieto  360",
-        "sv": 7290
-      }
-    },
-    "007300": {
-      "e": [],
-      "p": {
-        "lat": 42.223957681,
-        "lon": -8.673451332,
-        "n": "Avda. de Ramón Nieto  390",
-        "sv": 7300
-      }
-    },
-    "007310": {
-      "e": [],
-      "p": {
-        "lat": 42.223219273,
-        "lon": -8.672272983,
-        "n": "Avda. de Ramón Nieto  406",
-        "sv": 7310
-      }
-    },
-    "007320": {
-      "e": [
-        [
-          4,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          1926
-        ]
-      ],
-      "p": {
-        "lat": 42.224462184,
-        "lon": -8.673842935,
-        "n": "Avda. de Ramón Nieto  475",
-        "sv": 7320
-      }
-    },
-    "007340": {
-      "e": [
-        [
-          4,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          1877
-        ]
-      ],
-      "p": {
-        "lat": 42.223272423,
-        "lon": -8.67216119,
-        "n": "Avda. de Ramón Nieto  503",
-        "sv": 7340
-      }
-    },
     "007350": {
-      "e": [
-        [
-          4,
-          "Estrada de Camposancos, 214",
-          "11",
-          1625
-        ],
-        [
-          10,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          4386
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.231927571,
         "lon": -8.697668814,
@@ -5901,20 +3375,7 @@
       }
     },
     "007370": {
-      "e": [
-        [
-          2,
-          "Estrada de Camposancos, 214",
-          "11",
-          580
-        ],
-        [
-          8,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          3380
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.229607881,
         "lon": -8.686980211,
@@ -5925,10 +3386,10 @@
     "00740": {
       "e": [
         [
-          13,
+          3,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          7524
+          1754
         ]
       ],
       "p": {
@@ -5938,58 +3399,13 @@
         "sv": 740
       }
     },
-    "007410": {
-      "e": [],
-      "p": {
-        "lat": 42.226366639,
-        "lon": -8.752928216,
-        "n": "Rúa de Eduardo Cabello (Igrexa)",
-        "sv": 7410
-      }
-    },
-    "007540": {
-      "e": [],
-      "p": {
-        "lat": 42.226657624,
-        "lon": -8.659447983,
-        "n": "Avda. do Tranvía  100",
-        "sv": 7540
-      }
-    },
-    "007590": {
-      "e": [],
-      "p": {
-        "lat": 42.225201551,
-        "lon": -8.667101684,
-        "n": "Avda. do Tranvía  40",
-        "sv": 7590
-      }
-    },
-    "007680": {
-      "e": [],
-      "p": {
-        "lat": 42.240866745,
-        "lon": -8.669273191,
-        "n": "Rúa San Cristobo  117",
-        "sv": 7680
-      }
-    },
-    "007690": {
-      "e": [],
-      "p": {
-        "lat": 42.235468446,
-        "lon": -8.670649153,
-        "n": "Rúa San Cristobo  11",
-        "sv": 7690
-      }
-    },
     "00770": {
       "e": [
         [
-          10,
+          1,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          5582
+          532
         ]
       ],
       "p": {
@@ -5999,33 +3415,8 @@
         "sv": 770
       }
     },
-    "007710": {
-      "e": [],
-      "p": {
-        "lat": 42.236825775,
-        "lon": -8.669313413,
-        "n": "Rúa San Cristobo  41",
-        "sv": 7710
-      }
-    },
-    "007750": {
-      "e": [],
-      "p": {
-        "lat": 42.243330503,
-        "lon": -8.661852545,
-        "n": "Rúa do Salgueiro  1",
-        "sv": 7750
-      }
-    },
     "00790": {
-      "e": [
-        [
-          9,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          4896
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.237426811,
         "lon": -8.675474476,
@@ -6033,83 +3424,13 @@
         "sv": 790
       }
     },
-    "007930": {
-      "e": [],
-      "p": {
-        "lat": 42.208999211,
-        "lon": -8.765346753,
-        "n": "Rúa de San Paio  136",
-        "sv": 7930
-      }
-    },
-    "007940": {
-      "e": [],
-      "p": {
-        "lat": 42.207987966,
-        "lon": -8.767688321,
-        "n": "Rúa de San Paio  220",
-        "sv": 7940
-      }
-    },
-    "007950": {
-      "e": [],
-      "p": {
-        "lat": 42.206253649,
-        "lon": -8.768742472,
-        "n": "Rúa de San Paio  242",
-        "sv": 7950
-      }
-    },
-    "007960": {
-      "e": [],
-      "p": {
-        "lat": 42.202111343,
-        "lon": -8.769560881,
-        "n": "Rúa de San Paio  284",
-        "sv": 7960
-      }
-    },
-    "007980": {
-      "e": [],
-      "p": {
-        "lat": 42.21430717,
-        "lon": -8.760710185,
-        "n": "Rúa de San Paio  54",
-        "sv": 7980
-      }
-    },
-    "007990": {
-      "e": [],
-      "p": {
-        "lat": 42.212612622,
-        "lon": -8.760868435,
-        "n": "Rúa de San Paio  76",
-        "sv": 7990
-      }
-    },
-    "008010": {
-      "e": [
-        [
-          1,
-          "S. BADIA - TVA DE VIGO",
-          "5B",
-          320
-        ]
-      ],
-      "p": {
-        "lat": 42.245018172,
-        "lon": -8.703349646,
-        "n": "Rúa de Sanjurjo Badía  106",
-        "sv": 8010
-      }
-    },
     "008020": {
       "e": [
         [
-          37,
+          23,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          10789
+          6286
         ]
       ],
       "p": {
@@ -6119,29 +3440,13 @@
         "sv": 8020
       }
     },
-    "008030": {
-      "e": [
-        [
-          0,
-          "S. BADIA - TVA DE VIGO",
-          "5B",
-          102
-        ]
-      ],
-      "p": {
-        "lat": 42.246056261,
-        "lon": -8.701684825,
-        "n": "Rúa de Sanjurjo Badía  136",
-        "sv": 8030
-      }
-    },
     "008040": {
       "e": [
         [
-          36,
+          22,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          10455
+          5761
         ]
       ],
       "p": {
@@ -6151,29 +3456,13 @@
         "sv": 8040
       }
     },
-    "008050": {
-      "e": [
-        [
-          2,
-          "S. BADIA - TVA DE VIGO",
-          "5B",
-          421
-        ]
-      ],
-      "p": {
-        "lat": 42.247765296,
-        "lon": -8.698918203,
-        "n": "Rúa de Sanjurjo Badía  202",
-        "sv": 8050
-      }
-    },
     "008060": {
       "e": [
         [
-          38,
+          24,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          11111
+          6441
         ]
       ],
       "p": {
@@ -6184,14 +3473,7 @@
       }
     },
     "008100": {
-      "e": [
-        [
-          4,
-          "RETIRA EN PORTANET",
-          "7",
-          2241
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.160735669,
         "lon": -8.709771124,
@@ -6199,31 +3481,8 @@
         "sv": 8100
       }
     },
-    "008110": {
-      "e": [
-        [
-          3,
-          "SEOANE por CAMELIAS",
-          "7",
-          1768
-        ]
-      ],
-      "p": {
-        "lat": 42.160670051,
-        "lon": -8.709878412,
-        "n": "Estrada da Gándara (Seoane)",
-        "sv": 8110
-      }
-    },
     "00820": {
-      "e": [
-        [
-          9,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          4544
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.234766626,
         "lon": -8.671305131,
@@ -6232,14 +3491,7 @@
       }
     },
     "008200": {
-      "e": [
-        [
-          11,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          7965
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.214714337,
         "lon": -8.723068388,
@@ -6248,14 +3500,7 @@
       }
     },
     "008210": {
-      "e": [
-        [
-          11,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          8204
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.214377129,
         "lon": -8.725964538,
@@ -6263,43 +3508,19 @@
         "sv": 8210
       }
     },
-    "008240": {
-      "e": [],
-      "p": {
-        "lat": 42.243382567,
-        "lon": -8.674125307,
-        "n": "Subida á Madroa (Urbanización)",
-        "sv": 8240
-      }
-    },
-    "008250": {
-      "e": [],
-      "p": {
-        "lat": 42.242669731,
-        "lon": -8.670096629,
-        "n": "Subida á Madroa  15",
-        "sv": 8250
-      }
-    },
     "008330": {
       "e": [
         [
-          9,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          2860
-        ],
-        [
-          18,
+          8,
           "SAMIL por T. ALONSO",
           "15C",
-          4937
+          2660
         ],
         [
-          55,
+          41,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          16655
+          12134
         ]
       ],
       "p": {
@@ -6309,29 +3530,13 @@
         "sv": 8330
       }
     },
-    "008370": {
-      "e": [
-        [
-          2,
-          "Rúa de Eduardo Cabello (fronte Igrexa)",
-          "C3d",
-          586
-        ]
-      ],
-      "p": {
-        "lat": 42.223984208,
-        "lon": -8.751326546,
-        "n": "Rúa de Tomás A. Alonso  220",
-        "sv": 8370
-      }
-    },
     "00840": {
       "e": [
         [
-          15,
+          5,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          7942
+          2950
         ]
       ],
       "p": {
@@ -6341,24 +3546,8 @@
         "sv": 840
       }
     },
-    "008410": {
-      "e": [],
-      "p": {
-        "lat": 42.218006346,
-        "lon": -8.754154367,
-        "n": "Rúa de Tomás Paredes (fronte 108)",
-        "sv": 8410
-      }
-    },
     "008420": {
-      "e": [
-        [
-          12,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          4182
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.218031265,
         "lon": -8.754258995,
@@ -6366,31 +3555,8 @@
         "sv": 8420
       }
     },
-    "008430": {
-      "e": [
-        [
-          1,
-          "Rúa de Eduardo Cabello (fronte Igrexa)",
-          "C3d",
-          318
-        ]
-      ],
-      "p": {
-        "lat": 42.221229518,
-        "lon": -8.753411657,
-        "n": "Rúa de Tomás Paredes  9",
-        "sv": 8430
-      }
-    },
     "008440": {
-      "e": [
-        [
-          13,
-          "Rúa do Porriño (fronte 9)",
-          "C3i",
-          4279
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.220192578,
         "lon": -8.754164587,
@@ -6399,14 +3565,7 @@
       }
     },
     "008450": {
-      "e": [
-        [
-          6,
-          "Praza de América, 1",
-          "C1",
-          1722
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.231511437,
         "lon": -8.732178,
@@ -6415,14 +3574,7 @@
       }
     },
     "008460": {
-      "e": [
-        [
-          3,
-          "Praza de América, 1",
-          "C1",
-          751
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.227500225,
         "lon": -8.734096707,
@@ -6431,14 +3583,7 @@
       }
     },
     "008470": {
-      "e": [
-        [
-          5,
-          "Praza de América, 1",
-          "C1",
-          1428
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.234106639,
         "lon": -8.731302569,
@@ -6447,14 +3592,7 @@
       }
     },
     "008480": {
-      "e": [
-        [
-          6,
-          "Praza de América, 1",
-          "C1",
-          1439
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.229616766,
         "lon": -8.732861043,
@@ -6465,16 +3603,16 @@
     "008490": {
       "e": [
         [
-          33,
+          19,
           "URZAIZ - T.VIGO",
           "N1",
-          9471
+          4790
         ],
         [
-          109,
+          95,
           "URZAIZ - T.VIGO",
           "N1",
-          31441
+          27231
         ]
       ],
       "p": {
@@ -6485,14 +3623,7 @@
       }
     },
     "00850": {
-      "e": [
-        [
-          8,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          4029
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.23630176,
         "lon": -8.665791599,
@@ -6501,20 +3632,7 @@
       }
     },
     "008500": {
-      "e": [
-        [
-          9,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          4481
-        ],
-        [
-          11,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          2841
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.238455548,
         "lon": -8.703814812,
@@ -6525,16 +3643,16 @@
     "008510": {
       "e": [
         [
-          30,
+          15,
           "URZAIZ - T.VIGO",
           "N1",
-          8419
+          3563
         ],
         [
-          106,
+          91,
           "URZAIZ - T.VIGO",
           "N1",
-          30383
+          26180
         ]
       ],
       "p": {
@@ -6545,20 +3663,7 @@
       }
     },
     "008520": {
-      "e": [
-        [
-          9,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          4774
-        ],
-        [
-          12,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          2907
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.241332883,
         "lon": -8.702059906,
@@ -6569,16 +3674,16 @@
     "008530": {
       "e": [
         [
-          31,
+          16,
           "URZAIZ - T.VIGO",
           "N1",
-          8759
+          4187
         ],
         [
-          107,
+          92,
           "URZAIZ - T.VIGO",
           "N1",
-          30726
+          26519
         ]
       ],
       "p": {
@@ -6589,20 +3694,7 @@
       }
     },
     "008540": {
-      "e": [
-        [
-          6,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          3512
-        ],
-        [
-          8,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          2094
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.242844316,
         "lon": -8.698295825,
@@ -6613,16 +3705,16 @@
     "008550": {
       "e": [
         [
-          35,
+          20,
           "URZAIZ - T.VIGO",
           "N1",
-          9957
+          5170
         ],
         [
-          111,
+          96,
           "URZAIZ - T.VIGO",
           "N1",
-          31932
+          27621
         ]
       ],
       "p": {
@@ -6633,20 +3725,7 @@
       }
     },
     "008560": {
-      "e": [
-        [
-          6,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          3761
-        ],
-        [
-          9,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          2307
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.24409871,
         "lon": -8.69614733,
@@ -6655,20 +3734,7 @@
       }
     },
     "008570": {
-      "e": [
-        [
-          5,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          3052
-        ],
-        [
-          7,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          1656
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.246143319,
         "lon": -8.69359937,
@@ -6679,16 +3745,16 @@
     "008580": {
       "e": [
         [
-          29,
+          15,
           "URZAIZ - T.VIGO",
           "N1",
-          8094
+          3676
         ],
         [
-          105,
+          91,
           "URZAIZ - T.VIGO",
           "N1",
-          30058
+          26046
         ]
       ],
       "p": {
@@ -6699,20 +3765,7 @@
       }
     },
     "008590": {
-      "e": [
-        [
-          11,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          4885
-        ],
-        [
-          14,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          3478
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.233681224,
         "lon": -8.706702136,
@@ -6721,20 +3774,7 @@
       }
     },
     "008600": {
-      "e": [
-        [
-          10,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          4500
-        ],
-        [
-          13,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          3113
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.236350093,
         "lon": -8.70429745,
@@ -6745,16 +3785,16 @@
     "008610": {
       "e": [
         [
-          27,
+          13,
           "URZAIZ - T.VIGO",
           "N1",
-          7574
+          3254
         ],
         [
-          103,
+          89,
           "URZAIZ - T.VIGO",
           "N1",
-          29529
+          25542
         ]
       ],
       "p": {
@@ -6767,16 +3807,16 @@
     "008620": {
       "e": [
         [
-          29,
+          14,
           "URZAIZ - T.VIGO",
           "N1",
-          8151
+          3294
         ],
         [
-          105,
+          90,
           "URZAIZ - T.VIGO",
           "N1",
-          30112
+          25912
         ]
       ],
       "p": {
@@ -6790,45 +3830,15 @@
       "e": [
         [
           1,
-          "SAMIL por T. ALONSO",
-          "15C",
-          217
-        ],
-        [
-          6,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          1545
-        ],
-        [
-          11,
-          "Estrada de Camposancos, 214",
-          "11",
-          3569
-        ],
-        [
-          14,
           "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
           "15A",
-          5596
+          387
         ],
         [
-          14,
-          "Rúa do Porriño (fronte 9)",
-          "C3d",
-          5995
-        ],
-        [
-          16,
+          7,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          9004
-        ],
-        [
-          18,
-          "Rúa da Pedra Seixa (fronte Colexio)",
-          "5A",
-          4229
+          3782
         ]
       ],
       "p": {
@@ -6838,31 +3848,8 @@
         "sv": 8630
       }
     },
-    "008660": {
-      "e": [
-        [
-          1,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          403
-        ]
-      ],
-      "p": {
-        "lat": 42.168290977,
-        "lon": -8.68342947,
-        "n": "Química (CUVI)",
-        "sv": 8660
-      }
-    },
     "008670": {
-      "e": [
-        [
-          1,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          639
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.167687661,
         "lon": -8.685994335,
@@ -6870,24 +3857,8 @@
         "sv": 8670
       }
     },
-    "008680": {
-      "e": [],
-      "p": {
-        "lat": 42.169603028,
-        "lon": -8.680108895,
-        "n": "Económicas e Empresariais (CUVI)",
-        "sv": 8680
-      }
-    },
     "00870": {
-      "e": [
-        [
-          8,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          4037
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.23543058,
         "lon": -8.66197943,
@@ -6895,86 +3866,19 @@
         "sv": 870
       }
     },
-    "008700": {
-      "e": [],
-      "p": {
-        "lat": 42.167963445,
-        "lon": -8.688421342,
-        "n": "Enxeñeiros (CUVI)",
-        "sv": 8700
-      }
-    },
-    "008710": {
-      "e": [],
-      "p": {
-        "lat": 42.167985106,
-        "lon": -8.688425395,
-        "n": "Universidade.",
-        "sv": 8710
-      }
-    },
-    "008720": {
-      "e": [
-        [
-          0,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          200
-        ]
-      ],
-      "p": {
-        "lat": 42.169678809,
-        "lon": -8.679104749,
-        "n": "Humanidades (CUVI)",
-        "sv": 8720
-      }
-    },
-    "008740": {
-      "e": [],
-      "p": {
-        "lat": 42.170123888,
-        "lon": -8.687270393,
-        "n": "Telecomunicacións (CUVI)",
-        "sv": 8740
-      }
-    },
     "008750": {
       "e": [
         [
-          2,
-          "SAMIL por T. ALONSO",
-          "15C",
-          554
-        ],
-        [
-          2,
-          "GARCÍA BARBÓN NO ACTIVA",
-          "9B",
-          393
-        ],
-        [
-          8,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          1766
-        ],
-        [
-          11,
-          "Estrada de Camposancos, 214",
-          "11",
-          3228
-        ],
-        [
-          18,
+          4,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          4289
+          716
         ],
         [
-          18,
+          10,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          9035
+          4676
         ]
       ],
       "p": {
@@ -6988,45 +3892,21 @@
       "e": [
         [
           4,
-          "SAMIL por T. ALONSO",
-          "15C",
-          986
-        ],
-        [
-          4,
-          "GARCÍA BARBÓN NO ACTIVA",
-          "9B",
-          812
-        ],
-        [
-          10,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          2185
-        ],
-        [
-          15,
-          "Estrada de Camposancos, 214",
-          "11",
-          3860
-        ],
-        [
-          20,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          9727
-        ],
-        [
-          21,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          4893
+          912
         ],
         [
-          95,
+          11,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          4739
+        ],
+        [
+          81,
           "URZAIZ - T.VIGO",
           "N1",
-          27805
+          23732
         ]
       ],
       "p": {
@@ -7039,28 +3919,16 @@
     "008820": {
       "e": [
         [
-          6,
-          "REMATA EN PORTANET",
-          "12B",
-          1653
-        ],
-        [
-          13,
-          "Praza de América, 1",
-          "C1",
-          3563
-        ],
-        [
-          22,
+          8,
           "URZAIZ - T.VIGO",
           "N1",
-          6532
+          2175
         ],
         [
-          98,
+          84,
           "URZAIZ - T.VIGO",
           "N1",
-          28551
+          24495
         ]
       ],
       "p": {
@@ -7073,16 +3941,16 @@
     "008840": {
       "e": [
         [
-          23,
+          8,
           "URZAIZ - T.VIGO",
           "N1",
-          6796
+          1992
         ],
         [
-          99,
+          85,
           "URZAIZ - T.VIGO",
           "N1",
-          28798
+          24552
         ]
       ],
       "p": {
@@ -7096,39 +3964,15 @@
       "e": [
         [
           1,
-          "SAMIL por T. ALONSO",
-          "15C",
-          203
-        ],
-        [
-          1,
-          "GARCÍA BARBÓN NO ACTIVA",
-          "9B",
-          108
-        ],
-        [
-          6,
-          "Rúa do Porriño (fronte 9)",
-          "4C",
-          1417
-        ],
-        [
-          10,
-          "Estrada de Camposancos, 214",
-          "11",
-          2877
-        ],
-        [
-          17,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          4124
+          144
         ],
         [
-          17,
+          7,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          8762
+          3506
         ]
       ],
       "p": {
@@ -7141,16 +3985,10 @@
     "008870": {
       "e": [
         [
-          15,
+          76,
           "URZAIZ - T.VIGO",
           "N1",
-          4429
-        ],
-        [
-          91,
-          "URZAIZ - T.VIGO",
-          "N1",
-          26820
+          22422
         ]
       ],
       "p": {
@@ -7163,16 +4001,16 @@
     "008880": {
       "e": [
         [
-          17,
+          3,
           "URZAIZ - T.VIGO",
           "N1",
-          5137
+          682
         ],
         [
-          93,
+          79,
           "URZAIZ - T.VIGO",
           "N1",
-          27187
+          23085
         ]
       ],
       "p": {
@@ -7187,20 +4025,8 @@
         [
           3,
           "Rúa do Porriño (fronte 9)",
-          "4A",
-          750
-        ],
-        [
-          9,
-          "REMATA EN PORTANET",
-          "12B",
-          2380
-        ],
-        [
-          16,
-          "Rúa do Porriño (fronte 9)",
           "4C",
-          3686
+          777
         ]
       ],
       "p": {
@@ -7211,14 +4037,7 @@
       }
     },
     "00890": {
-      "e": [
-        [
-          5,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          2903
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.232066419,
         "lon": -8.653842977,
@@ -7231,20 +4050,8 @@
         [
           2,
           "Rúa do Porriño (fronte 9)",
-          "4A",
-          494
-        ],
-        [
-          8,
-          "REMATA EN PORTANET",
-          "12B",
-          2119
-        ],
-        [
-          15,
-          "Rúa do Porriño (fronte 9)",
           "4C",
-          3621
+          433
         ]
       ],
       "p": {
@@ -7257,16 +4064,16 @@
     "008910": {
       "e": [
         [
-          16,
+          2,
           "URZAIZ - T.VIGO",
           "N1",
-          4735
+          403
         ],
         [
-          93,
+          78,
           "URZAIZ - T.VIGO",
           "N1",
-          27124
+          22835
         ]
       ],
       "p": {
@@ -7276,24 +4083,8 @@
         "sv": 8910
       }
     },
-    "008970": {
-      "e": [],
-      "p": {
-        "lat": 42.197425383,
-        "lon": -8.713700535,
-        "n": "Rúa do Seixo  45",
-        "sv": 8970
-      }
-    },
     "008980": {
-      "e": [
-        [
-          8,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          5773
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.197532685,
         "lon": -8.713614705,
@@ -7301,24 +4092,8 @@
         "sv": 8980
       }
     },
-    "008990": {
-      "e": [],
-      "p": {
-        "lat": 42.200673849,
-        "lon": -8.714185609,
-        "n": "Rúa do Seixo  75",
-        "sv": 8990
-      }
-    },
     "0090": {
-      "e": [
-        [
-          2,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          631
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.225956918,
         "lon": -8.63286469,
@@ -7327,14 +4102,7 @@
       }
     },
     "00900": {
-      "e": [
-        [
-          5,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          2394
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.233527998,
         "lon": -8.648237616,
@@ -7343,14 +4111,7 @@
       }
     },
     "009000": {
-      "e": [
-        [
-          9,
-          "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
-          "A",
-          6116
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.200719549,
         "lon": -8.714115872,
@@ -7359,14 +4120,7 @@
       }
     },
     "00920": {
-      "e": [
-        [
-          4,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          1784
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.233499069,
         "lon": -8.643325214,
@@ -7374,24 +4128,8 @@
         "sv": 920
       }
     },
-    "00930": {
-      "e": [],
-      "p": {
-        "lat": 42.231979036,
-        "lon": -8.65372496,
-        "n": "Avda. do Aeroporto  570",
-        "sv": 930
-      }
-    },
     "00940": {
-      "e": [
-        [
-          3,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          1385
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.230493878,
         "lon": -8.638023273,
@@ -7399,31 +4137,13 @@
         "sv": 940
       }
     },
-    "00950": {
-      "e": [],
-      "p": {
-        "lat": 42.233626818,
-        "lon": -8.647811163,
-        "n": "Avda. do Aeroporto  614",
-        "sv": 950
-      }
-    },
-    "00960": {
-      "e": [],
-      "p": {
-        "lat": 42.230918888,
-        "lon": -8.638532893,
-        "n": "Avda. do Aeroporto  686",
-        "sv": 960
-      }
-    },
     "00970": {
       "e": [
         [
-          13,
+          4,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          6975
+          2120
         ]
       ],
       "p": {
