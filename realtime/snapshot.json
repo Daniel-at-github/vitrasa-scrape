@@ -3,13 +3,13 @@
   "format_version": 1,
   "meta": {
     "counts": {
-      "estimaciones": 64,
+      "estimaciones": 48,
       "failed": 0,
-      "ok": 1026,
-      "requested": 1026,
+      "ok": 1029,
+      "requested": 1029,
       "skipped_no_realtime_id": 76,
-      "skipped_no_scheduled_service": 52,
-      "stops_with_estimations": 47
+      "skipped_no_scheduled_service": 49,
+      "stops_with_estimations": 31
     },
     "description": "Vitrasa realtime snapshot: next-arrival estimations for every queried stop. Git-scraped: one commit per run.",
     "encoding": "ISO-8859-1",
@@ -210,14 +210,7 @@
       }
     },
     "001220": {
-      "e": [
-        [
-          8,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          2484
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.247097055,
         "lon": -8.693109251,
@@ -235,14 +228,7 @@
       }
     },
     "001240": {
-      "e": [
-        [
-          7,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          2205
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.249128205,
         "lon": -8.69514773,
@@ -334,10 +320,10 @@
     "001330": {
       "e": [
         [
-          59,
+          45,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          20170
+          16182
         ]
       ],
       "p": {
@@ -350,10 +336,10 @@
     "001340": {
       "e": [
         [
-          56,
+          42,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          19420
+          15373
         ]
       ],
       "p": {
@@ -375,16 +361,16 @@
     "001360": {
       "e": [
         [
-          35,
+          22,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          9777
+          5912
         ],
         [
-          85,
+          71,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          27799
+          23841
         ]
       ],
       "p": {
@@ -406,16 +392,16 @@
     "001390": {
       "e": [
         [
-          38,
+          25,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          11052
+          6837
         ],
         [
-          88,
+          73,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          29160
+          24839
         ]
       ],
       "p": {
@@ -437,16 +423,16 @@
     "001400": {
       "e": [
         [
-          39,
+          26,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          11298
+          7381
         ],
         [
-          89,
+          75,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          29408
+          25450
         ]
       ],
       "p": {
@@ -459,10 +445,10 @@
     "001410": {
       "e": [
         [
-          58,
+          44,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          19998
+          15962
         ]
       ],
       "p": {
@@ -556,10 +542,10 @@
     "0014117": {
       "e": [
         [
-          65,
+          51,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          22298
+          18291
         ]
       ],
       "p": {
@@ -572,10 +558,10 @@
     "0014119": {
       "e": [
         [
-          65,
+          51,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          22286
+          18359
         ]
       ],
       "p": {
@@ -588,16 +574,16 @@
     "0014122": {
       "e": [
         [
-          22,
+          10,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          6573
+          2709
         ],
         [
-          73,
+          59,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          24586
+          20588
         ]
       ],
       "p": {
@@ -680,14 +666,7 @@
       }
     },
     "0014132": {
-      "e": [
-        [
-          5,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          1912
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.249307631,
         "lon": -8.696542008,
@@ -900,15 +879,6 @@
         "lon": -8.729707944,
         "n": "Avda. das Camelias  114",
         "sv": 14166
-      }
-    },
-    "0014167": {
-      "e": [],
-      "p": {
-        "lat": 42.225279021,
-        "lon": -8.751908648,
-        "n": "Beiramar - Pescadores",
-        "sv": 14167
       }
     },
     "0014168": {
@@ -1238,10 +1208,10 @@
     "0014206": {
       "e": [
         [
-          58,
+          45,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          19993
+          16067
         ]
       ],
       "p": {
@@ -1402,6 +1372,24 @@
         "lon": -8.668947597,
         "n": "Rúa San Cristobo  90",
         "sv": 14233
+      }
+    },
+    "0014236": {
+      "e": [],
+      "p": {
+        "lat": 42.196308523,
+        "lon": -8.723526935,
+        "n": "Rúa de Manuel Cominges (fronte 112)",
+        "sv": 14236
+      }
+    },
+    "0014237": {
+      "e": [],
+      "p": {
+        "lat": 42.196119748,
+        "lon": -8.723457198,
+        "n": "Rúa de Manuel Cominges  134",
+        "sv": 14237
       }
     },
     "0014238": {
@@ -2251,14 +2239,7 @@
       }
     },
     "0014396": {
-      "e": [
-        [
-          1,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          314
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.239965365,
         "lon": -8.708024282,
@@ -2278,16 +2259,16 @@
     "0014398": {
       "e": [
         [
-          30,
+          18,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          8360
+          4602
         ],
         [
-          80,
+          67,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          26316
+          22433
         ]
       ],
       "p": {
@@ -2579,10 +2560,10 @@
     "001490": {
       "e": [
         [
-          56,
+          42,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          19441
+          15162
         ]
       ],
       "p": {
@@ -2685,16 +2666,16 @@
     "001500": {
       "e": [
         [
-          35,
+          23,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          10044
+          6174
         ],
         [
-          85,
+          72,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          28072
+          24114
         ]
       ],
       "p": {
@@ -3229,10 +3210,10 @@
     "0020012": {
       "e": [
         [
-          57,
+          43,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          19671
+          15602
         ]
       ],
       "p": {
@@ -3245,16 +3226,16 @@
     "0020013": {
       "e": [
         [
-          34,
+          22,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          9830
+          6047
         ],
         [
-          84,
+          71,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          27809
+          23931
         ]
       ],
       "p": {
@@ -3858,6 +3839,15 @@
         "sv": 220
       }
     },
+    "002200": {
+      "e": [],
+      "p": {
+        "lat": 42.22271748,
+        "lon": -8.656176614,
+        "n": "Avda. de Santa Mariña  110",
+        "sv": 2200
+      }
+    },
     "002210": {
       "e": [],
       "p": {
@@ -3892,6 +3882,15 @@
         "lon": -8.662773458,
         "n": "Avda. de Santa Mariña  77",
         "sv": 2240
+      }
+    },
+    "002250": {
+      "e": [],
+      "p": {
+        "lat": 42.220826115,
+        "lon": -8.659651094,
+        "n": "Avda. de Santa Mariña (cruce Camiño do Narxo)",
+        "sv": 2250
       }
     },
     "002260": {
@@ -4135,15 +4134,6 @@
         "lon": -8.687025359,
         "n": "Estrada de Bembrive  238",
         "sv": 2520
-      }
-    },
-    "002540": {
-      "e": [],
-      "p": {
-        "lat": 42.22513153,
-        "lon": -8.751597027,
-        "n": "Bouzas (Rotonda de Las Anclas)",
-        "sv": 2540
       }
     },
     "002550": {
@@ -6514,14 +6504,7 @@
       }
     },
     "005500": {
-      "e": [
-        [
-          3,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          820
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.24178025,
         "lon": -8.706720936,
@@ -6566,14 +6549,7 @@
       }
     },
     "005560": {
-      "e": [
-        [
-          2,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          399
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.236896919,
         "lon": -8.712902905,
@@ -6591,14 +6567,7 @@
       }
     },
     "005580": {
-      "e": [
-        [
-          1,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          363
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.238267348,
         "lon": -8.709873166,
@@ -6627,10 +6596,10 @@
     "005600": {
       "e": [
         [
-          62,
+          48,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          21158
+          17195
         ]
       ],
       "p": {
@@ -6652,16 +6621,16 @@
     "005620": {
       "e": [
         [
-          32,
+          19,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          8846
+          5023
         ],
         [
-          82,
+          68,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          26837
+          22900
         ]
       ],
       "p": {
@@ -6674,10 +6643,10 @@
     "005630": {
       "e": [
         [
-          61,
+          47,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          20892
+          16888
         ]
       ],
       "p": {
@@ -6690,16 +6659,16 @@
     "005640": {
       "e": [
         [
-          33,
+          21,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          9198
+          5369
         ],
         [
-          83,
+          69,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          27192
+          23256
         ]
       ],
       "p": {
@@ -6712,10 +6681,10 @@
     "005650": {
       "e": [
         [
-          60,
+          46,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          20483
+          16476
         ]
       ],
       "p": {
@@ -6746,16 +6715,16 @@
     "005680": {
       "e": [
         [
-          29,
+          17,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          8000
+          4193
         ],
         [
-          79,
+          65,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          25981
+          22044
         ]
       ],
       "p": {
@@ -6768,10 +6737,10 @@
     "005690": {
       "e": [
         [
-          63,
+          49,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          21377
+          17416
         ]
       ],
       "p": {
@@ -6793,16 +6762,16 @@
     "005700": {
       "e": [
         [
-          30,
+          18,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          8440
+          4587
         ],
         [
-          81,
+          67,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          26441
+          22464
         ]
       ],
       "p": {
@@ -6833,16 +6802,16 @@
     "005720": {
       "e": [
         [
-          21,
+          9,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          6404
+          2525
         ],
         [
-          72,
+          58,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          24429
+          20432
         ]
       ],
       "p": {
@@ -6855,10 +6824,10 @@
     "005730": {
       "e": [
         [
-          66,
+          52,
           "P.ESPAÑA - G.ESPINO por P.RICO",
           "H2",
-          22846
+          18883
         ]
       ],
       "p": {
@@ -6871,16 +6840,16 @@
     "005740": {
       "e": [
         [
-          20,
+          7,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          6108
+          2195
         ],
         [
-          70,
+          56,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          24149
+          20146
         ]
       ],
       "p": {
@@ -6893,16 +6862,16 @@
     "005750": {
       "e": [
         [
-          18,
+          5,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          5837
+          1775
         ],
         [
-          68,
+          54,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          23897
+          19888
         ]
       ],
       "p": {
@@ -7180,6 +7149,15 @@
         "lon": -8.73623433,
         "n": "Rúa de Manuel Cominges  22",
         "sv": 6050
+      }
+    },
+    "006060": {
+      "e": [],
+      "p": {
+        "lat": 42.196716802,
+        "lon": -8.729966982,
+        "n": "Rúa de Manuel Cominges  135",
+        "sv": 6060
       }
     },
     "006080": {
@@ -7527,16 +7505,16 @@
     "006570": {
       "e": [
         [
-          26,
+          14,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          7191
+          3685
         ],
         [
-          76,
+          63,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          25172
+          21624
         ]
       ],
       "p": {
@@ -7549,16 +7527,16 @@
     "006580": {
       "e": [
         [
-          28,
+          15,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          7655
+          3862
         ],
         [
-          78,
+          64,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          25629
+          21697
         ]
       ],
       "p": {
@@ -8721,14 +8699,7 @@
       }
     },
     "008010": {
-      "e": [
-        [
-          4,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          1371
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.245018172,
         "lon": -8.703349646,
@@ -8746,14 +8717,7 @@
       }
     },
     "008030": {
-      "e": [
-        [
-          4,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          1410
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.246056261,
         "lon": -8.701684825,
@@ -8771,14 +8735,7 @@
       }
     },
     "008050": {
-      "e": [
-        [
-          5,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          1704
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.247765296,
         "lon": -8.698918203,
@@ -9129,14 +9086,7 @@
       }
     },
     "008500": {
-      "e": [
-        [
-          11,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          3762
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.238455548,
         "lon": -8.703814812,
@@ -9154,14 +9104,7 @@
       }
     },
     "008520": {
-      "e": [
-        [
-          10,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          3394
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.241332883,
         "lon": -8.702059906,
@@ -9179,14 +9122,7 @@
       }
     },
     "008540": {
-      "e": [
-        [
-          9,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          2878
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.242844316,
         "lon": -8.698295825,
@@ -9204,14 +9140,7 @@
       }
     },
     "008560": {
-      "e": [
-        [
-          9,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          2844
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.24409871,
         "lon": -8.69614733,
@@ -9220,14 +9149,7 @@
       }
     },
     "008570": {
-      "e": [
-        [
-          7,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          2529
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.246143319,
         "lon": -8.69359937,
@@ -9247,10 +9169,10 @@
     "008590": {
       "e": [
         [
-          13,
+          0,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          4389
+          157
         ]
       ],
       "p": {
@@ -9270,14 +9192,7 @@
       }
     },
     "008600": {
-      "e": [
-        [
-          12,
-          "HOSPITAL ALVARO CUNQUEIRO",
-          "H2",
-          4026
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.236350093,
         "lon": -8.70429745,
@@ -9306,16 +9221,16 @@
     "008630": {
       "e": [
         [
-          24,
+          12,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          6868
+          3019
         ],
         [
-          74,
+          60,
           "HOSPITAL ALVARO CUNQUEIRO",
           "H2",
-          24872
+          20881
         ]
       ],
       "p": {
