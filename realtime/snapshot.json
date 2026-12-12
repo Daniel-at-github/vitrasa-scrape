@@ -3,13 +3,13 @@
   "format_version": 1,
   "meta": {
     "counts": {
-      "estimaciones": 349,
+      "estimaciones": 230,
       "failed": 0,
-      "ok": 190,
-      "requested": 190,
+      "ok": 139,
+      "requested": 139,
       "skipped_no_realtime_id": 77,
-      "skipped_no_scheduled_service": 889,
-      "stops_with_estimations": 176
+      "skipped_no_scheduled_service": 940,
+      "stops_with_estimations": 126
     },
     "description": "Vitrasa realtime snapshot: next-arrival estimations for every queried stop. Git-scraped: one commit per run.",
     "encoding": "ISO-8859-1",
@@ -59,16 +59,16 @@
     "001010": {
       "e": [
         [
-          3,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          1565
-        ],
-        [
-          26,
+          15,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          9574
+          5961
+        ],
+        [
+          99,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          28035
         ]
       ],
       "p": {
@@ -81,16 +81,16 @@
     "001020": {
       "e": [
         [
-          4,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          1780
-        ],
-        [
-          26,
+          15,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          9760
+          6172
+        ],
+        [
+          99,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          28243
         ]
       ],
       "p": {
@@ -103,16 +103,16 @@
     "001040": {
       "e": [
         [
-          1,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          616
-        ],
-        [
-          24,
+          13,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          8566
+          4909
+        ],
+        [
+          97,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          26993
         ]
       ],
       "p": {
@@ -125,16 +125,16 @@
     "001060": {
       "e": [
         [
-          2,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          1036
-        ],
-        [
-          25,
+          13,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          8946
+          5305
+        ],
+        [
+          98,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          27385
         ]
       ],
       "p": {
@@ -147,16 +147,16 @@
     "001070": {
       "e": [
         [
-          3,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          1316
-        ],
-        [
-          26,
+          14,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          9338
+          5721
+        ],
+        [
+          98,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          27797
         ]
       ],
       "p": {
@@ -169,28 +169,28 @@
     "001150": {
       "e": [
         [
-          23,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          6686
-        ],
-        [
-          24,
+          8,
           "PRAZA AMÉRICA",
           "C1",
-          4736
+          2005
         ],
         [
-          55,
-          "PRAZA AMÉRICA",
-          "C1",
-          10732
-        ],
-        [
-          110,
+          9,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          26759
+          2561
+        ],
+        [
+          39,
+          "PRAZA AMÉRICA",
+          "C1",
+          7686
+        ],
+        [
+          95,
+          "P. AMERICA - URZAIZ - G.ESPINO",
+          "N4",
+          24443
         ]
       ],
       "p": {
@@ -203,16 +203,10 @@
     "001230": {
       "e": [
         [
-          3,
+          73,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          820
-        ],
-        [
-          89,
-          "TORRECEDEIRA-SAMIL",
-          "N1",
-          22681
+          18678
         ]
       ],
       "p": {
@@ -223,26 +217,7 @@
       }
     },
     "001250": {
-      "e": [
-        [
-          9,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          3665
-        ],
-        [
-          13,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          3216
-        ],
-        [
-          26,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          8442
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.219730396,
         "lon": -8.737456513,
@@ -253,10 +228,10 @@
     "001260": {
       "e": [
         [
-          54,
+          38,
           "URZAIZ - T.VIGO",
           "N1",
-          14328
+          10938
         ]
       ],
       "p": {
@@ -267,26 +242,7 @@
       }
     },
     "001270": {
-      "e": [
-        [
-          9,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          3739
-        ],
-        [
-          14,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          3634
-        ],
-        [
-          27,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          8646
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.218704937,
         "lon": -8.74254446,
@@ -297,10 +253,10 @@
     "001280": {
       "e": [
         [
-          52,
+          37,
           "URZAIZ - T.VIGO",
           "N1",
-          13892
+          10613
         ]
       ],
       "p": {
@@ -313,28 +269,10 @@
     "001290": {
       "e": [
         [
-          10,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          4034
-        ],
-        [
-          16,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          3929
-        ],
-        [
-          29,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          8879
-        ],
-        [
-          69,
+          54,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          18583
+          14502
         ]
       ],
       "p": {
@@ -347,28 +285,22 @@
     "001300": {
       "e": [
         [
-          11,
+          1,
           "Rúa das Teixugueiras, 38",
           "5B",
-          4624
+          367
         ],
         [
-          17,
+          2,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          4462
+          720
         ],
         [
-          31,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          9434
-        ],
-        [
-          71,
+          56,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          19122
+          15205
         ]
       ],
       "p": {
@@ -381,22 +313,16 @@
     "001310": {
       "e": [
         [
-          7,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          2424
-        ],
-        [
-          51,
+          35,
           "URZAIZ - T.VIGO",
           "N1",
-          14599
+          10145
         ],
         [
-          94,
+          80,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          24306
+          20572
         ]
       ],
       "p": {
@@ -409,10 +335,10 @@
     "001320": {
       "e": [
         [
-          49,
+          33,
           "URZAIZ - T.VIGO",
           "N1",
-          13955
+          9612
         ]
       ],
       "p": {
@@ -422,44 +348,13 @@
         "sv": 1320
       }
     },
-    "001360": {
-      "e": [],
-      "p": {
-        "lat": 42.219613217,
-        "lon": -8.732629194,
-        "n": "Avda. de Castrelos  16",
-        "sv": 1360
-      }
-    },
-    "001390": {
-      "e": [
-        [
-          1,
-          "REMATA EN PORTANET",
-          "12B",
-          305
-        ]
-      ],
-      "p": {
-        "lat": 42.212735556,
-        "lon": -8.732314182,
-        "n": "Avda. de Castrelos  186",
-        "sv": 1390
-      }
-    },
     "0014123": {
       "e": [
         [
-          4,
+          76,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          1699
-        ],
-        [
-          91,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          23346
+          19495
         ]
       ],
       "p": {
@@ -469,31 +364,8 @@
         "sv": 14123
       }
     },
-    "0014124": {
-      "e": [
-        [
-          5,
-          "BOUZAS por PRAZA AMERICA",
-          "C3d",
-          1532
-        ]
-      ],
-      "p": {
-        "lat": 42.226569499,
-        "lon": -8.752773946,
-        "n": "Rúa de Eduardo Cabello (fronte Igrexa)",
-        "sv": 14124
-      }
-    },
     "0014125": {
-      "e": [
-        [
-          33,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          9949
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.213869651,
         "lon": -8.751990789,
@@ -504,16 +376,10 @@
     "0014126": {
       "e": [
         [
-          1,
+          63,
           "URZAIZ - T.VIGO",
           "N1",
-          328
-        ],
-        [
-          86,
-          "URZAIZ - T.VIGO",
-          "N1",
-          22066
+          17797
         ]
       ],
       "p": {
@@ -526,10 +392,10 @@
     "0014127": {
       "e": [
         [
-          4,
+          74,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          1036
+          19315
         ]
       ],
       "p": {
@@ -539,35 +405,19 @@
         "sv": 14127
       }
     },
-    "0014128": {
-      "e": [
-        [
-          14,
-          "NAVIA por FLORIDA",
-          "5A",
-          4230
-        ]
-      ],
-      "p": {
-        "lat": 42.20733292,
-        "lon": -8.752159103,
-        "n": "Camiño do Caramuxo (fronte 9)",
-        "sv": 14128
-      }
-    },
     "0014135": {
       "e": [
         [
-          5,
+          19,
           "PRAZA AMÉRICA",
           "C1",
-          978
+          4285
         ],
         [
-          34,
+          50,
           "PRAZA AMÉRICA",
           "C1",
-          6770
+          10069
         ]
       ],
       "p": {
@@ -580,16 +430,16 @@
     "0014140": {
       "e": [
         [
-          37,
+          23,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          9975
+          5842
         ],
         [
-          124,
+          109,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          30064
+          27866
         ]
       ],
       "p": {
@@ -600,20 +450,7 @@
       }
     },
     "0014162": {
-      "e": [
-        [
-          13,
-          "NAVIA por FLORIDA",
-          "5A",
-          3588
-        ],
-        [
-          29,
-          "Estrada de Camposancos, 28",
-          "11",
-          9182
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.211371871,
         "lon": -8.746523782,
@@ -624,10 +461,16 @@
     "0014164": {
       "e": [
         [
-          22,
+          11,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          7579
+          4076
+        ],
+        [
+          95,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          26123
         ]
       ],
       "p": {
@@ -637,29 +480,13 @@
         "sv": 14164
       }
     },
-    "0014166": {
-      "e": [
-        [
-          8,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          2041
-        ]
-      ],
-      "p": {
-        "lat": 42.225142981,
-        "lon": -8.729707944,
-        "n": "Avda. das Camelias  114",
-        "sv": 14166
-      }
-    },
     "0014168": {
       "e": [
         [
-          58,
+          41,
           "URZAIZ - T.VIGO",
           "N1",
-          15692
+          11858
         ]
       ],
       "p": {
@@ -672,22 +499,16 @@
     "0014169": {
       "e": [
         [
-          10,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          2555
-        ],
-        [
-          10,
+          25,
           "PRAZA AMÉRICA",
           "C1",
-          2175
+          5687
         ],
         [
-          40,
+          56,
           "PRAZA AMÉRICA",
           "C1",
-          8489
+          11209
         ]
       ],
       "p": {
@@ -697,47 +518,31 @@
         "sv": 14169
       }
     },
-    "0014170": {
-      "e": [
-        [
-          6,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          2827
-        ]
-      ],
-      "p": {
-        "lat": 42.218831744,
-        "lon": -8.77571001,
-        "n": "Avda. de Samil (Praia da Punta)",
-        "sv": 14170
-      }
-    },
     "0014173": {
       "e": [
         [
-          21,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          6541
-        ],
-        [
-          22,
+          7,
           "PRAZA AMÉRICA",
           "C1",
-          4315
+          1614
         ],
         [
-          53,
-          "PRAZA AMÉRICA",
-          "C1",
-          10311
-        ],
-        [
-          108,
+          8,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          26242
+          2144
+        ],
+        [
+          38,
+          "PRAZA AMÉRICA",
+          "C1",
+          7374
+        ],
+        [
+          94,
+          "P. AMERICA - URZAIZ - G.ESPINO",
+          "N4",
+          24036
         ]
       ],
       "p": {
@@ -750,16 +555,16 @@
     "0014180": {
       "e": [
         [
-          39,
+          25,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          10851
+          6577
         ],
         [
-          126,
+          111,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          30915
+          28606
         ]
       ],
       "p": {
@@ -772,40 +577,22 @@
     "0014223": {
       "e": [
         [
-          1,
-          "NAVIA por FLORIDA",
-          "5A",
-          219
-        ],
-        [
-          1,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          325
-        ],
-        [
-          3,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          1247
-        ],
-        [
-          18,
+          4,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          5516
+          1444
         ],
         [
-          20,
-          "Estrada de Camposancos, 28",
-          "11",
-          5866
-        ],
-        [
-          56,
+          42,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          14347
+          11224
+        ],
+        [
+          88,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          23622
         ]
       ],
       "p": {
@@ -818,40 +605,22 @@
     "0014224": {
       "e": [
         [
-          1,
-          "NAVIA por FLORIDA",
-          "5A",
-          254
-        ],
-        [
-          1,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          276
-        ],
-        [
-          4,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          1540
-        ],
-        [
-          18,
+          5,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          5649
+          1745
         ],
         [
-          20,
-          "Estrada de Camposancos, 28",
-          "11",
-          6026
-        ],
-        [
-          57,
+          43,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          14529
+          11533
+        ],
+        [
+          89,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          23967
         ]
       ],
       "p": {
@@ -864,40 +633,22 @@
     "0014225": {
       "e": [
         [
-          2,
-          "NAVIA por FLORIDA",
-          "5A",
-          550
-        ],
-        [
-          2,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          570
-        ],
-        [
-          4,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          1837
-        ],
-        [
-          19,
+          6,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          5930
+          2039
         ],
         [
-          21,
-          "Estrada de Camposancos, 28",
-          "11",
-          6319
-        ],
-        [
-          58,
+          43,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          14825
+          10978
+        ],
+        [
+          90,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          24258
         ]
       ],
       "p": {
@@ -910,40 +661,22 @@
     "0014226": {
       "e": [
         [
-          2,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          812
-        ],
-        [
-          3,
-          "NAVIA por FLORIDA",
-          "5A",
-          797
-        ],
-        [
-          5,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          1885
-        ],
-        [
-          19,
+          7,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          6164
+          2439
         ],
         [
-          22,
-          "Estrada de Camposancos, 28",
-          "11",
-          6558
-        ],
-        [
-          59,
+          44,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          15069
+          11219
+        ],
+        [
+          91,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          24499
         ]
       ],
       "p": {
@@ -956,40 +689,22 @@
     "0014227": {
       "e": [
         [
-          4,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          1532
-        ],
-        [
-          5,
-          "NAVIA por FLORIDA",
-          "5A",
-          1453
-        ],
-        [
-          6,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          2447
-        ],
-        [
-          20,
+          8,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          6662
+          2789
         ],
         [
-          23,
-          "Estrada de Camposancos, 28",
-          "11",
-          7055
-        ],
-        [
-          61,
+          45,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          15543
+          11557
+        ],
+        [
+          92,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          24839
         ]
       ],
       "p": {
@@ -1002,10 +717,10 @@
     "0014245": {
       "e": [
         [
-          12,
+          83,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          3458
+          21663
         ]
       ],
       "p": {
@@ -1018,28 +733,34 @@
     "0014264": {
       "e": [
         [
-          27,
+          13,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8106
+          3704
         ],
         [
-          29,
+          14,
           "PRAZA AMÉRICA",
           "C1",
-          5784
+          3111
         ],
         [
-          72,
+          45,
+          "PRAZA AMÉRICA",
+          "C1",
+          9035
+        ],
+        [
+          52,
           "URZAIZ - T.VIGO",
           "N1",
-          18508
+          15115
         ],
         [
-          114,
+          100,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          27925
+          26192
         ]
       ],
       "p": {
@@ -1052,16 +773,16 @@
     "0014267": {
       "e": [
         [
-          1,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          661
-        ],
-        [
-          24,
+          13,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          8710
+          5093
+        ],
+        [
+          97,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          27193
         ]
       ],
       "p": {
@@ -1074,10 +795,16 @@
     "0014299": {
       "e": [
         [
-          29,
+          18,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          11292
+          7467
+        ],
+        [
+          102,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          29533
         ]
       ],
       "p": {
@@ -1088,20 +815,7 @@
       }
     },
     "0014300": {
-      "e": [
-        [
-          10,
-          "NAVIA por FLORIDA",
-          "5A",
-          2578
-        ],
-        [
-          27,
-          "Estrada de Camposancos, 28",
-          "11",
-          8128
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.217907548,
         "lon": -8.73707436,
@@ -1112,10 +826,10 @@
     "0014331": {
       "e": [
         [
-          57,
+          40,
           "URZAIZ - T.VIGO",
           "N1",
-          15288
+          11689
         ]
       ],
       "p": {
@@ -1128,28 +842,28 @@
     "0014333": {
       "e": [
         [
-          24,
+          9,
           "PRAZA AMÉRICA",
           "C1",
-          4931
+          2312
         ],
         [
-          24,
+          10,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          6961
+          2708
         ],
         [
-          55,
+          40,
           "PRAZA AMÉRICA",
           "C1",
-          10934
+          7959
         ],
         [
-          111,
+          96,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          26937
+          24753
         ]
       ],
       "p": {
@@ -1159,28 +873,13 @@
         "sv": 14333
       }
     },
-    "0014336": {
-      "e": [],
-      "p": {
-        "lat": 42.21447626,
-        "lon": -8.75600551,
-        "n": "Rúa das Teixugueiras  8",
-        "sv": 14336
-      }
-    },
     "0014337": {
       "e": [
         [
-          2,
+          74,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          817
-        ],
-        [
-          89,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          22597
+          18660
         ]
       ],
       "p": {
@@ -1193,22 +892,22 @@
     "0014358": {
       "e": [
         [
-          14,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          6106
-        ],
-        [
-          18,
+          2,
           "NAVIA por FLORIDA",
           "5A",
-          5655
+          838
         ],
         [
-          74,
+          4,
+          "Rúa das Teixugueiras, 38",
+          "5B",
+          1615
+        ],
+        [
+          59,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          20490
+          16334
         ]
       ],
       "p": {
@@ -1221,22 +920,22 @@
     "0014359": {
       "e": [
         [
-          13,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          5645
-        ],
-        [
-          17,
+          1,
           "NAVIA por FLORIDA",
           "5A",
-          5190
+          363
         ],
         [
-          73,
+          3,
+          "Rúa das Teixugueiras, 38",
+          "5B",
+          1091
+        ],
+        [
+          58,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          20031
+          15898
         ]
       ],
       "p": {
@@ -1249,16 +948,10 @@
     "0014360": {
       "e": [
         [
-          0,
+          72,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          175
-        ],
-        [
-          87,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          21737
+          17990
         ]
       ],
       "p": {
@@ -1271,22 +964,10 @@
     "0014361": {
       "e": [
         [
-          1,
+          73,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          335
-        ],
-        [
-          35,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          10675
-        ],
-        [
-          88,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          21902
+          18143
         ]
       ],
       "p": {
@@ -1299,22 +980,10 @@
     "0014388": {
       "e": [
         [
-          1,
+          73,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          565
-        ],
-        [
-          35,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          10966
-        ],
-        [
-          88,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          22251
+          18456
         ]
       ],
       "p": {
@@ -1327,22 +996,22 @@
     "0014389": {
       "e": [
         [
-          14,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          5884
-        ],
-        [
-          18,
+          2,
           "NAVIA por FLORIDA",
           "5A",
-          5434
+          613
         ],
         [
-          74,
+          3,
+          "Rúa das Teixugueiras, 38",
+          "5B",
+          1395
+        ],
+        [
+          58,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          20270
+          16125
         ]
       ],
       "p": {
@@ -1364,10 +1033,10 @@
     "0014393": {
       "e": [
         [
-          20,
+          4,
           "NAVIA por FLORIDA",
           "5A",
-          6216
+          1252
         ]
       ],
       "p": {
@@ -1380,10 +1049,10 @@
     "0014397": {
       "e": [
         [
-          10,
+          80,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          2975
+          20878
         ]
       ],
       "p": {
@@ -1393,29 +1062,13 @@
         "sv": 14397
       }
     },
-    "0014398": {
-      "e": [
-        [
-          21,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          6805
-        ]
-      ],
-      "p": {
-        "lat": 42.22406594,
-        "lon": -8.723691036,
-        "n": "Avda. da Gran Vía  116",
-        "sv": 14398
-      }
-    },
     "0014890": {
       "e": [
         [
-          87,
+          72,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          21519
+          17787
         ]
       ],
       "p": {
@@ -1428,28 +1081,28 @@
     "0014892": {
       "e": [
         [
-          17,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          5127
-        ],
-        [
-          18,
+          4,
           "PRAZA AMÉRICA",
           "C1",
-          3009
+          432
         ],
         [
-          49,
-          "PRAZA AMÉRICA",
-          "C1",
-          9550
-        ],
-        [
-          104,
+          4,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          27150
+          1017
+        ],
+        [
+          35,
+          "PRAZA AMÉRICA",
+          "C1",
+          6365
+        ],
+        [
+          90,
+          "P. AMERICA - URZAIZ - G.ESPINO",
+          "N4",
+          23039
         ]
       ],
       "p": {
@@ -1459,35 +1112,13 @@
         "sv": 14892
       }
     },
-    "0014894": {
-      "e": [
-        [
-          1,
-          "REMATA EN PORTANET",
-          "12B",
-          348
-        ],
-        [
-          5,
-          "RETIRA EN PORTANET",
-          "7",
-          2018
-        ]
-      ],
-      "p": {
-        "lat": 42.211736934,
-        "lon": -8.733337505,
-        "n": "Avda. do Alcalde Portanet  8",
-        "sv": 14894
-      }
-    },
     "0014900": {
       "e": [
         [
-          68,
+          53,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          18184
+          14044
         ]
       ],
       "p": {
@@ -1497,22 +1128,13 @@
         "sv": 14900
       }
     },
-    "001500": {
-      "e": [],
-      "p": {
-        "lat": 42.217084821,
-        "lon": -8.732530893,
-        "n": "Avda. de Castrelos  58",
-        "sv": 1500
-      }
-    },
     "001880": {
       "e": [
         [
-          50,
+          34,
           "URZAIZ - T.VIGO",
           "N1",
-          13938
+          9436
         ]
       ],
       "p": {
@@ -1525,10 +1147,10 @@
     "001890": {
       "e": [
         [
-          47,
+          32,
           "URZAIZ - T.VIGO",
           "N1",
-          13229
+          8969
         ]
       ],
       "p": {
@@ -1541,10 +1163,10 @@
     "001900": {
       "e": [
         [
-          46,
+          32,
           "URZAIZ - T.VIGO",
           "N1",
-          11840
+          8719
         ]
       ],
       "p": {
@@ -1557,10 +1179,16 @@
     "001920": {
       "e": [
         [
-          45,
+          29,
           "URZAIZ - T.VIGO",
           "N1",
-          11544
+          7895
+        ],
+        [
+          114,
+          "URZAIZ - T.VIGO",
+          "N1",
+          29945
         ]
       ],
       "p": {
@@ -1570,28 +1198,19 @@
         "sv": 1920
       }
     },
-    "0020013": {
-      "e": [],
-      "p": {
-        "lat": 42.215905917,
-        "lon": -8.732471102,
-        "n": "Avda. de Castrelos  116",
-        "sv": 20013
-      }
-    },
     "0020024": {
       "e": [
         [
-          15,
+          4,
           "Rúa das Teixugueiras, 38",
           "5B",
-          6317
+          1763
         ],
         [
-          75,
+          60,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          20702
+          16537
         ]
       ],
       "p": {
@@ -1604,10 +1223,10 @@
     "0020025": {
       "e": [
         [
-          76,
+          60,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          21160
+          16819
         ]
       ],
       "p": {
@@ -1620,10 +1239,10 @@
     "0020026": {
       "e": [
         [
-          87,
+          72,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          21218
+          17023
         ]
       ],
       "p": {
@@ -1636,28 +1255,16 @@
     "0020027": {
       "e": [
         [
-          10,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          4224
-        ],
-        [
-          16,
+          0,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          4168
+          150
         ],
         [
-          30,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          9106
-        ],
-        [
-          70,
+          54,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          18817
+          14750
         ]
       ],
       "p": {
@@ -1670,16 +1277,10 @@
     "0020044": {
       "e": [
         [
-          8,
+          82,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          3042
-        ],
-        [
-          95,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          24805
+          21078
         ]
       ],
       "p": {
@@ -1689,37 +1290,13 @@
         "sv": 20044
       }
     },
-    "0020057": {
-      "e": [],
-      "p": {
-        "lat": 42.238843911,
-        "lon": -8.713008504,
-        "n": "Estación Ferrocarril Guixar",
-        "sv": 20057
-      }
-    },
-    "0020058": {
-      "e": [],
-      "p": {
-        "lat": 42.238435471,
-        "lon": -8.714413687,
-        "n": "Rúa do Canceleiro  6",
-        "sv": 20058
-      }
-    },
     "0020061": {
       "e": [
         [
-          7,
+          80,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          2485
-        ],
-        [
-          94,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          24332
+          20725
         ]
       ],
       "p": {
@@ -1732,22 +1309,16 @@
     "0020075": {
       "e": [
         [
-          7,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          2557
-        ],
-        [
-          51,
+          35,
           "URZAIZ - T.VIGO",
           "N1",
-          14635
+          10176
         ],
         [
-          94,
+          80,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          24334
+          20594
         ]
       ],
       "p": {
@@ -1760,10 +1331,10 @@
     "0020076": {
       "e": [
         [
-          53,
+          38,
           "URZAIZ - T.VIGO",
           "N1",
-          13985
+          10702
         ]
       ],
       "p": {
@@ -1774,26 +1345,7 @@
       }
     },
     "0020077": {
-      "e": [
-        [
-          9,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          3767
-        ],
-        [
-          14,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          3386
-        ],
-        [
-          26,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          8311
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.219259727,
         "lon": -8.739809435,
@@ -1804,10 +1356,10 @@
     "0020078": {
       "e": [
         [
-          62,
+          44,
           "URZAIZ - T.VIGO",
           "N1",
-          16663
+          12803
         ]
       ],
       "p": {
@@ -1817,35 +1369,19 @@
         "sv": 20078
       }
     },
-    "0020079": {
-      "e": [
-        [
-          5,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          1195
-        ]
-      ],
-      "p": {
-        "lat": 42.23341294,
-        "lon": -8.729045156,
-        "n": "Avda. das Camelias  8",
-        "sv": 20079
-      }
-    },
     "002430": {
       "e": [
         [
-          9,
+          23,
           "PRAZA AMÉRICA",
           "C1",
-          1828
+          5232
         ],
         [
-          38,
+          54,
           "PRAZA AMÉRICA",
           "C1",
-          8142
+          10836
         ]
       ],
       "p": {
@@ -1858,16 +1394,16 @@
     "002440": {
       "e": [
         [
-          6,
+          20,
           "PRAZA AMÉRICA",
           "C1",
-          1266
+          4618
         ],
         [
-          35,
+          51,
           "PRAZA AMÉRICA",
           "C1",
-          7099
+          10255
         ]
       ],
       "p": {
@@ -1880,16 +1416,16 @@
     "002450": {
       "e": [
         [
-          7,
+          22,
           "PRAZA AMÉRICA",
           "C1",
-          1506
+          4780
         ],
         [
-          36,
+          53,
           "PRAZA AMÉRICA",
           "C1",
-          7813
+          10465
         ]
       ],
       "p": {
@@ -1902,10 +1438,10 @@
     "002780": {
       "e": [
         [
-          56,
+          40,
           "URZAIZ - T.VIGO",
           "N1",
-          15030
+          11759
         ]
       ],
       "p": {
@@ -1918,10 +1454,10 @@
     "002790": {
       "e": [
         [
-          61,
+          43,
           "URZAIZ - T.VIGO",
           "N1",
-          16410
+          12533
         ]
       ],
       "p": {
@@ -1931,45 +1467,13 @@
         "sv": 2790
       }
     },
-    "002800": {
-      "e": [
-        [
-          6,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          1493
-        ]
-      ],
-      "p": {
-        "lat": 42.230291959,
-        "lon": -8.730279255,
-        "n": "Avda. das Camelias  46",
-        "sv": 2800
-      }
-    },
-    "002810": {
-      "e": [
-        [
-          8,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          1883
-        ]
-      ],
-      "p": {
-        "lat": 42.227601839,
-        "lon": -8.730236339,
-        "n": "Avda. das Camelias  80",
-        "sv": 2810
-      }
-    },
     "002820": {
       "e": [
         [
-          59,
+          42,
           "URZAIZ - T.VIGO",
           "N1",
-          16033
+          12170
         ]
       ],
       "p": {
@@ -1979,63 +1483,13 @@
         "sv": 2820
       }
     },
-    "002830": {
-      "e": [
-        [
-          3,
-          "BOUZAS por PRAZA AMERICA",
-          "C3d",
-          810
-        ]
-      ],
-      "p": {
-        "lat": 42.22243855,
-        "lon": -8.751978552,
-        "n": "Rúa de Camilo Veiga  33",
-        "sv": 2830
-      }
-    },
-    "003130": {
-      "e": [
-        [
-          3,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          3318
-        ]
-      ],
-      "p": {
-        "lat": 42.191030413,
-        "lon": -8.799596773,
-        "n": "Avda. de Cesáreo Vázquez  169",
-        "sv": 3130
-      }
-    },
     "003240": {
       "e": [
         [
-          8,
-          "NAVIA por FLORIDA",
-          "5A",
-          2036
-        ],
-        [
-          8,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          3132
-        ],
-        [
-          25,
-          "Estrada de Camposancos, 28",
-          "11",
-          7581
-        ],
-        [
-          62,
+          48,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          16204
+          12572
         ]
       ],
       "p": {
@@ -2048,28 +1502,28 @@
     "003250": {
       "e": [
         [
-          17,
+          2,
           "PRAZA AMÉRICA",
           "C1",
-          2875
+          154
         ],
         [
-          17,
+          3,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          4826
+          665
         ],
         [
-          48,
+          33,
           "PRAZA AMÉRICA",
           "C1",
-          8772
+          5934
         ],
         [
-          104,
+          89,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          24916
+          22557
         ]
       ],
       "p": {
@@ -2077,38 +1531,6 @@
         "lon": -8.734134247,
         "n": "Rúa da Coruña  26",
         "sv": 3250
-      }
-    },
-    "003470": {
-      "e": [
-        [
-          1,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          832
-        ]
-      ],
-      "p": {
-        "lat": 42.193581709,
-        "lon": -8.772496159,
-        "n": "Estrada de Camposancos  214",
-        "sv": 3470
-      }
-    },
-    "003500": {
-      "e": [
-        [
-          1,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          622
-        ]
-      ],
-      "p": {
-        "lat": 42.194553241,
-        "lon": -8.770325583,
-        "n": "Estrada de Camposancos  190",
-        "sv": 3500
       }
     },
     "003510": {
@@ -2120,88 +1542,25 @@
         "sv": 3510
       }
     },
-    "003530": {
-      "e": [],
-      "p": {
-        "lat": 42.199773285,
-        "lon": -8.759958845,
-        "n": "Estrada de Camposancos  88",
-        "sv": 3530
-      }
-    },
-    "003540": {
-      "e": [
-        [
-          1,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          867
-        ]
-      ],
-      "p": {
-        "lat": 42.19617384,
-        "lon": -8.766295392,
-        "n": "Estrada de Camposancos  138",
-        "sv": 3540
-      }
-    },
-    "003750": {
-      "e": [
-        [
-          3,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          3286
-        ]
-      ],
-      "p": {
-        "lat": 42.193128934,
-        "lon": -8.797957944,
-        "n": "Rúa de Canido (Praia de Canido)",
-        "sv": 3750
-      }
-    },
-    "003760": {
-      "e": [
-        [
-          4,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          3544
-        ]
-      ],
-      "p": {
-        "lat": 42.1957321,
-        "lon": -8.795211362,
-        "n": "Rúa de Canido (fronte 119)",
-        "sv": 3760
-      }
-    },
     "00430": {
       "e": [
         [
           1,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          427
-        ],
-        [
-          16,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          4677
+          279
         ],
         [
-          18,
-          "Estrada de Camposancos, 28",
-          "11",
-          5171
-        ],
-        [
-          53,
+          36,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          13371
+          9862
+        ],
+        [
+          85,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          22495
         ]
       ],
       "p": {
@@ -2211,83 +1570,13 @@
         "sv": 430
       }
     },
-    "004680": {
-      "e": [
-        [
-          2,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          2049
-        ]
-      ],
-      "p": {
-        "lat": 42.19429691,
-        "lon": -8.786574405,
-        "n": "Estrada do Vao  116",
-        "sv": 4680
-      }
-    },
-    "004700": {
-      "e": [
-        [
-          1,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          1226
-        ]
-      ],
-      "p": {
-        "lat": 42.194014721,
-        "lon": -8.777055245,
-        "n": "Estrada do Vao  46",
-        "sv": 4700
-      }
-    },
-    "004720": {
-      "e": [
-        [
-          2,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          1626
-        ]
-      ],
-      "p": {
-        "lat": 42.193937416,
-        "lon": -8.781634173,
-        "n": "Estrada do Vao  90",
-        "sv": 4720
-      }
-    },
-    "004740": {
-      "e": [
-        [
-          2,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          2497
-        ]
-      ],
-      "p": {
-        "lat": 42.196595321,
-        "lon": -8.791019372,
-        "n": "Estrada do Vao (Praia do Vao)",
-        "sv": 4740
-      }
-    },
     "005060": {
       "e": [
         [
-          10,
+          83,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          3529
-        ],
-        [
-          97,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          25283
+          21530
         ]
       ],
       "p": {
@@ -2298,20 +1587,7 @@
       }
     },
     "005290": {
-      "e": [
-        [
-          11,
-          "NAVIA por FLORIDA",
-          "5A",
-          3063
-        ],
-        [
-          28,
-          "Estrada de Camposancos, 28",
-          "11",
-          8648
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.215060936,
         "lon": -8.741309568,
@@ -2320,20 +1596,7 @@
       }
     },
     "005310": {
-      "e": [
-        [
-          14,
-          "NAVIA por FLORIDA",
-          "5A",
-          4224
-        ],
-        [
-          32,
-          "Estrada de Camposancos, 28",
-          "11",
-          9978
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.208024308,
         "lon": -8.750412985,
@@ -2342,20 +1605,7 @@
       }
     },
     "005350": {
-      "e": [
-        [
-          10,
-          "NAVIA por FLORIDA",
-          "5A",
-          2797
-        ],
-        [
-          28,
-          "Estrada de Camposancos, 28",
-          "11",
-          8367
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.216779248,
         "lon": -8.738705143,
@@ -2364,20 +1614,7 @@
       }
     },
     "005360": {
-      "e": [
-        [
-          12,
-          "NAVIA por FLORIDA",
-          "5A",
-          3418
-        ],
-        [
-          29,
-          "Estrada de Camposancos, 28",
-          "11",
-          9004
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.212804215,
         "lon": -8.744506761,
@@ -2386,20 +1623,7 @@
       }
     },
     "005380": {
-      "e": [
-        [
-          9,
-          "NAVIA por FLORIDA",
-          "5A",
-          2350
-        ],
-        [
-          26,
-          "Estrada de Camposancos, 28",
-          "11",
-          7886
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.219743053,
         "lon": -8.734322187,
@@ -2410,16 +1634,10 @@
     "005400": {
       "e": [
         [
-          11,
+          84,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          3765
-        ],
-        [
-          98,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          25514
+          21525
         ]
       ],
       "p": {
@@ -2432,10 +1650,10 @@
     "005410": {
       "e": [
         [
-          64,
+          50,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          16523
+          12879
         ]
       ],
       "p": {
@@ -2448,16 +1666,16 @@
     "005420": {
       "e": [
         [
-          15,
+          1,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          4612
+          331
         ],
         [
-          101,
+          88,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          26487
+          22347
         ]
       ],
       "p": {
@@ -2470,10 +1688,10 @@
     "005430": {
       "e": [
         [
-          64,
+          49,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          16796
+          12877
         ]
       ],
       "p": {
@@ -2486,16 +1704,10 @@
     "005440": {
       "e": [
         [
-          13,
+          85,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          4090
-        ],
-        [
-          100,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          25995
+          21733
         ]
       ],
       "p": {
@@ -2508,10 +1720,10 @@
     "005450": {
       "e": [
         [
-          66,
+          50,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          17319
+          13218
         ]
       ],
       "p": {
@@ -2524,16 +1736,10 @@
     "005460": {
       "e": [
         [
-          12,
+          84,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          3827
-        ],
-        [
-          99,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          25736
+          21473
         ]
       ],
       "p": {
@@ -2546,10 +1752,10 @@
     "005470": {
       "e": [
         [
-          66,
+          51,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          17347
+          13374
         ]
       ],
       "p": {
@@ -2562,10 +1768,10 @@
     "005490": {
       "e": [
         [
-          9,
+          80,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          2636
+          20598
         ]
       ],
       "p": {
@@ -2578,10 +1784,10 @@
     "005510": {
       "e": [
         [
-          11,
+          82,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          3195
+          21402
         ]
       ],
       "p": {
@@ -2594,22 +1800,16 @@
     "005520": {
       "e": [
         [
-          13,
-          "TORRECEDEIRA-SAMIL",
-          "N1",
-          3751
-        ],
-        [
-          14,
-          "Estrada de Camposancos, 28",
-          "11",
-          3901
-        ],
-        [
-          50,
+          35,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          12536
+          9519
+        ],
+        [
+          84,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          22163
         ]
       ],
       "p": {
@@ -2622,10 +1822,10 @@
     "005570": {
       "e": [
         [
-          12,
+          82,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          3428
+          21503
         ]
       ],
       "p": {
@@ -2635,28 +1835,19 @@
         "sv": 5570
       }
     },
-    "00560": {
-      "e": [],
-      "p": {
-        "lat": 42.181015915,
-        "lon": -8.807696921,
-        "n": "Avda. de Ricardo Mella  518",
-        "sv": 560
-      }
-    },
     "005610": {
       "e": [
         [
-          2,
+          17,
           "PRAZA AMÉRICA",
           "C1",
-          432
+          3779
         ],
         [
-          32,
+          48,
           "PRAZA AMÉRICA",
           "C1",
-          6255
+          9557
         ]
       ],
       "p": {
@@ -2666,45 +1857,13 @@
         "sv": 5610
       }
     },
-    "005620": {
-      "e": [
-        [
-          22,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          7165
-        ]
-      ],
-      "p": {
-        "lat": 42.222321607,
-        "lon": -8.726440421,
-        "n": "Avda. da Gran Vía  148",
-        "sv": 5620
-      }
-    },
-    "005640": {
-      "e": [
-        [
-          23,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          7522
-        ]
-      ],
-      "p": {
-        "lat": 42.220868033,
-        "lon": -8.730264447,
-        "n": "Avda. da Gran Vía  176",
-        "sv": 5640
-      }
-    },
     "005660": {
       "e": [
         [
-          67,
+          48,
           "URZAIZ - T.VIGO",
           "N1",
-          18349
+          14110
         ]
       ],
       "p": {
@@ -2717,16 +1876,16 @@
     "005670": {
       "e": [
         [
-          4,
+          18,
           "PRAZA AMÉRICA",
           "C1",
-          714
+          4083
         ],
         [
-          33,
+          49,
           "PRAZA AMÉRICA",
           "C1",
-          6562
+          9850
         ]
       ],
       "p": {
@@ -2736,45 +1895,13 @@
         "sv": 5670
       }
     },
-    "005680": {
-      "e": [
-        [
-          19,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          6306
-        ]
-      ],
-      "p": {
-        "lat": 42.228173802,
-        "lon": -8.720267623,
-        "n": "Avda. da Gran Vía  66",
-        "sv": 5680
-      }
-    },
-    "005700": {
-      "e": [
-        [
-          20,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          6690
-        ]
-      ],
-      "p": {
-        "lat": 42.225325884,
-        "lon": -8.722106624,
-        "n": "Avda. da Gran Vía  104",
-        "sv": 5700
-      }
-    },
     "005740": {
       "e": [
         [
-          43,
+          28,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          11445
+          7050
         ]
       ],
       "p": {
@@ -2787,16 +1914,16 @@
     "005750": {
       "e": [
         [
-          43,
+          28,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          10919
+          6790
         ],
         [
-          128,
+          113,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          30992
+          28820
         ]
       ],
       "p": {
@@ -2809,16 +1936,16 @@
     "005810": {
       "e": [
         [
-          34,
+          20,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          9073
+          5075
         ],
         [
-          121,
+          107,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          29291
+          27091
         ]
       ],
       "p": {
@@ -2831,16 +1958,16 @@
     "005820": {
       "e": [
         [
-          35,
+          21,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          9229
+          5215
         ],
         [
-          122,
+          107,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          29447
+          27231
         ]
       ],
       "p": {
@@ -2850,29 +1977,13 @@
         "sv": 5820
       }
     },
-    "00600": {
-      "e": [
-        [
-          4,
-          "Avda. de Ricardo Mella, 518",
-          "11",
-          3834
-        ]
-      ],
-      "p": {
-        "lat": 42.189927171,
-        "lon": -8.800634184,
-        "n": "Avda. de Ricardo Mella  273",
-        "sv": 600
-      }
-    },
     "006187": {
       "e": [
         [
-          67,
+          52,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          17825
+          13821
         ]
       ],
       "p": {
@@ -2885,16 +1996,16 @@
     "006210": {
       "e": [
         [
-          36,
+          22,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          9885
+          5742
         ],
         [
-          123,
+          109,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          29972
+          27765
         ]
       ],
       "p": {
@@ -2907,16 +2018,16 @@
     "006250": {
       "e": [
         [
-          38,
+          24,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          10280
+          6135
         ],
         [
-          125,
+          110,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          30363
+          28161
         ]
       ],
       "p": {
@@ -2929,28 +2040,22 @@
     "006300": {
       "e": [
         [
-          2,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          697
-        ],
-        [
-          15,
+          3,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          4712
+          916
         ],
         [
-          18,
-          "Estrada de Camposancos, 28",
-          "11",
-          5180
-        ],
-        [
-          54,
+          39,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          13552
+          10523
+        ],
+        [
+          87,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          23169
         ]
       ],
       "p": {
@@ -2960,35 +2065,19 @@
         "sv": 6300
       }
     },
-    "006460": {
-      "e": [
-        [
-          5,
-          "BOUZAS por PRAZA AMERICA",
-          "C3d",
-          1469
-        ]
-      ],
-      "p": {
-        "lat": 42.224853579,
-        "lon": -8.752608542,
-        "n": "Rúa dos Pescadores  10",
-        "sv": 6460
-      }
-    },
     "006530": {
       "e": [
         [
-          10,
+          24,
           "PRAZA AMÉRICA",
           "C1",
-          2028
+          5546
         ],
         [
-          39,
+          55,
           "PRAZA AMÉRICA",
           "C1",
-          8341
+          11084
         ]
       ],
       "p": {
@@ -2998,60 +2087,13 @@
         "sv": 6530
       }
     },
-    "006570": {
-      "e": [
-        [
-          16,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          5842
-        ]
-      ],
-      "p": {
-        "lat": 42.231357755,
-        "lon": -8.71296778,
-        "n": "Rúa de Pizarro  65",
-        "sv": 6570
-      }
-    },
-    "006580": {
-      "e": [
-        [
-          19,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          6069
-        ]
-      ],
-      "p": {
-        "lat": 42.229860487,
-        "lon": -8.717979137,
-        "n": "Rúa de Pizarro  7",
-        "sv": 6580
-      }
-    },
-    "00660": {
-      "e": [],
-      "p": {
-        "lat": 42.211494566,
-        "lon": -8.736022397,
-        "n": "Avda. do Alcalde Portanet  34",
-        "sv": 660
-      }
-    },
     "006640": {
       "e": [
         [
-          18,
+          4,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          4615
-        ],
-        [
-          32,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          9861
+          1262
         ]
       ],
       "p": {
@@ -3061,104 +2103,25 @@
         "sv": 6640
       }
     },
-    "006750": {
-      "e": [
-        [
-          4,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          2088
-        ]
-      ],
-      "p": {
-        "lat": 42.221783554,
-        "lon": -8.773517669,
-        "n": "Avda. de Samil (Praia da Fonte)",
-        "sv": 6750
-      }
-    },
-    "006780": {
-      "e": [
-        [
-          7,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          3347
-        ]
-      ],
-      "p": {
-        "lat": 42.210256843,
-        "lon": -8.774740625,
-        "n": "Avda. de Samil (Dunas)",
-        "sv": 6780
-      }
-    },
-    "006790": {
-      "e": [
-        [
-          6,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          3188
-        ]
-      ],
-      "p": {
-        "lat": 42.215083354,
-        "lon": -8.774738608,
-        "n": "Avda. de Samil (fronte Hotel)",
-        "sv": 6790
-      }
-    },
-    "006810": {
-      "e": [
-        [
-          7,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          3670
-        ]
-      ],
-      "p": {
-        "lat": 42.207405928,
-        "lon": -8.776153122,
-        "n": "Avda. de Samil (Parking)",
-        "sv": 6810
-      }
-    },
-    "006820": {
-      "e": [],
-      "p": {
-        "lat": 42.20362713,
-        "lon": -8.777027535,
-        "n": "Avda. de Samil (Polideportivo)",
-        "sv": 6820
-      }
-    },
     "006860": {
       "e": [
         [
-          1,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          212
-        ],
-        [
-          14,
+          3,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          4251
+          901
         ],
         [
-          16,
-          "Estrada de Camposancos, 28",
-          "11",
-          4678
-        ],
-        [
-          52,
+          38,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          13055
+          10316
+        ],
+        [
+          87,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          22941
         ]
       ],
       "p": {
@@ -3171,16 +2134,10 @@
     "006880": {
       "e": [
         [
-          5,
+          77,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          2026
-        ],
-        [
-          92,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          23681
+          19972
         ]
       ],
       "p": {
@@ -3193,28 +2150,28 @@
     "006930": {
       "e": [
         [
-          15,
+          0,
           "PRAZA AMÉRICA",
           "C1",
-          2392
+          0
         ],
         [
-          15,
+          1,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          4729
+          217
         ],
         [
-          46,
+          31,
           "PRAZA AMÉRICA",
           "C1",
-          8238
+          5575
         ],
         [
-          102,
+          87,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          26607
+          22222
         ]
       ],
       "p": {
@@ -3227,40 +2184,10 @@
     "006940": {
       "e": [
         [
-          7,
-          "Rúa das Teixugueiras, 38",
-          "5B",
-          3005
-        ],
-        [
-          9,
-          "NAVIA por FLORIDA",
-          "5A",
-          2289
-        ],
-        [
-          11,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          2715
-        ],
-        [
-          25,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          7920
-        ],
-        [
-          26,
-          "Estrada de Camposancos, 28",
-          "11",
-          7840
-        ],
-        [
-          63,
+          48,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          16458
+          12494
         ]
       ],
       "p": {
@@ -3270,47 +2197,31 @@
         "sv": 6940
       }
     },
-    "006960": {
-      "e": [
-        [
-          4,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          927
-        ]
-      ],
-      "p": {
-        "lat": 42.235056275,
-        "lon": -8.726757514,
-        "n": "Avda. das Camelias s/n ( Praza do Rei)",
-        "sv": 6960
-      }
-    },
     "006970": {
       "e": [
         [
-          16,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          4992
-        ],
-        [
-          17,
+          3,
           "PRAZA AMÉRICA",
           "C1",
-          2866
+          299
         ],
         [
-          48,
-          "PRAZA AMÉRICA",
-          "C1",
-          8796
-        ],
-        [
-          103,
+          3,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          27014
+          876
+        ],
+        [
+          34,
+          "PRAZA AMÉRICA",
+          "C1",
+          6241
+        ],
+        [
+          90,
+          "P. AMERICA - URZAIZ - G.ESPINO",
+          "N4",
+          22897
         ]
       ],
       "p": {
@@ -3323,10 +2234,16 @@
     "006980": {
       "e": [
         [
-          21,
+          9,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          6809
+          3103
+        ],
+        [
+          93,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          25196
         ]
       ],
       "p": {
@@ -3336,34 +2253,25 @@
         "sv": 6980
       }
     },
-    "006990": {
-      "e": [],
-      "p": {
-        "lat": 42.224099613,
-        "lon": -8.735838344,
-        "n": "Praza Eugenio Fadrique  9",
-        "sv": 6990
-      }
-    },
     "007000": {
       "e": [
         [
-          32,
+          18,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8397
+          4513
         ],
         [
-          77,
+          57,
           "URZAIZ - T.VIGO",
           "N1",
-          20041
+          15973
         ],
         [
-          119,
+          105,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          28744
+          27079
         ]
       ],
       "p": {
@@ -3376,10 +2284,10 @@
     "007030": {
       "e": [
         [
-          66,
+          51,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          17465
+          13489
         ]
       ],
       "p": {
@@ -3389,22 +2297,13 @@
         "sv": 7030
       }
     },
-    "007410": {
-      "e": [],
-      "p": {
-        "lat": 42.226366639,
-        "lon": -8.752928216,
-        "n": "Rúa de Eduardo Cabello (Igrexa)",
-        "sv": 7410
-      }
-    },
     "008020": {
       "e": [
         [
-          7,
+          78,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          2013
+          20112
         ]
       ],
       "p": {
@@ -3417,10 +2316,10 @@
     "008040": {
       "e": [
         [
-          5,
+          76,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          1409
+          19690
         ]
       ],
       "p": {
@@ -3433,10 +2332,10 @@
     "008060": {
       "e": [
         [
-          7,
+          78,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          2053
+          20197
         ]
       ],
       "p": {
@@ -3449,10 +2348,16 @@
     "008330": {
       "e": [
         [
-          22,
+          11,
           "TORRECEDEIRA-SAMIL",
           "N1",
-          7189
+          3875
+        ],
+        [
+          95,
+          "TORRECEDEIRA-SAMIL",
+          "N1",
+          25876
         ]
       ],
       "p": {
@@ -3462,85 +2367,31 @@
         "sv": 8330
       }
     },
-    "008370": {
-      "e": [
-        [
-          4,
-          "BOUZAS por PRAZA AMERICA",
-          "C3d",
-          1223
-        ]
-      ],
-      "p": {
-        "lat": 42.223984208,
-        "lon": -8.751326546,
-        "n": "Rúa de Tomás A. Alonso  220",
-        "sv": 8370
-      }
-    },
-    "008410": {
-      "e": [
-        [
-          1,
-          "BOUZAS por PRAZA AMERICA",
-          "C3d",
-          198
-        ]
-      ],
-      "p": {
-        "lat": 42.218006346,
-        "lon": -8.754154367,
-        "n": "Rúa de Tomás Paredes (fronte 108)",
-        "sv": 8410
-      }
-    },
-    "008430": {
-      "e": [
-        [
-          1,
-          "Avda. de Samil (Polideportivo)",
-          "10",
-          295
-        ],
-        [
-          2,
-          "BOUZAS por PRAZA AMERICA",
-          "C3d",
-          569
-        ]
-      ],
-      "p": {
-        "lat": 42.221229518,
-        "lon": -8.753411657,
-        "n": "Rúa de Tomás Paredes  9",
-        "sv": 8430
-      }
-    },
     "008450": {
       "e": [
         [
-          20,
+          5,
           "PRAZA AMÉRICA",
           "C1",
-          3892
+          1217
         ],
         [
-          20,
+          6,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          6034
+          1486
         ],
         [
-          51,
+          36,
           "PRAZA AMÉRICA",
           "C1",
-          9876
+          6962
         ],
         [
-          106,
+          92,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          27910
+          23525
         ]
       ],
       "p": {
@@ -3553,28 +2404,28 @@
     "008460": {
       "e": [
         [
-          18,
+          4,
           "PRAZA AMÉRICA",
           "C1",
-          3254
+          745
         ],
         [
-          18,
+          4,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          5404
+          1027
         ],
         [
-          49,
+          35,
           "PRAZA AMÉRICA",
           "C1",
-          9609
+          6311
         ],
         [
-          105,
+          90,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          27430
+          23045
         ]
       ],
       "p": {
@@ -3587,28 +2438,28 @@
     "008470": {
       "e": [
         [
-          21,
+          6,
           "PRAZA AMÉRICA",
           "C1",
-          4173
+          1508
         ],
         [
-          21,
+          6,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          6330
+          1801
         ],
         [
-          52,
+          37,
           "PRAZA AMÉRICA",
           "C1",
-          10183
+          7220
         ],
         [
-          108,
+          93,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          26033
+          23820
         ]
       ],
       "p": {
@@ -3621,28 +2472,28 @@
     "008480": {
       "e": [
         [
-          19,
+          4,
           "PRAZA AMÉRICA",
           "C1",
-          3487
+          1002
         ],
         [
-          19,
+          5,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          5814
+          1268
         ],
         [
-          50,
+          35,
           "PRAZA AMÉRICA",
           "C1",
-          9831
+          6478
         ],
         [
-          106,
+          91,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          27692
+          23307
         ]
       ],
       "p": {
@@ -3655,16 +2506,10 @@
     "008490": {
       "e": [
         [
-          1,
+          65,
           "URZAIZ - T.VIGO",
           "N1",
-          338
-        ],
-        [
-          86,
-          "URZAIZ - T.VIGO",
-          "N1",
-          22201
+          18217
         ]
       ],
       "p": {
@@ -3677,10 +2522,10 @@
     "008510": {
       "e": [
         [
-          83,
+          61,
           "URZAIZ - T.VIGO",
           "N1",
-          21386
+          17177
         ]
       ],
       "p": {
@@ -3693,10 +2538,10 @@
     "008530": {
       "e": [
         [
-          84,
+          62,
           "URZAIZ - T.VIGO",
           "N1",
-          21615
+          17512
         ]
       ],
       "p": {
@@ -3709,16 +2554,10 @@
     "008550": {
       "e": [
         [
-          3,
+          66,
           "URZAIZ - T.VIGO",
           "N1",
-          781
-        ],
-        [
-          88,
-          "URZAIZ - T.VIGO",
-          "N1",
-          22636
+          18524
         ]
       ],
       "p": {
@@ -3731,10 +2570,10 @@
     "008580": {
       "e": [
         [
-          81,
+          61,
           "URZAIZ - T.VIGO",
           "N1",
-          20893
+          16905
         ]
       ],
       "p": {
@@ -3747,22 +2586,22 @@
     "008610": {
       "e": [
         [
-          35,
+          20,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          9119
+          4954
         ],
         [
-          80,
+          59,
           "URZAIZ - T.VIGO",
           "N1",
-          20824
+          16457
         ],
         [
-          122,
+          107,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          29316
+          26969
         ]
       ],
       "p": {
@@ -3775,10 +2614,10 @@
     "008620": {
       "e": [
         [
-          82,
+          60,
           "URZAIZ - T.VIGO",
           "N1",
-          21150
+          16912
         ]
       ],
       "p": {
@@ -3791,22 +2630,10 @@
     "008630": {
       "e": [
         [
-          8,
-          "Estrada de Camposancos, 28",
-          "11",
-          2674
-        ],
-        [
-          16,
-          "Rúa do Limpiño (Rotonda Rúa Teixugueiras)",
-          "15A",
-          5077
-        ],
-        [
-          46,
+          32,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          12141
+          8408
         ]
       ],
       "p": {
@@ -3819,16 +2646,10 @@
     "008750": {
       "e": [
         [
-          10,
-          "Estrada de Camposancos, 28",
-          "11",
-          3314
-        ],
-        [
-          48,
+          34,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          12827
+          9049
         ]
       ],
       "p": {
@@ -3841,22 +2662,16 @@
     "008770": {
       "e": [
         [
-          13,
-          "Estrada de Camposancos, 28",
-          "11",
-          4157
+          34,
+          "AREAL - BALAIDOS - NAVIA",
+          "N4",
+          9301
         ],
         [
           50,
-          "AREAL - BALAIDOS - NAVIA",
-          "N4",
-          12480
-        ],
-        [
-          70,
           "URZAIZ - T.VIGO",
           "N1",
-          19130
+          14624
         ]
       ],
       "p": {
@@ -3869,34 +2684,34 @@
     "008820": {
       "e": [
         [
-          1,
-          "PRAZA AMÉRICA",
-          "C1",
-          193
-        ],
-        [
-          29,
+          14,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8382
+          3828
         ],
         [
-          30,
+          15,
           "PRAZA AMÉRICA",
           "C1",
-          6034
+          3343
         ],
         [
-          73,
+          46,
+          "PRAZA AMÉRICA",
+          "C1",
+          9239
+        ],
+        [
+          53,
           "URZAIZ - T.VIGO",
           "N1",
-          18685
+          15241
         ],
         [
-          116,
+          101,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          28184
+          26313
         ]
       ],
       "p": {
@@ -3909,22 +2724,22 @@
     "008840": {
       "e": [
         [
-          30,
+          16,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8169
+          4269
         ],
         [
-          75,
+          54,
           "URZAIZ - T.VIGO",
           "N1",
-          19615
+          15535
         ],
         [
-          117,
+          102,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          28506
+          26683
         ]
       ],
       "p": {
@@ -3937,16 +2752,10 @@
     "008850": {
       "e": [
         [
-          8,
-          "Estrada de Camposancos, 28",
-          "11",
-          2890
-        ],
-        [
-          46,
+          31,
           "AREAL - BALAIDOS - NAVIA",
           "N4",
-          12322
+          8300
         ]
       ],
       "p": {
@@ -3959,10 +2768,10 @@
     "008870": {
       "e": [
         [
-          64,
+          45,
           "URZAIZ - T.VIGO",
           "N1",
-          17435
+          13306
         ]
       ],
       "p": {
@@ -3975,10 +2784,10 @@
     "008880": {
       "e": [
         [
-          65,
+          47,
           "URZAIZ - T.VIGO",
           "N1",
-          17638
+          13920
         ]
       ],
       "p": {
@@ -3988,45 +2797,13 @@
         "sv": 8880
       }
     },
-    "008890": {
-      "e": [
-        [
-          2,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          468
-        ]
-      ],
-      "p": {
-        "lat": 42.233283503,
-        "lon": -8.721378959,
-        "n": "Rúa de Venezuela  21",
-        "sv": 8890
-      }
-    },
-    "008900": {
-      "e": [
-        [
-          1,
-          "Rúa do Porriño (fronte 9)",
-          "4A",
-          208
-        ]
-      ],
-      "p": {
-        "lat": 42.232243383,
-        "lon": -8.718524158,
-        "n": "Rúa de Venezuela  45",
-        "sv": 8900
-      }
-    },
     "008910": {
       "e": [
         [
-          66,
+          47,
           "URZAIZ - T.VIGO",
           "N1",
-          17934
+          13804
         ]
       ],
       "p": {
