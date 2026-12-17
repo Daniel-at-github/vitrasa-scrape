@@ -656,6 +656,16 @@ def cmd_realtime(args) -> int:
         active = {
             sid for sid, svc in services.items() if service_active_on(svc, svc_day)
         }
+        if not active:
+            # The feed lists no service for today (it has expired, or the next
+            # one is not published yet): querying nothing would lose the
+            # snapshot, so fall back to querying every stop.
+            sys.stderr.write(
+                f"WARNING: GTFS feed has no service on {svc_day}; "
+                "ignoring --only-scheduled and querying all stops.\n"
+            )
+            args.only_scheduled = False
+    if args.only_scheduled:
         window_end = now_sec + int(args.window * 60)
         keep = set()
         for rt, stop_id in alias.items():
