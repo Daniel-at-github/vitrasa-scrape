@@ -3,13 +3,13 @@
   "format_version": 1,
   "meta": {
     "counts": {
-      "estimaciones": 612,
+      "estimaciones": 1014,
       "failed": 0,
-      "ok": 798,
-      "requested": 798,
+      "ok": 828,
+      "requested": 828,
       "skipped_no_realtime_id": 79,
-      "skipped_no_scheduled_service": 283,
-      "stops_with_estimations": 338
+      "skipped_no_scheduled_service": 253,
+      "stops_with_estimations": 454
     },
     "description": "Vitrasa realtime snapshot: next-arrival estimations for every queried stop. Git-scraped: one commit per run.",
     "encoding": "ISO-8859-1",
@@ -66,7 +66,14 @@
       }
     },
     "001000": {
-      "e": [],
+      "e": [
+        [
+          48,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          14695
+        ]
+      ],
       "p": {
         "lat": 42.221220508,
         "lon": -8.767194468,
@@ -86,10 +93,28 @@
     "001010": {
       "e": [
         [
-          80,
+          37,
+          "SAMIL por BERBES",
+          "15B",
+          11051
+        ],
+        [
+          65,
           "SAMIL por T. ALONSO",
           "15C",
-          27577
+          22395
+        ],
+        [
+          75,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          22247
+        ],
+        [
+          153,
+          "SAMIL por BERBES",
+          "15B",
+          44838
         ]
       ],
       "p": {
@@ -102,10 +127,28 @@
     "001020": {
       "e": [
         [
-          80,
+          37,
+          "SAMIL por BERBES",
+          "15B",
+          11259
+        ],
+        [
+          65,
           "SAMIL por T. ALONSO",
           "15C",
-          27789
+          22597
+        ],
+        [
+          76,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          22456
+        ],
+        [
+          154,
+          "SAMIL por BERBES",
+          "15B",
+          45050
         ]
       ],
       "p": {
@@ -116,7 +159,14 @@
       }
     },
     "001030": {
-      "e": [],
+      "e": [
+        [
+          50,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          15824
+        ]
+      ],
       "p": {
         "lat": 42.223219677,
         "lon": -8.754753277,
@@ -127,10 +177,28 @@
     "001040": {
       "e": [
         [
-          78,
+          34,
+          "SAMIL por BERBES",
+          "15B",
+          10001
+        ],
+        [
+          63,
           "SAMIL por T. ALONSO",
           "15C",
-          26504
+          21379
+        ],
+        [
+          73,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          21197
+        ],
+        [
+          151,
+          "SAMIL por BERBES",
+          "15B",
+          43767
         ]
       ],
       "p": {
@@ -141,7 +209,14 @@
       }
     },
     "001050": {
-      "e": [],
+      "e": [
+        [
+          49,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          15231
+        ]
+      ],
       "p": {
         "lat": 42.221875354,
         "lon": -8.760935381,
@@ -152,10 +227,28 @@
     "001060": {
       "e": [
         [
-          78,
+          35,
+          "SAMIL por BERBES",
+          "15B",
+          10395
+        ],
+        [
+          63,
           "SAMIL por T. ALONSO",
           "15C",
-          26905
+          21758
+        ],
+        [
+          74,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          21591
+        ],
+        [
+          152,
+          "SAMIL por BERBES",
+          "15B",
+          44168
         ]
       ],
       "p": {
@@ -168,10 +261,28 @@
     "001070": {
       "e": [
         [
-          79,
+          36,
+          "SAMIL por BERBES",
+          "15B",
+          10809
+        ],
+        [
+          64,
           "SAMIL por T. ALONSO",
           "15C",
-          27327
+          22159
+        ],
+        [
+          75,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          22005
+        ],
+        [
+          153,
+          "SAMIL por BERBES",
+          "15B",
+          44590
         ]
       ],
       "p": {
@@ -193,10 +304,22 @@
     "001120": {
       "e": [
         [
-          73,
+          26,
+          "SAMIL por BERBES",
+          "15B",
+          6615
+        ],
+        [
+          58,
           "Beiramar - Pescadores",
           "9B",
-          21680
+          20244
+        ],
+        [
+          143,
+          "SAMIL por BERBES",
+          "15B",
+          40695
         ]
       ],
       "p": {
@@ -209,10 +332,22 @@
     "001130": {
       "e": [
         [
-          75,
+          29,
+          "SAMIL por BERBES",
+          "15B",
+          8052
+        ],
+        [
+          60,
           "Beiramar - Pescadores",
           "9B",
-          22589
+          21418
+        ],
+        [
+          146,
+          "SAMIL por BERBES",
+          "15B",
+          41584
         ]
       ],
       "p": {
@@ -225,10 +360,10 @@
     "001140": {
       "e": [
         [
-          78,
+          63,
           "Beiramar - Pescadores",
           "9B",
-          23490
+          22383
         ]
       ],
       "p": {
@@ -241,28 +376,28 @@
     "001150": {
       "e": [
         [
-          13,
+          25,
+          "CEMITERIO DE TEIS",
+          "10",
+          3830
+        ],
+        [
+          62,
           "PEINADOR - AEROPORTO",
           "A",
-          2534
+          9778
         ],
         [
-          17,
-          "RABADEIRA por RINXELA",
-          "9B",
-          1499
+          64,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          19861
         ],
         [
-          78,
-          "PEINADOR - AEROPORTO",
-          "A",
-          16186
-        ],
-        [
-          105,
+          89,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          30622
+          28045
         ]
       ],
       "p": {
@@ -275,10 +410,10 @@
     "001160": {
       "e": [
         [
-          77,
+          62,
           "Beiramar - Pescadores",
           "9B",
-          23097
+          21986
         ]
       ],
       "p": {
@@ -288,13 +423,28 @@
         "sv": 1160
       }
     },
+    "00120": {
+      "e": [],
+      "p": {
+        "lat": 42.223288295,
+        "lon": -8.700954873,
+        "n": "Avda. do Alcalde Lavadores  8",
+        "sv": 120
+      }
+    },
     "001200": {
       "e": [
         [
-          11,
-          "XESTOSO",
-          "15B",
-          4124
+          21,
+          "CEMITERIO DE TEIS",
+          "10",
+          2554
+        ],
+        [
+          80,
+          "CEMITERIO DE TEIS",
+          "10",
+          26594
         ]
       ],
       "p": {
@@ -307,10 +457,16 @@
     "001210": {
       "e": [
         [
-          10,
-          "XESTOSO",
-          "15B",
-          3711
+          19,
+          "CEMITERIO DE TEIS",
+          "10",
+          1960
+        ],
+        [
+          78,
+          "CEMITERIO DE TEIS",
+          "10",
+          26172
         ]
       ],
       "p": {
@@ -321,7 +477,20 @@
       }
     },
     "001220": {
-      "e": [],
+      "e": [
+        [
+          36,
+          "CEMITERIO DE TEIS",
+          "10",
+          7476
+        ],
+        [
+          95,
+          "CEMITERIO DE TEIS",
+          "10",
+          31375
+        ]
+      ],
       "p": {
         "lat": 42.247097055,
         "lon": -8.693109251,
@@ -330,7 +499,20 @@
       }
     },
     "001230": {
-      "e": [],
+      "e": [
+        [
+          4,
+          "Praia do Vao",
+          "10",
+          1709
+        ],
+        [
+          45,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          11069
+        ]
+      ],
       "p": {
         "lat": 42.247251925,
         "lon": -8.693122662,
@@ -339,7 +521,20 @@
       }
     },
     "001240": {
-      "e": [],
+      "e": [
+        [
+          36,
+          "CEMITERIO DE TEIS",
+          "10",
+          7202
+        ],
+        [
+          94,
+          "CEMITERIO DE TEIS",
+          "10",
+          31092
+        ]
+      ],
       "p": {
         "lat": 42.249128205,
         "lon": -8.69514773,
@@ -350,16 +545,22 @@
     "001250": {
       "e": [
         [
-          7,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          2562
-        ],
-        [
-          82,
+          67,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          19424
+          15911
+        ],
+        [
+          69,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          19435
+        ],
+        [
+          111,
+          "COIA por CAMELIAS",
+          "4A",
+          27037
         ]
       ],
       "p": {
@@ -372,28 +573,28 @@
     "001260": {
       "e": [
         [
-          5,
-          "POULO - ARAGÓN por URZÁIZ",
+          40,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          1407
+          12201
         ],
         [
-          14,
-          "VIA TRANVIA - FIGUEIRAS",
-          "15A",
-          2431
+          73,
+          "CEMITERIO DE TEIS",
+          "10",
+          24444
         ],
         [
-          101,
+          84,
           "R. NIETO - CABRAL",
           "15A",
-          34534
+          29081
         ],
         [
-          106,
+          91,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          25245
+          21563
         ]
       ],
       "p": {
@@ -406,16 +607,28 @@
     "001270": {
       "e": [
         [
-          7,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          2466
+          28,
+          "Praia do Vao",
+          "10",
+          9167
         ],
         [
-          81,
+          65,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          19415
+          15614
+        ],
+        [
+          68,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          18510
+        ],
+        [
+          110,
+          "COIA por CAMELIAS",
+          "4A",
+          27013
         ]
       ],
       "p": {
@@ -428,22 +641,22 @@
     "001280": {
       "e": [
         [
-          4,
-          "POULO - ARAGÓN por URZÁIZ",
+          38,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          1012
+          11683
         ],
         [
-          12,
-          "VIA TRANVIA - FIGUEIRAS",
-          "15A",
-          1924
+          71,
+          "CEMITERIO DE TEIS",
+          "10",
+          23930
         ],
         [
-          98,
+          82,
           "R. NIETO - CABRAL",
           "15A",
-          34017
+          28550
         ]
       ],
       "p": {
@@ -456,16 +669,28 @@
     "001290": {
       "e": [
         [
-          7,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          2745
+          29,
+          "Praia do Vao",
+          "10",
+          9465
         ],
         [
-          82,
+          66,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          19712
+          15911
+        ],
+        [
+          69,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          18808
+        ],
+        [
+          111,
+          "COIA por CAMELIAS",
+          "4A",
+          27310
         ]
       ],
       "p": {
@@ -475,19 +700,40 @@
         "sv": 1290
       }
     },
+    "00130": {
+      "e": [],
+      "p": {
+        "lat": 42.219001694,
+        "lon": -8.696198267,
+        "n": "Avda. do Alcalde Lavadores  102",
+        "sv": 130
+      }
+    },
     "001300": {
       "e": [
         [
-          8,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          3175
+          30,
+          "Praia do Vao",
+          "10",
+          9920
         ],
         [
-          84,
+          68,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          20164
+          16366
+        ],
+        [
+          70,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          19263
+        ],
+        [
+          112,
+          "COIA por CAMELIAS",
+          "4A",
+          27764
         ]
       ],
       "p": {
@@ -500,16 +746,16 @@
     "001310": {
       "e": [
         [
-          4,
-          "POULO - ARAGÓN por URZÁIZ",
+          38,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          652
+          11783
         ],
         [
-          11,
-          "VIA TRANVIA - FIGUEIRAS",
+          83,
+          "R. NIETO - CABRAL",
           "15A",
-          1511
+          28951
         ]
       ],
       "p": {
@@ -520,7 +766,14 @@
       }
     },
     "001320": {
-      "e": [],
+      "e": [
+        [
+          69,
+          "CEMITERIO DE TEIS",
+          "10",
+          23167
+        ]
+      ],
       "p": {
         "lat": 42.217302224,
         "lon": -8.751104752,
@@ -531,16 +784,10 @@
     "001330": {
       "e": [
         [
-          2,
+          50,
           "PEINADOR - AEROPORTO",
           "A",
-          314
-        ],
-        [
-          67,
-          "PEINADOR - AEROPORTO",
-          "A",
-          12576
+          6809
         ]
       ],
       "p": {
@@ -560,7 +807,20 @@
       }
     },
     "001350": {
-      "e": [],
+      "e": [
+        [
+          13,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          6242
+        ],
+        [
+          91,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          35048
+        ]
+      ],
       "p": {
         "lat": 42.208026488,
         "lon": -8.7312098,
@@ -571,10 +831,16 @@
     "001360": {
       "e": [
         [
-          85,
+          50,
+          "ZAMANS por CAMELIAS",
+          "7",
+          14536
+        ],
+        [
+          70,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          24200
+          23474
         ]
       ],
       "p": {
@@ -585,7 +851,20 @@
       }
     },
     "001380": {
-      "e": [],
+      "e": [
+        [
+          13,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          6355
+        ],
+        [
+          91,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          35077
+        ]
+      ],
       "p": {
         "lat": 42.20533568,
         "lon": -8.730078621,
@@ -596,10 +875,16 @@
     "001390": {
       "e": [
         [
-          88,
+          54,
+          "ZAMANS por CAMELIAS",
+          "7",
+          15569
+        ],
+        [
+          72,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          25491
+          24522
         ]
       ],
       "p": {
@@ -621,10 +906,16 @@
     "001400": {
       "e": [
         [
-          88,
+          55,
+          "ZAMANS por CAMELIAS",
+          "7",
+          15820
+        ],
+        [
+          72,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          25736
+          22979
         ]
       ],
       "p": {
@@ -637,16 +928,10 @@
     "001410": {
       "e": [
         [
-          1,
+          50,
           "PEINADOR - AEROPORTO",
           "A",
-          216
-        ],
-        [
-          66,
-          "PEINADOR - AEROPORTO",
-          "A",
-          12409
+          6644
         ]
       ],
       "p": {
@@ -656,25 +941,34 @@
         "sv": 1410
       }
     },
+    "0014101": {
+      "e": [],
+      "p": {
+        "lat": 42.168008539,
+        "lon": -8.710415438,
+        "n": "Estrada da Garrida  165",
+        "sv": 14101
+      }
+    },
     "0014106": {
       "e": [
         [
-          25,
+          8,
           "PEINADOR - AEROPORTO",
           "A",
-          6204
+          2125
         ],
         [
-          26,
+          9,
           "RABADEIRA por RINXELA",
           "9B",
-          5127
+          3071
         ],
         [
-          90,
+          73,
           "PEINADOR - AEROPORTO",
           "A",
-          19428
+          12788
         ]
       ],
       "p": {
@@ -685,7 +979,20 @@
       }
     },
     "0014107": {
-      "e": [],
+      "e": [
+        [
+          39,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          9050
+        ],
+        [
+          99,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          33162
+        ]
+      ],
       "p": {
         "lat": 42.257847205,
         "lon": -8.677696507,
@@ -694,7 +1001,14 @@
       }
     },
     "0014108": {
-      "e": [],
+      "e": [
+        [
+          92,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          27281
+        ]
+      ],
       "p": {
         "lat": 42.21401741,
         "lon": -8.67133083,
@@ -714,10 +1028,10 @@
     "0014113": {
       "e": [
         [
-          95,
+          80,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          29363
+          26908
         ]
       ],
       "p": {
@@ -739,28 +1053,28 @@
     "0014123": {
       "e": [
         [
-          1,
-          "XESTOSO",
-          "15B",
-          357
+          33,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          10446
         ],
         [
-          6,
-          "VIA TRANVIA - FIGUEIRAS",
-          "15A",
-          812
-        ],
-        [
-          93,
+          78,
           "R. NIETO - CABRAL",
           "15A",
-          32766
+          27478
         ],
         [
-          100,
+          85,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          23029
+          19354
+        ],
+        [
+          130,
+          "GREGORIO ESPINO por URZÁIZ",
+          "4C",
+          29006
         ]
       ],
       "p": {
@@ -782,10 +1096,16 @@
     "0014125": {
       "e": [
         [
-          9,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          3680
+          32,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          9860
+        ],
+        [
+          114,
+          "COIA por CAMELIAS",
+          "4A",
+          28354
         ]
       ],
       "p": {
@@ -805,7 +1125,20 @@
       }
     },
     "0014127": {
-      "e": [],
+      "e": [
+        [
+          4,
+          "Praia do Vao",
+          "10",
+          1539
+        ],
+        [
+          45,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          11169
+        ]
+      ],
       "p": {
         "lat": 42.249306896,
         "lon": -8.695179916,
@@ -823,7 +1156,20 @@
       }
     },
     "0014131": {
-      "e": [],
+      "e": [
+        [
+          29,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          8758
+        ],
+        [
+          67,
+          "CEMITERIO DE TEIS",
+          "10",
+          22119
+        ]
+      ],
       "p": {
         "lat": 42.221948768,
         "lon": -8.753171211,
@@ -834,16 +1180,28 @@
     "0014132": {
       "e": [
         [
-          118,
-          "CHAPELA por GARCIA BARBON",
-          "C3d",
-          33729
+          34,
+          "CEMITERIO DE TEIS",
+          "10",
+          6887
         ],
         [
-          137,
+          93,
+          "CEMITERIO DE TEIS",
+          "10",
+          30680
+        ],
+        [
+          101,
+          "CHAPELA por GARCIA BARBON",
+          "C3d",
+          31098
+        ],
+        [
+          121,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          32475
+          28628
         ]
       ],
       "p": {
@@ -854,7 +1212,14 @@
       }
     },
     "0014133": {
-      "e": [],
+      "e": [
+        [
+          2,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          1026
+        ]
+      ],
       "p": {
         "lat": 42.250977575,
         "lon": -8.694471881,
@@ -865,10 +1230,10 @@
     "0014134": {
       "e": [
         [
-          121,
+          104,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          34735
+          32117
         ]
       ],
       "p": {
@@ -878,13 +1243,22 @@
         "sv": 14134
       }
     },
+    "0014135": {
+      "e": [],
+      "p": {
+        "lat": 42.229174145,
+        "lon": -8.720143055,
+        "n": "Rúa de Santo Amaro (Praza de España)",
+        "sv": 14135
+      }
+    },
     "0014136": {
       "e": [
         [
-          119,
+          102,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          34108
+          31460
         ]
       ],
       "p": {
@@ -895,7 +1269,14 @@
       }
     },
     "0014138": {
-      "e": [],
+      "e": [
+        [
+          93,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          27999
+        ]
+      ],
       "p": {
         "lat": 42.216459201,
         "lon": -8.678591709,
@@ -924,16 +1305,28 @@
     "0014141": {
       "e": [
         [
-          52,
-          "PRAZA AMERICA",
-          "15A",
-          14190
+          8,
+          "SAMIL por BERBES",
+          "15B",
+          2061
         ],
         [
-          54,
+          35,
+          "PRAZA AMERICA",
+          "15A",
+          10941
+        ],
+        [
+          39,
           "SAMIL por T. ALONSO",
           "15C",
-          19162
+          13859
+        ],
+        [
+          124,
+          "SAMIL por BERBES",
+          "15B",
+          36077
         ]
       ],
       "p": {
@@ -941,6 +1334,33 @@
         "lon": -8.699876213,
         "n": "Rúa de Jenaro de la Fuente  43",
         "sv": 14141
+      }
+    },
+    "0014142": {
+      "e": [],
+      "p": {
+        "lat": 42.231463434,
+        "lon": -8.728844425,
+        "n": "Avda. da Hispanidade  22",
+        "sv": 14142
+      }
+    },
+    "0014143": {
+      "e": [],
+      "p": {
+        "lat": 42.229753483,
+        "lon": -8.729002675,
+        "n": "Avda. da Hispanidade  38",
+        "sv": 14143
+      }
+    },
+    "0014144": {
+      "e": [],
+      "p": {
+        "lat": 42.226760436,
+        "lon": -8.727385303,
+        "n": "Avda. da Hispanidade  82",
+        "sv": 14144
       }
     },
     "0014153": {
@@ -973,10 +1393,10 @@
     "0014162": {
       "e": [
         [
-          67,
+          52,
           "SAN MIGUEL por FLORIDA",
           "11",
-          19520
+          16491
         ]
       ],
       "p": {
@@ -998,10 +1418,28 @@
     "0014164": {
       "e": [
         [
-          75,
+          28,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          8135
+        ],
+        [
+          31,
+          "SAMIL por BERBES",
+          "15B",
+          8259
+        ],
+        [
+          60,
           "SAMIL por T. ALONSO",
           "15C",
-          25412
+          20348
+        ],
+        [
+          148,
+          "SAMIL por BERBES",
+          "15B",
+          42691
         ]
       ],
       "p": {
@@ -1014,16 +1452,16 @@
     "0014165": {
       "e": [
         [
-          4,
-          "XESTOSO",
-          "15B",
-          1626
+          51,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          15741
         ],
         [
-          94,
+          76,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          27294
+          24728
         ]
       ],
       "p": {
@@ -1036,16 +1474,22 @@
     "0014166": {
       "e": [
         [
-          2,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          789
+          46,
+          "ZAMANS por CAMELIAS",
+          "7",
+          13492
         ],
         [
-          74,
+          59,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          17743
+          13972
+        ],
+        [
+          103,
+          "COIA por CAMELIAS",
+          "4A",
+          25365
         ]
       ],
       "p": {
@@ -1067,10 +1511,10 @@
     "0014168": {
       "e": [
         [
-          8,
-          "POULO - ARAGÓN por URZÁIZ",
+          42,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          2155
+          12954
         ]
       ],
       "p": {
@@ -1083,16 +1527,22 @@
     "0014169": {
       "e": [
         [
-          4,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          1397
+          48,
+          "ZAMANS por CAMELIAS",
+          "7",
+          14062
         ],
         [
-          77,
+          61,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          18308
+          14509
+        ],
+        [
+          106,
+          "COIA por CAMELIAS",
+          "4A",
+          25907
         ]
       ],
       "p": {
@@ -1105,10 +1555,34 @@
     "0014170": {
       "e": [
         [
-          81,
+          36,
+          "Praia do Vao",
+          "10",
+          12865
+        ],
+        [
+          37,
+          "SAMIL por BERBES",
+          "15B",
+          11074
+        ],
+        [
+          66,
           "SAMIL por T. ALONSO",
           "15C",
-          28242
+          23059
+        ],
+        [
+          77,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          22253
+        ],
+        [
+          153,
+          "SAMIL por BERBES",
+          "15B",
+          45213
         ]
       ],
       "p": {
@@ -1119,7 +1593,20 @@
       }
     },
     "0014171": {
-      "e": [],
+      "e": [
+        [
+          43,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          12683
+        ],
+        [
+          64,
+          "CEMITERIO DE TEIS",
+          "10",
+          19723
+        ]
+      ],
       "p": {
         "lat": 42.218844713,
         "lon": -8.775459221,
@@ -1130,28 +1617,22 @@
     "0014173": {
       "e": [
         [
-          9,
+          57,
           "PEINADOR - AEROPORTO",
           "A",
-          2191
+          8699
         ],
         [
-          13,
-          "RABADEIRA por RINXELA",
-          "9B",
-          1302
+          59,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          18025
         ],
         [
-          75,
-          "PEINADOR - AEROPORTO",
-          "A",
-          14279
-        ],
-        [
-          101,
+          84,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          29566
+          26962
         ]
       ],
       "p": {
@@ -1227,10 +1708,10 @@
     "0014182": {
       "e": [
         [
-          62,
+          45,
           "PEINADOR - AEROPORTO",
           "A",
-          10695
+          4731
         ]
       ],
       "p": {
@@ -1360,10 +1841,10 @@
     "0014198": {
       "e": [
         [
-          42,
+          25,
           "PRAZA AMERICA",
           "15A",
-          10105
+          6972
         ]
       ],
       "p": {
@@ -1383,7 +1864,20 @@
       }
     },
     "001420": {
-      "e": [],
+      "e": [
+        [
+          11,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          5388
+        ],
+        [
+          89,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          34205
+        ]
+      ],
       "p": {
         "lat": 42.201440099,
         "lon": -8.726409762,
@@ -1412,22 +1906,28 @@
     "0014202": {
       "e": [
         [
-          23,
+          8,
           "XESTOSO",
           "15B",
-          7563
+          1920
         ],
         [
-          26,
+          9,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          6042
+          2558
         ],
         [
-          113,
+          76,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          21502
+        ],
+        [
+          97,
           "R. NIETO - CABRAL",
           "15A",
-          37859
+          32488
         ]
       ],
       "p": {
@@ -1440,10 +1940,10 @@
     "0014203": {
       "e": [
         [
-          43,
+          25,
           "PRAZA AMERICA",
           "15A",
-          9998
+          6879
         ]
       ],
       "p": {
@@ -1453,19 +1953,34 @@
         "sv": 14203
       }
     },
+    "0014204": {
+      "e": [],
+      "p": {
+        "lat": 42.22312688,
+        "lon": -8.681864633,
+        "n": "Rúa de Manuel Álvarez  151",
+        "sv": 14204
+      }
+    },
     "0014206": {
       "e": [
         [
-          15,
-          "VIA TRANVIA - FIGUEIRAS",
+          23,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          8083
+        ],
+        [
+          85,
+          "R. NIETO - CABRAL",
           "15A",
-          2661
+          29222
         ],
         [
           101,
-          "R. NIETO - CABRAL",
-          "15A",
-          34621
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          36983
         ]
       ],
       "p": {
@@ -1473,6 +1988,15 @@
         "lon": -8.731700217,
         "n": "Avda. da Gran Vía (Instituto)",
         "sv": 14206
+      }
+    },
+    "0014209": {
+      "e": [],
+      "p": {
+        "lat": 42.173333822,
+        "lon": -8.705439803,
+        "n": "Estrada da Garrida  263",
+        "sv": 14209
       }
     },
     "0014221": {
@@ -1487,28 +2011,46 @@
     "0014223": {
       "e": [
         [
-          68,
+          19,
+          "Praia do Vao",
+          "10",
+          6106
+        ],
+        [
+          20,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          5649
+        ],
+        [
+          53,
           "SAMIL por T. ALONSO",
           "15C",
-          22847
+          17860
         ],
         [
-          71,
+          54,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          21130
+        ],
+        [
+          56,
           "Beiramar - Pescadores",
           "9B",
-          21080
+          19638
         ],
         [
-          71,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          23830
+          59,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          15502
         ],
         [
-          137,
+          119,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          38174
+          32034
         ]
       ],
       "p": {
@@ -1521,22 +2063,40 @@
     "0014224": {
       "e": [
         [
-          69,
+          19,
+          "Praia do Vao",
+          "10",
+          6426
+        ],
+        [
+          21,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          5975
+        ],
+        [
+          54,
           "SAMIL por T. ALONSO",
           "15C",
-          23172
+          18186
         ],
         [
-          72,
+          56,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          24158
+          21461
         ],
         [
-          138,
+          60,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          15825
+        ],
+        [
+          120,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          38497
+          32358
         ]
       ],
       "p": {
@@ -1549,22 +2109,40 @@
     "0014225": {
       "e": [
         [
-          70,
+          20,
+          "Praia do Vao",
+          "10",
+          6726
+        ],
+        [
+          22,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          6274
+        ],
+        [
+          55,
           "SAMIL por T. ALONSO",
           "15C",
-          23470
+          18484
         ],
         [
-          73,
+          56,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          24456
+          21763
         ],
         [
-          139,
+          61,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          16122
+        ],
+        [
+          121,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          38793
+          32655
         ]
       ],
       "p": {
@@ -1577,22 +2155,40 @@
     "0014226": {
       "e": [
         [
-          71,
+          21,
+          "Praia do Vao",
+          "10",
+          6973
+        ],
+        [
+          23,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          6523
+        ],
+        [
+          56,
           "SAMIL por T. ALONSO",
           "15C",
-          23715
+          18731
         ],
         [
-          74,
+          57,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          24699
+          22009
         ],
         [
-          139,
+          62,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          16367
+        ],
+        [
+          121,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          39035
+          32900
         ]
       ],
       "p": {
@@ -1605,22 +2201,40 @@
     "0014227": {
       "e": [
         [
-          72,
+          22,
+          "Praia do Vao",
+          "10",
+          7305
+        ],
+        [
+          24,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          6856
+        ],
+        [
+          57,
           "SAMIL por T. ALONSO",
           "15C",
-          24046
+          19063
         ],
         [
-          75,
+          58,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          25031
+          22600
         ],
         [
-          140,
+          63,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          16698
+        ],
+        [
+          122,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          39365
+          33230
         ]
       ],
       "p": {
@@ -1633,16 +2247,16 @@
     "0014228": {
       "e": [
         [
-          41,
+          24,
           "PEINADOR - AEROPORTO",
           "A",
-          13366
+          9675
         ],
         [
-          106,
+          89,
           "PEINADOR - AEROPORTO",
           "A",
-          26673
+          20293
         ]
       ],
       "p": {
@@ -1655,10 +2269,10 @@
     "0014232": {
       "e": [
         [
-          34,
+          17,
           "RABADEIRA por RINXELA",
           "9B",
-          10211
+          7641
         ]
       ],
       "p": {
@@ -1698,10 +2312,10 @@
     "0014244": {
       "e": [
         [
-          90,
+          75,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          27045
+          24500
         ]
       ],
       "p": {
@@ -1732,16 +2346,16 @@
     "0014250": {
       "e": [
         [
-          49,
+          31,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          17032
+          13225
         ],
         [
-          114,
+          96,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          30012
+          23811
         ]
       ],
       "p": {
@@ -1754,22 +2368,22 @@
     "0014251": {
       "e": [
         [
-          31,
+          15,
           "RABADEIRA por RINXELA",
           "9B",
-          9041
+          7121
         ],
         [
-          34,
+          17,
           "PEINADOR - AEROPORTO",
           "A",
-          9672
+          5968
         ],
         [
-          99,
+          81,
           "PEINADOR - AEROPORTO",
           "A",
-          23192
+          16700
         ]
       ],
       "p": {
@@ -1827,34 +2441,46 @@
     "0014264": {
       "e": [
         [
-          15,
+          0,
           "XESTOSO",
           "15B",
-          5887
+          188
         ],
         [
-          17,
-          "PEINADOR - AEROPORTO",
-          "A",
-          4013
-        ],
-        [
-          20,
+          3,
           "RABADEIRA por RINXELA",
           "9B",
-          2802
+          853
         ],
         [
-          24,
+          9,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          5343
+          1628
         ],
         [
-          82,
+          37,
+          "ZAMANS por CAMELIAS",
+          "7",
+          12024
+        ],
+        [
+          58,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          16361
+        ],
+        [
+          64,
           "PEINADOR - AEROPORTO",
           "A",
-          17142
+          10431
+        ],
+        [
+          68,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          20655
         ]
       ],
       "p": {
@@ -1867,10 +2493,34 @@
     "0014267": {
       "e": [
         [
-          77,
+          32,
+          "Praia do Vao",
+          "10",
+          11043
+        ],
+        [
+          32,
+          "SAMIL por BERBES",
+          "15B",
+          9252
+        ],
+        [
+          62,
           "SAMIL por T. ALONSO",
           "15C",
-          26419
+          21328
+        ],
+        [
+          72,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          20435
+        ],
+        [
+          149,
+          "SAMIL por BERBES",
+          "15B",
+          43387
         ]
       ],
       "p": {
@@ -1881,7 +2531,20 @@
       }
     },
     "0014268": {
-      "e": [],
+      "e": [
+        [
+          47,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          14417
+        ],
+        [
+          66,
+          "CEMITERIO DE TEIS",
+          "10",
+          21451
+        ]
+      ],
       "p": {
         "lat": 42.221731945,
         "lon": -8.758417175,
@@ -2000,10 +2663,16 @@
     "0014291": {
       "e": [
         [
-          34,
+          19,
           "XESTOSO",
           "15B",
-          13008
+          7322
+        ],
+        [
+          111,
+          "SAMIL por BERBES",
+          "15B",
+          31133
         ]
       ],
       "p": {
@@ -2016,10 +2685,10 @@
     "0014295": {
       "e": [
         [
-          111,
+          95,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          26778
+          22947
         ]
       ],
       "p": {
@@ -2030,7 +2699,14 @@
       }
     },
     "0014298": {
-      "e": [],
+      "e": [
+        [
+          37,
+          "SAMIL por BERBES",
+          "15B",
+          11382
+        ]
+      ],
       "p": {
         "lat": 42.215865535,
         "lon": -8.774911658,
@@ -2041,10 +2717,16 @@
     "0014299": {
       "e": [
         [
-          87,
+          72,
           "R. NIETO - CABRAL",
           "15A",
-          29163
+          24189
+        ],
+        [
+          159,
+          "R. NIETO - CABRAL",
+          "15A",
+          46173
         ]
       ],
       "p": {
@@ -2055,7 +2737,14 @@
       }
     },
     "001430": {
-      "e": [],
+      "e": [
+        [
+          55,
+          "ZAMANS por CAMELIAS",
+          "7",
+          16401
+        ]
+      ],
       "p": {
         "lat": 42.203408408,
         "lon": -8.728817983,
@@ -2066,10 +2755,10 @@
     "0014300": {
       "e": [
         [
-          64,
+          50,
           "SAN MIGUEL por FLORIDA",
           "11",
-          18425
+          15434
         ]
       ],
       "p": {
@@ -2106,6 +2795,42 @@
         "sv": 14304
       }
     },
+    "0014308": {
+      "e": [],
+      "p": {
+        "lat": 42.16328558,
+        "lon": -8.716707662,
+        "n": "Camiño do Pinal  6",
+        "sv": 14308
+      }
+    },
+    "0014309": {
+      "e": [],
+      "p": {
+        "lat": 42.161067029,
+        "lon": -8.716468628,
+        "n": "Camiño do Pinal  28",
+        "sv": 14309
+      }
+    },
+    "0014310": {
+      "e": [],
+      "p": {
+        "lat": 42.159564137,
+        "lon": -8.718295559,
+        "n": "Camiño do Pinal (fronte 57)",
+        "sv": 14310
+      }
+    },
+    "0014311": {
+      "e": [],
+      "p": {
+        "lat": 42.162720337,
+        "lon": -8.718900908,
+        "n": "Estrada de Valadares  505",
+        "sv": 14311
+      }
+    },
     "0014328": {
       "e": [],
       "p": {
@@ -2116,14 +2841,7 @@
       }
     },
     "0014329": {
-      "e": [
-        [
-          15,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          5096
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.210124372,
         "lon": -8.741139991,
@@ -2143,16 +2861,16 @@
     "0014331": {
       "e": [
         [
-          7,
-          "POULO - ARAGÓN por URZÁIZ",
+          42,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          1955
+          12756
         ],
         [
-          107,
+          91,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          25817
+          21983
         ]
       ],
       "p": {
@@ -2165,34 +2883,34 @@
     "0014333": {
       "e": [
         [
-          13,
-          "XESTOSO",
-          "15B",
-          4910
+          23,
+          "CEMITERIO DE TEIS",
+          "10",
+          3214
         ],
         [
-          13,
+          60,
           "PEINADOR - AEROPORTO",
           "A",
-          2800
+          9444
         ],
         [
-          16,
-          "RABADEIRA por RINXELA",
-          "9B",
-          2022
+          64,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          19645
         ],
         [
-          78,
-          "PEINADOR - AEROPORTO",
-          "A",
-          16163
+          83,
+          "CEMITERIO DE TEIS",
+          "10",
+          27414
         ],
         [
-          104,
+          87,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          30432
+          27811
         ]
       ],
       "p": {
@@ -2202,13 +2920,22 @@
         "sv": 14333
       }
     },
+    "0014335": {
+      "e": [],
+      "p": {
+        "lat": 42.212692269,
+        "lon": -8.675661599,
+        "n": "Camiño do Arieiro (Residencia de Maiores)",
+        "sv": 14335
+      }
+    },
     "0014336": {
       "e": [
         [
-          90,
+          75,
           "R. NIETO - CABRAL",
           "15A",
-          31371
+          26174
         ]
       ],
       "p": {
@@ -2221,22 +2948,16 @@
     "0014337": {
       "e": [
         [
-          4,
-          "VIA TRANVIA - FIGUEIRAS",
-          "15A",
-          0
-        ],
-        [
-          91,
+          76,
           "R. NIETO - CABRAL",
           "15A",
-          31913
+          26647
         ],
         [
-          98,
+          83,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          22183
+          18509
         ]
       ],
       "p": {
@@ -2249,22 +2970,28 @@
     "0014354": {
       "e": [
         [
-          28,
+          14,
           "XESTOSO",
           "15B",
-          9900
+          4290
         ],
         [
-          33,
+          16,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          7843
+          4634
         ],
         [
-          120,
+          85,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          23892
+        ],
+        [
+          104,
           "R. NIETO - CABRAL",
           "15A",
-          40245
+          34878
         ]
       ],
       "p": {
@@ -2277,16 +3004,22 @@
     "0014355": {
       "e": [
         [
-          45,
-          "SAMIL por T. ALONSO",
-          "15C",
-          16752
-        ],
-        [
-          47,
+          30,
           "PRAZA AMERICA",
           "15A",
-          11895
+          8711
+        ],
+        [
+          30,
+          "SAMIL por T. ALONSO",
+          "15C",
+          11203
+        ],
+        [
+          115,
+          "SAMIL por BERBES",
+          "15B",
+          33720
         ]
       ],
       "p": {
@@ -2326,10 +3059,10 @@
     "0014360": {
       "e": [
         [
-          95,
+          79,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          21409
+          17534
         ]
       ],
       "p": {
@@ -2342,10 +3075,10 @@
     "0014361": {
       "e": [
         [
-          96,
+          79,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          21575
+          17701
         ]
       ],
       "p": {
@@ -2356,7 +3089,14 @@
       }
     },
     "0014362": {
-      "e": [],
+      "e": [
+        [
+          61,
+          "CEMITERIO DE TEIS",
+          "10",
+          17882
+        ]
+      ],
       "p": {
         "lat": 42.202937872,
         "lon": -8.776830486,
@@ -2394,10 +3134,10 @@
     "0014385": {
       "e": [
         [
-          36,
+          20,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          8812
+          5048
         ]
       ],
       "p": {
@@ -2410,10 +3150,10 @@
     "0014386": {
       "e": [
         [
-          37,
+          21,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          9112
+          5349
         ]
       ],
       "p": {
@@ -2426,10 +3166,10 @@
     "0014387": {
       "e": [
         [
-          37,
+          22,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          9334
+          5573
         ]
       ],
       "p": {
@@ -2442,10 +3182,10 @@
     "0014388": {
       "e": [
         [
-          96,
+          80,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          21797
+          17925
         ]
       ],
       "p": {
@@ -2467,10 +3207,10 @@
     "0014391": {
       "e": [
         [
-          42,
+          27,
           "Beiramar - Pescadores",
           "9B",
-          11389
+          8781
         ]
       ],
       "p": {
@@ -2499,7 +3239,14 @@
       }
     },
     "0014395": {
-      "e": [],
+      "e": [
+        [
+          93,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          27712
+        ]
+      ],
       "p": {
         "lat": 42.215601037,
         "lon": -8.675477665,
@@ -2510,16 +3257,28 @@
     "0014396": {
       "e": [
         [
-          112,
-          "CHAPELA por GARCIA BARBON",
-          "C3d",
-          32206
+          29,
+          "CEMITERIO DE TEIS",
+          "10",
+          5197
         ],
         [
-          130,
+          88,
+          "CEMITERIO DE TEIS",
+          "10",
+          29173
+        ],
+        [
+          95,
+          "CHAPELA por GARCIA BARBON",
+          "C3d",
+          29588
+        ],
+        [
+          113,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          30582
+          26737
         ]
       ],
       "p": {
@@ -2530,7 +3289,26 @@
       }
     },
     "0014397": {
-      "e": [],
+      "e": [
+        [
+          9,
+          "Praia do Vao",
+          "10",
+          3352
+        ],
+        [
+          9,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          2847
+        ],
+        [
+          49,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          12809
+        ]
+      ],
       "p": {
         "lat": 42.23973713,
         "lon": -8.708397682,
@@ -2541,16 +3319,10 @@
     "0014398": {
       "e": [
         [
-          5,
-          "Citroën - PSA",
-          "PSA",
-          1499
-        ],
-        [
-          57,
+          40,
           "PRAZA AMERICA",
           "15A",
-          16612
+          13316
         ]
       ],
       "p": {
@@ -2561,7 +3333,20 @@
       }
     },
     "001440": {
-      "e": [],
+      "e": [
+        [
+          10,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          4994
+        ],
+        [
+          88,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          33811
+        ]
+      ],
       "p": {
         "lat": 42.198480135,
         "lon": -8.723827649,
@@ -2651,7 +3436,14 @@
       }
     },
     "001450": {
-      "e": [],
+      "e": [
+        [
+          56,
+          "ZAMANS por CAMELIAS",
+          "7",
+          16733
+        ]
+      ],
       "p": {
         "lat": 42.201044695,
         "lon": -8.726112037,
@@ -2660,7 +3452,14 @@
       }
     },
     "001460": {
-      "e": [],
+      "e": [
+        [
+          56,
+          "ZAMANS por CAMELIAS",
+          "7",
+          16996
+        ]
+      ],
       "p": {
         "lat": 42.198867605,
         "lon": -8.72460549,
@@ -2669,7 +3468,20 @@
       }
     },
     "001470": {
-      "e": [],
+      "e": [
+        [
+          10,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          4754
+        ],
+        [
+          88,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          33351
+        ]
+      ],
       "p": {
         "lat": 42.194996678,
         "lon": -8.72097155,
@@ -2678,7 +3490,14 @@
       }
     },
     "001480": {
-      "e": [],
+      "e": [
+        [
+          58,
+          "ZAMANS por CAMELIAS",
+          "7",
+          18036
+        ]
+      ],
       "p": {
         "lat": 42.19015727,
         "lon": -8.72109012,
@@ -2689,10 +3508,10 @@
     "0014890": {
       "e": [
         [
-          95,
+          78,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          21186
+          17310
         ]
       ],
       "p": {
@@ -2705,28 +3524,22 @@
     "0014892": {
       "e": [
         [
-          5,
+          53,
           "PEINADOR - AEROPORTO",
           "A",
-          1050
+          7494
         ],
         [
-          10,
-          "RABADEIRA por RINXELA",
-          "9B",
-          92
+          56,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          17639
         ],
         [
-          70,
-          "PEINADOR - AEROPORTO",
-          "A",
-          13131
-        ],
-        [
-          97,
+          80,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          28449
+          25791
         ]
       ],
       "p": {
@@ -2739,10 +3552,10 @@
     "0014893": {
       "e": [
         [
-          45,
+          30,
           "Beiramar - Pescadores",
           "9B",
-          12629
+          10092
         ]
       ],
       "p": {
@@ -2753,7 +3566,20 @@
       }
     },
     "0014894": {
-      "e": [],
+      "e": [
+        [
+          15,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          6739
+        ],
+        [
+          93,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          35539
+        ]
+      ],
       "p": {
         "lat": 42.211736934,
         "lon": -8.733337505,
@@ -2761,13 +3587,31 @@
         "sv": 14894
       }
     },
+    "0014897": {
+      "e": [],
+      "p": {
+        "lat": 42.213239161,
+        "lon": -8.67854147,
+        "n": "Camiño do Arieiro (fronte 13)",
+        "sv": 14897
+      }
+    },
+    "0014898": {
+      "e": [],
+      "p": {
+        "lat": 42.213239161,
+        "lon": -8.678369808,
+        "n": "Camiño do Arieiro  13",
+        "sv": 14898
+      }
+    },
     "0014899": {
       "e": [
         [
-          108,
+          92,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          26139
+          22307
         ]
       ],
       "p": {
@@ -2778,7 +3622,20 @@
       }
     },
     "001490": {
-      "e": [],
+      "e": [
+        [
+          14,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          6547
+        ],
+        [
+          92,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          35345
+        ]
+      ],
       "p": {
         "lat": 42.210613294,
         "lon": -8.732057664,
@@ -2789,16 +3646,16 @@
     "0014901": {
       "e": [
         [
-          14,
-          "VIA TRANVIA - FIGUEIRAS",
-          "15A",
-          2416
+          72,
+          "CEMITERIO DE TEIS",
+          "10",
+          24309
         ],
         [
-          100,
+          84,
           "R. NIETO - CABRAL",
           "15A",
-          34345
+          28944
         ]
       ],
       "p": {
@@ -2820,10 +3677,10 @@
     "0014906": {
       "e": [
         [
-          32,
+          16,
           "RABADEIRA por RINXELA",
           "9B",
-          9506
+          7577
         ]
       ],
       "p": {
@@ -2836,10 +3693,10 @@
     "0014907": {
       "e": [
         [
-          32,
+          16,
           "RABADEIRA por RINXELA",
           "9B",
-          9734
+          7810
         ]
       ],
       "p": {
@@ -2849,13 +3706,28 @@
         "sv": 14907
       }
     },
+    "00150": {
+      "e": [],
+      "p": {
+        "lat": 42.222636676,
+        "lon": -8.697201413,
+        "n": "Avda. do Alcalde Lavadores  48",
+        "sv": 150
+      }
+    },
     "001500": {
       "e": [
         [
-          85,
+          51,
+          "ZAMANS por CAMELIAS",
+          "7",
+          14815
+        ],
+        [
+          70,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          24468
+          23742
         ]
       ],
       "p": {
@@ -2868,10 +3740,16 @@
     "001510": {
       "e": [
         [
-          33,
+          18,
           "XESTOSO",
           "15B",
-          12201
+          6657
+        ],
+        [
+          92,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          26945
         ]
       ],
       "p": {
@@ -2884,10 +3762,16 @@
     "001520": {
       "e": [
         [
-          41,
+          26,
           "SAMIL por T. ALONSO",
           "15C",
-          14947
+          9535
+        ],
+        [
+          113,
+          "SAMIL por BERBES",
+          "15B",
+          32750
         ]
       ],
       "p": {
@@ -2898,7 +3782,14 @@
       }
     },
     "001530": {
-      "e": [],
+      "e": [
+        [
+          20,
+          "XESTOSO",
+          "15B",
+          7431
+        ]
+      ],
       "p": {
         "lat": 42.212814417,
         "lon": -8.670537674,
@@ -2909,10 +3800,16 @@
     "001540": {
       "e": [
         [
-          44,
+          29,
           "SAMIL por T. ALONSO",
           "15C",
-          16319
+          10741
+        ],
+        [
+          115,
+          "SAMIL por BERBES",
+          "15B",
+          33553
         ]
       ],
       "p": {
@@ -2923,7 +3820,26 @@
       }
     },
     "001550": {
-      "e": [],
+      "e": [
+        [
+          17,
+          "XESTOSO",
+          "15B",
+          5639
+        ],
+        [
+          90,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          25979
+        ],
+        [
+          108,
+          "R. NIETO - CABRAL",
+          "15A",
+          36214
+        ]
+      ],
       "p": {
         "lat": 42.221299207,
         "lon": -8.670013709,
@@ -2932,7 +3848,14 @@
       }
     },
     "001560": {
-      "e": [],
+      "e": [
+        [
+          110,
+          "COIA - SAMIL",
+          "15A",
+          36507
+        ]
+      ],
       "p": {
         "lat": 42.219388605,
         "lon": -8.669172606,
@@ -2943,10 +3866,16 @@
     "001570": {
       "e": [
         [
-          43,
+          28,
           "SAMIL por T. ALONSO",
           "15C",
-          15888
+          10365
+        ],
+        [
+          114,
+          "SAMIL por BERBES",
+          "15B",
+          33120
         ]
       ],
       "p": {
@@ -2959,10 +3888,16 @@
     "001580": {
       "e": [
         [
-          32,
+          16,
           "XESTOSO",
           "15B",
-          11305
+          5572
+        ],
+        [
+          90,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          26050
         ]
       ],
       "p": {
@@ -2991,7 +3926,14 @@
       }
     },
     "001600": {
-      "e": [],
+      "e": [
+        [
+          2,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          650
+        ]
+      ],
       "p": {
         "lat": 42.251389209,
         "lon": -8.689369833,
@@ -3002,10 +3944,10 @@
     "001610": {
       "e": [
         [
-          121,
+          104,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          34697
+          32056
         ]
       ],
       "p": {
@@ -3016,7 +3958,14 @@
       }
     },
     "001620": {
-      "e": [],
+      "e": [
+        [
+          1,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          283
+        ]
+      ],
       "p": {
         "lat": 42.253987165,
         "lon": -8.686196616,
@@ -3025,7 +3974,14 @@
       }
     },
     "001630": {
-      "e": [],
+      "e": [
+        [
+          0,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          105
+        ]
+      ],
       "p": {
         "lat": 42.255177674,
         "lon": -8.684734482,
@@ -3036,10 +3992,10 @@
     "001640": {
       "e": [
         [
-          122,
+          105,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          35223
+          32589
         ]
       ],
       "p": {
@@ -3052,10 +4008,10 @@
     "001650": {
       "e": [
         [
-          123,
+          106,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          35539
+          32910
         ]
       ],
       "p": {
@@ -3068,10 +4024,10 @@
     "001660": {
       "e": [
         [
-          124,
+          106,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          35856
+          33231
         ]
       ],
       "p": {
@@ -3093,10 +4049,10 @@
     "001680": {
       "e": [
         [
-          120,
+          103,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          34360
+          31716
         ]
       ],
       "p": {
@@ -3107,12 +4063,28 @@
       }
     },
     "001690": {
-      "e": [],
+      "e": [
+        [
+          2,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          926
+        ]
+      ],
       "p": {
         "lat": 42.251420909,
         "lon": -8.692153216,
         "n": "Avda. de Galicia  71",
         "sv": 1690
+      }
+    },
+    "00170": {
+      "e": [],
+      "p": {
+        "lat": 42.215084316,
+        "lon": -8.696854931,
+        "n": "Avda. do Alcalde Lavadores  152",
+        "sv": 170
       }
     },
     "001710": {
@@ -3127,10 +4099,10 @@
     "001720": {
       "e": [
         [
-          128,
+          110,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          37530
+          34925
         ]
       ],
       "p": {
@@ -3143,10 +4115,10 @@
     "001730": {
       "e": [
         [
-          126,
+          109,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          37054
+          34444
         ]
       ],
       "p": {
@@ -3168,10 +4140,10 @@
     "001750": {
       "e": [
         [
-          126,
+          109,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          36846
+          34234
         ]
       ],
       "p": {
@@ -3184,10 +4156,10 @@
     "001760": {
       "e": [
         [
-          125,
+          108,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          36578
+          33963
         ]
       ],
       "p": {
@@ -3218,10 +4190,10 @@
     "001790": {
       "e": [
         [
-          124,
+          107,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          36186
+          33566
         ]
       ],
       "p": {
@@ -3232,7 +4204,20 @@
       }
     },
     "00180": {
-      "e": [],
+      "e": [
+        [
+          4,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          1020
+        ],
+        [
+          82,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          30094
+        ]
+      ],
       "p": {
         "lat": 42.166144986,
         "lon": -8.720162371,
@@ -3261,10 +4246,10 @@
     "001820": {
       "e": [
         [
-          128,
+          111,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          37839
+          35239
         ]
       ],
       "p": {
@@ -3277,10 +4262,10 @@
     "001830": {
       "e": [
         [
-          129,
+          112,
           "BOUZAS por PRAZA AMERICA",
           "C3d",
-          38079
+          35483
         ]
       ],
       "p": {
@@ -3327,7 +4312,14 @@
       }
     },
     "001880": {
-      "e": [],
+      "e": [
+        [
+          76,
+          "R. NIETO - CABRAL",
+          "15A",
+          26513
+        ]
+      ],
       "p": {
         "lat": 42.216687933,
         "lon": -8.756794466,
@@ -3338,10 +4330,10 @@
     "001890": {
       "e": [
         [
-          90,
+          75,
           "R. NIETO - CABRAL",
           "15A",
-          31124
+          25938
         ]
       ],
       "p": {
@@ -3352,7 +4344,14 @@
       }
     },
     "00190": {
-      "e": [],
+      "e": [
+        [
+          38,
+          "CEMITERIO DE TEIS",
+          "10",
+          8338
+        ]
+      ],
       "p": {
         "lat": 42.250539537,
         "lon": -8.685179363,
@@ -3363,10 +4362,10 @@
     "001900": {
       "e": [
         [
-          89,
+          74,
           "R. NIETO - CABRAL",
           "15A",
-          30403
+          25290
         ]
       ],
       "p": {
@@ -3388,10 +4387,10 @@
     "001920": {
       "e": [
         [
-          89,
+          74,
           "R. NIETO - CABRAL",
           "15A",
-          29874
+          24815
         ]
       ],
       "p": {
@@ -3420,7 +4419,14 @@
       }
     },
     "00195": {
-      "e": [],
+      "e": [
+        [
+          40,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          9411
+        ]
+      ],
       "p": {
         "lat": 42.256624708,
         "lon": -8.677490797,
@@ -3474,7 +4480,14 @@
       }
     },
     "00200": {
-      "e": [],
+      "e": [
+        [
+          38,
+          "CEMITERIO DE TEIS",
+          "10",
+          8560
+        ]
+      ],
       "p": {
         "lat": 42.252115803,
         "lon": -8.683374373,
@@ -3512,16 +4525,10 @@
     "0020012": {
       "e": [
         [
-          0,
+          48,
           "PEINADOR - AEROPORTO",
           "A",
-          0
-        ],
-        [
-          65,
-          "PEINADOR - AEROPORTO",
-          "A",
-          12135
+          6384
         ]
       ],
       "p": {
@@ -3534,10 +4541,16 @@
     "0020013": {
       "e": [
         [
-          84,
+          51,
+          "ZAMANS por CAMELIAS",
+          "7",
+          14686
+        ],
+        [
+          69,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          24294
+          23562
         ]
       ],
       "p": {
@@ -3586,10 +4599,10 @@
     "0020026": {
       "e": [
         [
-          95,
+          80,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          21227
+          17554
         ]
       ],
       "p": {
@@ -3602,16 +4615,28 @@
     "0020027": {
       "e": [
         [
-          7,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          2761
+          28,
+          "Praia do Vao",
+          "10",
+          9469
         ],
         [
-          82,
+          66,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          19764
+          16001
+        ],
+        [
+          69,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          18867
+        ],
+        [
+          111,
+          "COIA por CAMELIAS",
+          "4A",
+          27394
         ]
       ],
       "p": {
@@ -3642,10 +4667,16 @@
     "0020052": {
       "e": [
         [
-          48,
+          33,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          12813
+          9070
+        ],
+        [
+          77,
+          "COIA por CAMELIAS",
+          "4A",
+          20466
         ]
       ],
       "p": {
@@ -3656,7 +4687,20 @@
       }
     },
     "0020053": {
-      "e": [],
+      "e": [
+        [
+          36,
+          "CEMITERIO DE TEIS",
+          "10",
+          7788
+        ],
+        [
+          95,
+          "CEMITERIO DE TEIS",
+          "10",
+          31590
+        ]
+      ],
       "p": {
         "lat": 42.248962858,
         "lon": -8.688272303,
@@ -3665,7 +4709,20 @@
       }
     },
     "0020054": {
-      "e": [],
+      "e": [
+        [
+          2,
+          "Praia do Vao",
+          "10",
+          734
+        ],
+        [
+          43,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          10406
+        ]
+      ],
       "p": {
         "lat": 42.248897377,
         "lon": -8.689150714,
@@ -3682,6 +4739,24 @@
         "sv": 20057
       }
     },
+    "0020058": {
+      "e": [],
+      "p": {
+        "lat": 42.238435471,
+        "lon": -8.714413687,
+        "n": "Rúa do Canceleiro  6",
+        "sv": 20058
+      }
+    },
+    "0020059": {
+      "e": [],
+      "p": {
+        "lat": 42.222745522,
+        "lon": -8.677932515,
+        "n": "Rúa de Manuel Álvarez (fronte 10)",
+        "sv": 20059
+      }
+    },
     "0020060": {
       "e": [],
       "p": {
@@ -3694,10 +4769,16 @@
     "0020062": {
       "e": [
         [
-          11,
-          "XESTOSO",
-          "15B",
-          3944
+          20,
+          "CEMITERIO DE TEIS",
+          "10",
+          2659
+        ],
+        [
+          80,
+          "CEMITERIO DE TEIS",
+          "10",
+          26511
         ]
       ],
       "p": {
@@ -3710,22 +4791,22 @@
     "0020075": {
       "e": [
         [
-          1,
-          "POULO - ARAGÓN por URZÁIZ",
+          36,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          359
+          11097
         ],
         [
-          9,
-          "VIA TRANVIA - FIGUEIRAS",
-          "15A",
-          1620
+          69,
+          "CEMITERIO DE TEIS",
+          "10",
+          23326
         ],
         [
-          96,
+          81,
           "R. NIETO - CABRAL",
           "15A",
-          33347
+          28178
         ]
       ],
       "p": {
@@ -3738,22 +4819,22 @@
     "0020076": {
       "e": [
         [
-          4,
-          "POULO - ARAGÓN por URZÁIZ",
+          38,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          1150
+          11826
         ],
         [
-          12,
-          "VIA TRANVIA - FIGUEIRAS",
-          "15A",
-          2085
+          72,
+          "CEMITERIO DE TEIS",
+          "10",
+          24066
         ],
         [
-          99,
+          83,
           "R. NIETO - CABRAL",
           "15A",
-          34146
+          28690
         ]
       ],
       "p": {
@@ -3766,16 +4847,28 @@
     "0020077": {
       "e": [
         [
-          5,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          1913
+          26,
+          "Praia do Vao",
+          "10",
+          8621
         ],
         [
-          80,
+          64,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          18919
+          15153
+        ],
+        [
+          67,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          18018
+        ],
+        [
+          108,
+          "COIA por CAMELIAS",
+          "4A",
+          26546
         ]
       ],
       "p": {
@@ -3788,10 +4881,10 @@
     "0020078": {
       "e": [
         [
-          12,
-          "POULO - ARAGÓN por URZÁIZ",
+          46,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          3197
+          13878
         ]
       ],
       "p": {
@@ -3804,10 +4897,22 @@
     "0020079": {
       "e": [
         [
-          69,
+          43,
+          "ZAMANS por CAMELIAS",
+          "7",
+          13572
+        ],
+        [
+          53,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          16709
+          12950
+        ],
+        [
+          97,
+          "COIA por CAMELIAS",
+          "4A",
+          24340
         ]
       ],
       "p": {
@@ -3935,7 +5040,14 @@
       }
     },
     "00210": {
-      "e": [],
+      "e": [
+        [
+          39,
+          "CEMITERIO DE TEIS",
+          "10",
+          8896
+        ]
+      ],
       "p": {
         "lat": 42.255798748,
         "lon": -8.678507526,
@@ -3971,7 +5083,20 @@
       }
     },
     "002140": {
-      "e": [],
+      "e": [
+        [
+          44,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          13121
+        ],
+        [
+          63,
+          "CEMITERIO DE TEIS",
+          "10",
+          19361
+        ]
+      ],
       "p": {
         "lat": 42.213868871,
         "lon": -8.774410668,
@@ -3980,7 +5105,20 @@
       }
     },
     "002150": {
-      "e": [],
+      "e": [
+        [
+          46,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          13993
+        ],
+        [
+          65,
+          "CEMITERIO DE TEIS",
+          "10",
+          20252
+        ]
+      ],
       "p": {
         "lat": 42.221416498,
         "lon": -8.773724153,
@@ -3989,7 +5127,20 @@
       }
     },
     "002160": {
-      "e": [],
+      "e": [
+        [
+          45,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          13337
+        ],
+        [
+          64,
+          "CEMITERIO DE TEIS",
+          "10",
+          19582
+        ]
+      ],
       "p": {
         "lat": 42.215860796,
         "lon": -8.774720144,
@@ -3998,7 +5149,14 @@
       }
     },
     "002170": {
-      "e": [],
+      "e": [
+        [
+          63,
+          "CEMITERIO DE TEIS",
+          "10",
+          18941
+        ]
+      ],
       "p": {
         "lat": 42.210171416,
         "lon": -8.774585056,
@@ -4007,7 +5165,14 @@
       }
     },
     "002180": {
-      "e": [],
+      "e": [
+        [
+          62,
+          "CEMITERIO DE TEIS",
+          "10",
+          18545
+        ]
+      ],
       "p": {
         "lat": 42.206809895,
         "lon": -8.776206766,
@@ -4016,7 +5181,14 @@
       }
     },
     "002190": {
-      "e": [],
+      "e": [
+        [
+          62,
+          "CEMITERIO DE TEIS",
+          "10",
+          18350
+        ]
+      ],
       "p": {
         "lat": 42.205147646,
         "lon": -8.77674534,
@@ -4025,7 +5197,14 @@
       }
     },
     "00220": {
-      "e": [],
+      "e": [
+        [
+          42,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          10046
+        ]
+      ],
       "p": {
         "lat": 42.252694363,
         "lon": -8.68302903,
@@ -4079,7 +5258,14 @@
       }
     },
     "00230": {
-      "e": [],
+      "e": [
+        [
+          37,
+          "CEMITERIO DE TEIS",
+          "10",
+          7768
+        ]
+      ],
       "p": {
         "lat": 42.248041601,
         "lon": -8.691024475,
@@ -4097,7 +5283,20 @@
       }
     },
     "002320": {
-      "e": [],
+      "e": [
+        [
+          92,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          30981
+        ],
+        [
+          153,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          55928
+        ]
+      ],
       "p": {
         "lat": 42.172541892,
         "lon": -8.809133287,
@@ -4106,7 +5305,20 @@
       }
     },
     "002330": {
-      "e": [],
+      "e": [
+        [
+          91,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          30584
+        ],
+        [
+          152,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          55521
+        ]
+      ],
       "p": {
         "lat": 42.173316968,
         "lon": -8.81100291,
@@ -4133,7 +5345,20 @@
       }
     },
     "002360": {
-      "e": [],
+      "e": [
+        [
+          93,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          31608
+        ],
+        [
+          154,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          56568
+        ]
+      ],
       "p": {
         "lat": 42.167825345,
         "lon": -8.806386831,
@@ -4151,7 +5376,20 @@
       }
     },
     "002380": {
-      "e": [],
+      "e": [
+        [
+          93,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          31310
+        ],
+        [
+          153,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          56264
+        ]
+      ],
       "p": {
         "lat": 42.169719111,
         "lon": -8.808832324,
@@ -4160,7 +5398,14 @@
       }
     },
     "00240": {
-      "e": [],
+      "e": [
+        [
+          44,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          10882
+        ]
+      ],
       "p": {
         "lat": 42.247513476,
         "lon": -8.691874301,
@@ -4189,10 +5434,10 @@
     "002490": {
       "e": [
         [
-          115,
+          100,
           "RABADEIRA",
           "27",
-          29966
+          27507
         ]
       ],
       "p": {
@@ -4203,7 +5448,14 @@
       }
     },
     "00250": {
-      "e": [],
+      "e": [
+        [
+          41,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          9630
+        ]
+      ],
       "p": {
         "lat": 42.255252085,
         "lon": -8.679480662,
@@ -4221,7 +5473,20 @@
       }
     },
     "002510": {
-      "e": [],
+      "e": [
+        [
+          9,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          4291
+        ],
+        [
+          87,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          32903
+        ]
+      ],
       "p": {
         "lat": 42.191323803,
         "lon": -8.721049887,
@@ -4232,10 +5497,10 @@
     "002540": {
       "e": [
         [
-          78,
+          63,
           "Beiramar - Pescadores",
           "9B",
-          23760
+          22657
         ]
       ],
       "p": {
@@ -4255,7 +5520,14 @@
       }
     },
     "00260": {
-      "e": [],
+      "e": [
+        [
+          42,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          10364
+        ]
+      ],
       "p": {
         "lat": 42.250421216,
         "lon": -8.685464716,
@@ -4293,10 +5565,10 @@
     "002735": {
       "e": [
         [
-          116,
+          101,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          27873
+          24196
         ]
       ],
       "p": {
@@ -4327,16 +5599,16 @@
     "002780": {
       "e": [
         [
-          7,
-          "POULO - ARAGÓN por URZÁIZ",
+          41,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          1891
+          12685
         ],
         [
-          107,
+          92,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          25736
+          22059
         ]
       ],
       "p": {
@@ -4349,10 +5621,10 @@
     "002790": {
       "e": [
         [
-          12,
-          "POULO - ARAGÓN por URZÁIZ",
+          45,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          3120
+          13798
         ]
       ],
       "p": {
@@ -4363,7 +5635,14 @@
       }
     },
     "00280": {
-      "e": [],
+      "e": [
+        [
+          86,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          28109
+        ]
+      ],
       "p": {
         "lat": 42.189490674,
         "lon": -8.808107114,
@@ -4374,16 +5653,22 @@
     "002800": {
       "e": [
         [
-          1,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          458
+          45,
+          "ZAMANS por CAMELIAS",
+          "7",
+          14190
         ],
         [
-          72,
+          56,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          17300
+          13510
+        ],
+        [
+          100,
+          "COIA por CAMELIAS",
+          "4A",
+          24905
         ]
       ],
       "p": {
@@ -4396,16 +5681,22 @@
     "002810": {
       "e": [
         [
-          2,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          767
+          46,
+          "ZAMANS por CAMELIAS",
+          "7",
+          13376
         ],
         [
-          73,
+          58,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          17616
+          13823
+        ],
+        [
+          102,
+          "COIA por CAMELIAS",
+          "4A",
+          25219
         ]
       ],
       "p": {
@@ -4418,10 +5709,10 @@
     "002820": {
       "e": [
         [
-          10,
-          "POULO - ARAGÓN por URZÁIZ",
+          44,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          2623
+          13422
         ]
       ],
       "p": {
@@ -4434,16 +5725,16 @@
     "002830": {
       "e": [
         [
-          4,
-          "XESTOSO",
-          "15B",
-          1482
+          51,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          16062
         ],
         [
-          93,
+          76,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          26899
+          24233
         ]
       ],
       "p": {
@@ -4456,10 +5747,10 @@
     "002840": {
       "e": [
         [
-          45,
+          30,
           "Beiramar - Pescadores",
           "9B",
-          11613
+          9991
         ]
       ],
       "p": {
@@ -4472,10 +5763,10 @@
     "002870": {
       "e": [
         [
-          34,
+          18,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          7957
+          4157
         ]
       ],
       "p": {
@@ -4488,10 +5779,10 @@
     "002880": {
       "e": [
         [
-          35,
+          19,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          8188
+          4391
         ]
       ],
       "p": {
@@ -4513,10 +5804,10 @@
     "002910": {
       "e": [
         [
-          36,
+          20,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          8446
+          4651
         ]
       ],
       "p": {
@@ -4529,10 +5820,10 @@
     "002920": {
       "e": [
         [
-          39,
+          23,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          9819
+          6039
         ]
       ],
       "p": {
@@ -4545,10 +5836,10 @@
     "002930": {
       "e": [
         [
-          34,
+          18,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          7703
+          3900
         ]
       ],
       "p": {
@@ -4631,7 +5922,14 @@
       }
     },
     "003030": {
-      "e": [],
+      "e": [
+        [
+          57,
+          "ZAMANS por CAMELIAS",
+          "7",
+          17499
+        ]
+      ],
       "p": {
         "lat": 42.194702579,
         "lon": -8.721025195,
@@ -4642,10 +5940,10 @@
     "003052": {
       "e": [
         [
-          65,
+          48,
           "PEINADOR - AEROPORTO",
           "A",
-          11768
+          6023
         ]
       ],
       "p": {
@@ -4653,6 +5951,15 @@
         "lon": -8.729813845,
         "n": "Avda. Arquitecto Antonio Palacios (cruce Rúa Ricardo Torres)",
         "sv": 3052
+      }
+    },
+    "003060": {
+      "e": [],
+      "p": {
+        "lat": 42.224698049,
+        "lon": -8.701749123,
+        "n": "Rúa da Ceboleira  30",
+        "sv": 3060
       }
     },
     "003070": {
@@ -4674,7 +5981,14 @@
       }
     },
     "00310": {
-      "e": [],
+      "e": [
+        [
+          86,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          27713
+        ]
+      ],
       "p": {
         "lat": 42.190850463,
         "lon": -8.80358845,
@@ -4685,10 +5999,10 @@
     "003130": {
       "e": [
         [
-          82,
+          67,
           "SAN MIGUEL por FLORIDA",
           "11",
-          25465
+          22541
         ]
       ],
       "p": {
@@ -4699,7 +6013,14 @@
       }
     },
     "003140": {
-      "e": [],
+      "e": [
+        [
+          72,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          25798
+        ]
+      ],
       "p": {
         "lat": 42.15800346,
         "lon": -8.686134691,
@@ -4708,7 +6029,14 @@
       }
     },
     "003150": {
-      "e": [],
+      "e": [
+        [
+          71,
+          "ZAMANS por CAMELIAS",
+          "7",
+          24910
+        ]
+      ],
       "p": {
         "lat": 42.157661469,
         "lon": -8.685973759,
@@ -4735,7 +6063,14 @@
       }
     },
     "003240": {
-      "e": [],
+      "e": [
+        [
+          67,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          18629
+        ]
+      ],
       "p": {
         "lat": 42.22214729,
         "lon": -8.734167916,
@@ -4746,16 +6081,22 @@
     "003250": {
       "e": [
         [
-          4,
-          "PEINADOR - AEROPORTO",
-          "A",
-          739
+          15,
+          "CEMITERIO DE TEIS",
+          "10",
+          890
         ],
         [
-          69,
+          52,
           "PEINADOR - AEROPORTO",
           "A",
-          12938
+          7177
+        ],
+        [
+          75,
+          "CEMITERIO DE TEIS",
+          "10",
+          25024
         ]
       ],
       "p": {
@@ -4766,7 +6107,20 @@
       }
     },
     "003260": {
-      "e": [],
+      "e": [
+        [
+          28,
+          "SAMIL por BERBES",
+          "15B",
+          7440
+        ],
+        [
+          146,
+          "SAMIL por BERBES",
+          "15B",
+          41647
+        ]
+      ],
       "p": {
         "lat": 42.226287696,
         "lon": -8.737475832,
@@ -4777,10 +6131,16 @@
     "003270": {
       "e": [
         [
-          9,
-          "XESTOSO",
-          "15B",
-          3090
+          17,
+          "CEMITERIO DE TEIS",
+          "10",
+          1408
+        ],
+        [
+          76,
+          "CEMITERIO DE TEIS",
+          "10",
+          25549
         ]
       ],
       "p": {
@@ -4802,10 +6162,10 @@
     "003290": {
       "e": [
         [
-          63,
+          46,
           "PEINADOR - AEROPORTO",
           "A",
-          10910
+          5002
         ]
       ],
       "p": {
@@ -4836,10 +6196,10 @@
     "003320": {
       "e": [
         [
-          63,
+          46,
           "PEINADOR - AEROPORTO",
           "A",
-          10641
+          4623
         ]
       ],
       "p": {
@@ -4879,10 +6239,16 @@
     "00340": {
       "e": [
         [
-          43,
+          27,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          11229
+          7453
+        ],
+        [
+          70,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          18826
         ]
       ],
       "p": {
@@ -4893,7 +6259,14 @@
       }
     },
     "003400": {
-      "e": [],
+      "e": [
+        [
+          65,
+          "ZAMANS por CAMELIAS",
+          "7",
+          21860
+        ]
+      ],
       "p": {
         "lat": 42.163584451,
         "lon": -8.716088728,
@@ -4904,10 +6277,16 @@
     "003420": {
       "e": [
         [
-          87,
+          54,
+          "ZAMANS por CAMELIAS",
+          "7",
+          15829
+        ],
+        [
+          72,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          25459
+          22955
         ]
       ],
       "p": {
@@ -4920,10 +6299,16 @@
     "003430": {
       "e": [
         [
-          33,
+          18,
           "XESTOSO",
           "15B",
-          12273
+          6708
+        ],
+        [
+          90,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          26226
         ]
       ],
       "p": {
@@ -4954,10 +6339,10 @@
     "003470": {
       "e": [
         [
-          75,
+          60,
           "SAN MIGUEL por FLORIDA",
           "11",
-          22709
+          19716
         ]
       ],
       "p": {
@@ -4988,10 +6373,16 @@
     "00350": {
       "e": [
         [
-          43,
+          27,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          11523
+          7749
+        ],
+        [
+          71,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          19126
         ]
       ],
       "p": {
@@ -5004,10 +6395,10 @@
     "003500": {
       "e": [
         [
-          75,
+          60,
           "SAN MIGUEL por FLORIDA",
           "11",
-          22501
+          19513
         ]
       ],
       "p": {
@@ -5020,10 +6411,10 @@
     "003510": {
       "e": [
         [
-          71,
+          56,
           "SAN MIGUEL por FLORIDA",
           "11",
-          20855
+          17912
         ]
       ],
       "p": {
@@ -5045,10 +6436,10 @@
     "003530": {
       "e": [
         [
-          72,
+          57,
           "SAN MIGUEL por FLORIDA",
           "11",
-          21497
+          18530
         ]
       ],
       "p": {
@@ -5061,10 +6452,10 @@
     "003540": {
       "e": [
         [
-          74,
+          60,
           "SAN MIGUEL por FLORIDA",
           "11",
-          22156
+          19498
         ]
       ],
       "p": {
@@ -5095,10 +6486,16 @@
     "00360": {
       "e": [
         [
-          46,
+          30,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          12264
+          8495
+        ],
+        [
+          74,
+          "COIA por CAMELIAS",
+          "4A",
+          19875
         ]
       ],
       "p": {
@@ -5156,10 +6553,16 @@
     "00370": {
       "e": [
         [
-          44,
+          28,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          11759
+          7988
+        ],
+        [
+          72,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          19367
         ]
       ],
       "p": {
@@ -5197,7 +6600,14 @@
       }
     },
     "003740": {
-      "e": [],
+      "e": [
+        [
+          60,
+          "CEMITERIO DE TEIS",
+          "10",
+          16682
+        ]
+      ],
       "p": {
         "lat": 42.197431882,
         "lon": -8.790144971,
@@ -5208,10 +6618,22 @@
     "003750": {
       "e": [
         [
-          81,
+          66,
           "SAN MIGUEL por FLORIDA",
           "11",
-          25110
+          22197
+        ],
+        [
+          84,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          27053
+        ],
+        [
+          144,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          50725
         ]
       ],
       "p": {
@@ -5224,10 +6646,22 @@
     "003760": {
       "e": [
         [
-          80,
+          65,
           "SAN MIGUEL por FLORIDA",
           "11",
-          24780
+          21872
+        ],
+        [
+          84,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          26722
+        ],
+        [
+          143,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          50385
         ]
       ],
       "p": {
@@ -5256,7 +6690,14 @@
       }
     },
     "003790": {
-      "e": [],
+      "e": [
+        [
+          61,
+          "CEMITERIO DE TEIS",
+          "10",
+          17550
+        ]
+      ],
       "p": {
         "lat": 42.201898697,
         "lon": -8.781706742,
@@ -5267,10 +6708,16 @@
     "00380": {
       "e": [
         [
-          44,
+          29,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          11974
+          8205
+        ],
+        [
+          73,
+          "COIA por CAMELIAS",
+          "4A",
+          19586
         ]
       ],
       "p": {
@@ -5281,7 +6728,20 @@
       }
     },
     "003800": {
-      "e": [],
+      "e": [
+        [
+          42,
+          "Praia do Vao",
+          "10",
+          15793
+        ],
+        [
+          82,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          25148
+        ]
+      ],
       "p": {
         "lat": 42.199639519,
         "lon": -8.785727373,
@@ -5290,7 +6750,14 @@
       }
     },
     "003810": {
-      "e": [],
+      "e": [
+        [
+          61,
+          "CEMITERIO DE TEIS",
+          "10",
+          17194
+        ]
+      ],
       "p": {
         "lat": 42.200106486,
         "lon": -8.785121194,
@@ -5319,10 +6786,16 @@
     "00390": {
       "e": [
         [
-          41,
+          25,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          10661
+          6877
+        ],
+        [
+          67,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          18244
         ]
       ],
       "p": {
@@ -5353,10 +6826,10 @@
     "003930": {
       "e": [
         [
-          95,
+          81,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          29439
+          27301
         ]
       ],
       "p": {
@@ -5367,7 +6840,14 @@
       }
     },
     "003960": {
-      "e": [],
+      "e": [
+        [
+          108,
+          "SAMIL por BERBES",
+          "15B",
+          29607
+        ]
+      ],
       "p": {
         "lat": 42.213984907,
         "lon": -8.682160511,
@@ -5376,7 +6856,14 @@
       }
     },
     "003970": {
-      "e": [],
+      "e": [
+        [
+          109,
+          "SAMIL por BERBES",
+          "15B",
+          29983
+        ]
+      ],
       "p": {
         "lat": 42.215872123,
         "lon": -8.679765298,
@@ -5385,7 +6872,14 @@
       }
     },
     "003980": {
-      "e": [],
+      "e": [
+        [
+          95,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          28785
+        ]
+      ],
       "p": {
         "lat": 42.21620386,
         "lon": -8.681570425,
@@ -5405,10 +6899,16 @@
     "00400": {
       "e": [
         [
-          48,
+          32,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          12797
+          9024
+        ],
+        [
+          77,
+          "COIA por CAMELIAS",
+          "4A",
+          20406
         ]
       ],
       "p": {
@@ -5446,7 +6946,20 @@
       }
     },
     "004060": {
-      "e": [],
+      "e": [
+        [
+          1,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          508
+        ],
+        [
+          79,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          28923
+        ]
+      ],
       "p": {
         "lat": 42.164326088,
         "lon": -8.716892619,
@@ -5455,7 +6968,20 @@
       }
     },
     "004070": {
-      "e": [],
+      "e": [
+        [
+          1,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          174
+        ],
+        [
+          78,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          28568
+        ]
+      ],
       "p": {
         "lat": 42.162254659,
         "lon": -8.713740793,
@@ -5464,7 +6990,14 @@
       }
     },
     "004080": {
-      "e": [],
+      "e": [
+        [
+          67,
+          "ZAMANS por CAMELIAS",
+          "7",
+          22420
+        ]
+      ],
       "p": {
         "lat": 42.162252671,
         "lon": -8.71400365,
@@ -5475,10 +7008,16 @@
     "00410": {
       "e": [
         [
-          42,
+          26,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          10938
+          7158
+        ],
+        [
+          68,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          18528
         ]
       ],
       "p": {
@@ -5486,6 +7025,33 @@
         "lon": -8.701248417,
         "n": "Rúa de Aragón  82",
         "sv": 410
+      }
+    },
+    "004100": {
+      "e": [],
+      "p": {
+        "lat": 42.16978602,
+        "lon": -8.708967287,
+        "n": "Estrada da Garrida  199",
+        "sv": 4100
+      }
+    },
+    "004130": {
+      "e": [],
+      "p": {
+        "lat": 42.16561193,
+        "lon": -8.714589004,
+        "n": "Estrada da Garrida  83",
+        "sv": 4130
+      }
+    },
+    "004140": {
+      "e": [],
+      "p": {
+        "lat": 42.166208944,
+        "lon": -8.711992518,
+        "n": "Estrada da Garrida (frente 80)",
+        "sv": 4140
       }
     },
     "004150": {
@@ -5500,10 +7066,16 @@
     "00420": {
       "e": [
         [
-          47,
+          31,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          12499
+          8728
+        ],
+        [
+          76,
+          "COIA por CAMELIAS",
+          "4A",
+          20109
         ]
       ],
       "p": {
@@ -5552,28 +7124,52 @@
     "00430": {
       "e": [
         [
-          66,
+          18,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          5132
+        ],
+        [
+          23,
+          "SAMIL por BERBES",
+          "15B",
+          5491
+        ],
+        [
+          52,
           "SAMIL por T. ALONSO",
           "15C",
-          22166
+          17469
         ],
         [
-          69,
+          54,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          20836
+        ],
+        [
+          55,
           "Beiramar - Pescadores",
           "9B",
-          20339
+          19298
         ],
         [
-          69,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          23146
+          59,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          15837
         ],
         [
-          135,
+          119,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          37400
+          31786
+        ],
+        [
+          140,
+          "SAMIL por BERBES",
+          "15B",
+          39621
         ]
       ],
       "p": {
@@ -5592,6 +7188,15 @@
         "sv": 4310
       }
     },
+    "004320": {
+      "e": [],
+      "p": {
+        "lat": 42.227716225,
+        "lon": -8.719750568,
+        "n": "Rúa de Emilia Pardo Bazán  2",
+        "sv": 4320
+      }
+    },
     "004330": {
       "e": [],
       "p": {
@@ -5599,6 +7204,15 @@
         "lon": -8.71614062,
         "n": "Rúa de Emilia Pardo Bazán (cruce Baixada á Salgueira)",
         "sv": 4330
+      }
+    },
+    "004340": {
+      "e": [],
+      "p": {
+        "lat": 42.226112503,
+        "lon": -8.715718376,
+        "n": "Rúa de Emilia Pardo Bazán  54",
+        "sv": 4340
       }
     },
     "004350": {
@@ -5647,7 +7261,20 @@
       }
     },
     "004560": {
-      "e": [],
+      "e": [
+        [
+          5,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          2373
+        ],
+        [
+          83,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          30812
+        ]
+      ],
       "p": {
         "lat": 42.177017792,
         "lon": -8.721519832,
@@ -5656,7 +7283,14 @@
       }
     },
     "004570": {
-      "e": [],
+      "e": [
+        [
+          60,
+          "ZAMANS por CAMELIAS",
+          "7",
+          18867
+        ]
+      ],
       "p": {
         "lat": 42.183987864,
         "lon": -8.724154939,
@@ -5665,7 +7299,14 @@
       }
     },
     "004580": {
-      "e": [],
+      "e": [
+        [
+          61,
+          "ZAMANS por CAMELIAS",
+          "7",
+          19449
+        ]
+      ],
       "p": {
         "lat": 42.180249473,
         "lon": -8.721850007,
@@ -5674,7 +7315,20 @@
       }
     },
     "004590": {
-      "e": [],
+      "e": [
+        [
+          6,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          2804
+        ],
+        [
+          84,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          31243
+        ]
+      ],
       "p": {
         "lat": 42.180670846,
         "lon": -8.721533506,
@@ -5683,7 +7337,14 @@
       }
     },
     "004600": {
-      "e": [],
+      "e": [
+        [
+          61,
+          "ZAMANS por CAMELIAS",
+          "7",
+          19896
+        ]
+      ],
       "p": {
         "lat": 42.176419487,
         "lon": -8.72197849,
@@ -5692,7 +7353,14 @@
       }
     },
     "004610": {
-      "e": [],
+      "e": [
+        [
+          62,
+          "ZAMANS por CAMELIAS",
+          "7",
+          20409
+        ]
+      ],
       "p": {
         "lat": 42.172481228,
         "lon": -8.723905842,
@@ -5701,7 +7369,20 @@
       }
     },
     "004620": {
-      "e": [],
+      "e": [
+        [
+          4,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          1590
+        ],
+        [
+          82,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          30203
+        ]
+      ],
       "p": {
         "lat": 42.172330151,
         "lon": -8.723766367,
@@ -5710,7 +7391,14 @@
       }
     },
     "004630": {
-      "e": [],
+      "e": [
+        [
+          64,
+          "ZAMANS por CAMELIAS",
+          "7",
+          21364
+        ]
+      ],
       "p": {
         "lat": 42.165721529,
         "lon": -8.720146278,
@@ -5719,7 +7407,20 @@
       }
     },
     "004640": {
-      "e": [],
+      "e": [
+        [
+          8,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          3815
+        ],
+        [
+          86,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          32247
+        ]
+      ],
       "p": {
         "lat": 42.18659932,
         "lon": -8.719619913,
@@ -5728,7 +7429,14 @@
       }
     },
     "004650": {
-      "e": [],
+      "e": [
+        [
+          59,
+          "ZAMANS por CAMELIAS",
+          "7",
+          18411
+        ]
+      ],
       "p": {
         "lat": 42.186641056,
         "lon": -8.719853265,
@@ -5737,7 +7445,20 @@
       }
     },
     "004660": {
-      "e": [],
+      "e": [
+        [
+          7,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          3357
+        ],
+        [
+          85,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          31793
+        ]
+      ],
       "p": {
         "lat": 42.183997801,
         "lon": -8.723857214,
@@ -5757,10 +7478,10 @@
     "004680": {
       "e": [
         [
-          78,
+          63,
           "SAN MIGUEL por FLORIDA",
           "11",
-          23883
+          21004
         ]
       ],
       "p": {
@@ -5782,10 +7503,10 @@
     "004700": {
       "e": [
         [
-          76,
+          61,
           "SAN MIGUEL por FLORIDA",
           "11",
-          23067
+          20205
         ]
       ],
       "p": {
@@ -5807,10 +7528,10 @@
     "004720": {
       "e": [
         [
-          77,
+          62,
           "SAN MIGUEL por FLORIDA",
           "11",
-          23462
+          20592
         ]
       ],
       "p": {
@@ -5832,10 +7553,10 @@
     "004740": {
       "e": [
         [
-          79,
+          64,
           "SAN MIGUEL por FLORIDA",
           "11",
-          24326
+          21439
         ]
       ],
       "p": {
@@ -5935,6 +7656,15 @@
         "sv": 4840
       }
     },
+    "004850": {
+      "e": [],
+      "p": {
+        "lat": 42.216448197,
+        "lon": -8.68163748,
+        "n": "Estrada Vella de Madrid (frente Centro Comercial)",
+        "sv": 4850
+      }
+    },
     "004860": {
       "e": [],
       "p": {
@@ -5947,10 +7677,10 @@
     "004870": {
       "e": [
         [
-          60,
+          43,
           "PEINADOR - AEROPORTO",
           "A",
-          8117
+          2422
         ]
       ],
       "p": {
@@ -5981,10 +7711,10 @@
     "004900": {
       "e": [
         [
-          59,
+          42,
           "PEINADOR - AEROPORTO",
           "A",
-          7693
+          2003
         ]
       ],
       "p": {
@@ -6006,10 +7736,10 @@
     "004920": {
       "e": [
         [
-          59,
+          42,
           "PEINADOR - AEROPORTO",
           "A",
-          7307
+          1614
         ]
       ],
       "p": {
@@ -6022,10 +7752,10 @@
     "004930": {
       "e": [
         [
-          46,
+          32,
           "Beiramar - Pescadores",
           "9B",
-          13293
+          10741
         ]
       ],
       "p": {
@@ -6038,10 +7768,10 @@
     "004940": {
       "e": [
         [
-          47,
+          33,
           "Beiramar - Pescadores",
           "9B",
-          12625
+          11467
         ]
       ],
       "p": {
@@ -6135,10 +7865,10 @@
     "005070": {
       "e": [
         [
-          104,
+          89,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          24651
+          20983
         ]
       ],
       "p": {
@@ -6151,10 +7881,10 @@
     "005090": {
       "e": [
         [
-          105,
+          90,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          24889
+          21220
         ]
       ],
       "p": {
@@ -6185,10 +7915,10 @@
     "005160": {
       "e": [
         [
-          89,
+          74,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          26412
+          23882
         ]
       ],
       "p": {
@@ -6201,10 +7931,10 @@
     "005170": {
       "e": [
         [
-          43,
+          26,
           "PRAZA AMERICA",
           "15A",
-          10376
+          7236
         ]
       ],
       "p": {
@@ -6244,10 +7974,10 @@
     "005250": {
       "e": [
         [
-          45,
+          28,
           "PRAZA AMERICA",
           "15A",
-          11107
+          7953
         ]
       ],
       "p": {
@@ -6260,10 +7990,10 @@
     "005270": {
       "e": [
         [
-          45,
+          27,
           "PRAZA AMERICA",
           "15A",
-          10915
+          7763
         ]
       ],
       "p": {
@@ -6276,10 +8006,10 @@
     "005280": {
       "e": [
         [
-          44,
+          26,
           "PRAZA AMERICA",
           "15A",
-          10622
+          7477
         ]
       ],
       "p": {
@@ -6292,10 +8022,10 @@
     "005290": {
       "e": [
         [
-          66,
+          51,
           "SAN MIGUEL por FLORIDA",
           "11",
-          19053
+          16037
         ]
       ],
       "p": {
@@ -6317,10 +8047,10 @@
     "005310": {
       "e": [
         [
-          69,
+          54,
           "SAN MIGUEL por FLORIDA",
           "11",
-          20142
+          17219
         ]
       ],
       "p": {
@@ -6360,10 +8090,10 @@
     "005350": {
       "e": [
         [
-          65,
+          50,
           "SAN MIGUEL por FLORIDA",
           "11",
-          18766
+          15757
         ]
       ],
       "p": {
@@ -6376,10 +8106,10 @@
     "005360": {
       "e": [
         [
-          67,
+          52,
           "SAN MIGUEL por FLORIDA",
           "11",
-          19414
+          16384
         ]
       ],
       "p": {
@@ -6401,10 +8131,10 @@
     "005380": {
       "e": [
         [
-          64,
+          49,
           "SAN MIGUEL por FLORIDA",
           "11",
-          18281
+          15294
         ]
       ],
       "p": {
@@ -6424,7 +8154,20 @@
       }
     },
     "005400": {
-      "e": [],
+      "e": [
+        [
+          18,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          7459
+        ],
+        [
+          96,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          36583
+        ]
+      ],
       "p": {
         "lat": 42.213518168,
         "lon": -8.737719785,
@@ -6433,14 +8176,7 @@
       }
     },
     "005410": {
-      "e": [
-        [
-          9,
-          "Citroën - PSA",
-          "PSA",
-          2669
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.219689698,
         "lon": -8.733384686,
@@ -6449,7 +8185,20 @@
       }
     },
     "005420": {
-      "e": [],
+      "e": [
+        [
+          21,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          8578
+        ],
+        [
+          99,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          36986
+        ]
+      ],
       "p": {
         "lat": 42.220297406,
         "lon": -8.732924981,
@@ -6458,14 +8207,7 @@
       }
     },
     "005430": {
-      "e": [
-        [
-          10,
-          "Citroën - PSA",
-          "PSA",
-          2962
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.217381871,
         "lon": -8.734669814,
@@ -6474,7 +8216,20 @@
       }
     },
     "005440": {
-      "e": [],
+      "e": [
+        [
+          20,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          8209
+        ],
+        [
+          97,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          36615
+        ]
+      ],
       "p": {
         "lat": 42.217288508,
         "lon": -8.73454375,
@@ -6483,14 +8238,7 @@
       }
     },
     "005450": {
-      "e": [
-        [
-          11,
-          "Citroën - PSA",
-          "PSA",
-          3233
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.215348678,
         "lon": -8.736273638,
@@ -6499,7 +8247,20 @@
       }
     },
     "005460": {
-      "e": [],
+      "e": [
+        [
+          18,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          7945
+        ],
+        [
+          96,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          36351
+        ]
+      ],
       "p": {
         "lat": 42.215301002,
         "lon": -8.736123434,
@@ -6508,14 +8269,7 @@
       }
     },
     "005470": {
-      "e": [
-        [
-          12,
-          "Citroën - PSA",
-          "PSA",
-          3477
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.21315264,
         "lon": -8.738470803,
@@ -6533,7 +8287,26 @@
       }
     },
     "005490": {
-      "e": [],
+      "e": [
+        [
+          8,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          2754
+        ],
+        [
+          9,
+          "Praia do Vao",
+          "10",
+          3309
+        ],
+        [
+          49,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          12712
+        ]
+      ],
       "p": {
         "lat": 42.241557555,
         "lon": -8.707094861,
@@ -6544,16 +8317,28 @@
     "005500": {
       "e": [
         [
-          113,
-          "CHAPELA por GARCIA BARBON",
-          "C3d",
-          32604
+          30,
+          "CEMITERIO DE TEIS",
+          "10",
+          5509
         ],
         [
-          131,
+          90,
+          "CEMITERIO DE TEIS",
+          "10",
+          29567
+        ],
+        [
+          96,
+          "CHAPELA por GARCIA BARBON",
+          "C3d",
+          29973
+        ],
+        [
+          116,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          30947
+          27280
         ]
       ],
       "p": {
@@ -6564,7 +8349,26 @@
       }
     },
     "005510": {
-      "e": [],
+      "e": [
+        [
+          10,
+          "Praia do Vao",
+          "10",
+          3766
+        ],
+        [
+          10,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          3246
+        ],
+        [
+          50,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          13164
+        ]
+      ],
       "p": {
         "lat": 42.238290358,
         "lon": -8.71014103,
@@ -6575,34 +8379,76 @@
     "005520": {
       "e": [
         [
-          60,
+          14,
+          "Praia do Vao",
+          "10",
+          4748
+        ],
+        [
+          14,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          4237
+        ],
+        [
+          19,
+          "SAMIL por BERBES",
+          "15B",
+          4579
+        ],
+        [
+          36,
+          "ZAMANS por CAMELIAS",
+          "7",
+          11797
+        ],
+        [
+          44,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          14976
+          11224
         ],
         [
-          63,
+          49,
           "SAMIL por T. ALONSO",
           "15C",
-          21488
+          16454
         ],
         [
-          67,
+          50,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          20087
+        ],
+        [
+          52,
           "Beiramar - Pescadores",
           "9B",
-          19709
+          18150
         ],
         [
-          67,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          22460
+          54,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          14097
         ],
         [
-          132,
+          89,
+          "COIA por CAMELIAS",
+          "4A",
+          22614
+        ],
+        [
+          114,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          36781
+          30635
+        ],
+        [
+          137,
+          "SAMIL por BERBES",
+          "15B",
+          38755
         ]
       ],
       "p": {
@@ -6615,16 +8461,28 @@
     "005530": {
       "e": [
         [
-          108,
-          "CHAPELA por GARCIA BARBON",
-          "C3d",
-          31392
+          27,
+          "CEMITERIO DE TEIS",
+          "10",
+          4146
         ],
         [
-          126,
+          86,
+          "CEMITERIO DE TEIS",
+          "10",
+          28367
+        ],
+        [
+          91,
+          "CHAPELA por GARCIA BARBON",
+          "C3d",
+          28765
+        ],
+        [
+          111,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          29739
+          26061
         ]
       ],
       "p": {
@@ -6637,16 +8495,28 @@
     "005540": {
       "e": [
         [
-          109,
-          "CHAPELA por GARCIA BARBON",
-          "C3d",
-          31612
+          27,
+          "CEMITERIO DE TEIS",
+          "10",
+          4512
         ],
         [
-          127,
+          86,
+          "CEMITERIO DE TEIS",
+          "10",
+          28585
+        ],
+        [
+          92,
+          "CHAPELA por GARCIA BARBON",
+          "C3d",
+          28984
+        ],
+        [
+          112,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          29952
+          26274
         ]
       ],
       "p": {
@@ -6659,16 +8529,28 @@
     "005560": {
       "e": [
         [
-          110,
-          "CHAPELA por GARCIA BARBON",
-          "C3d",
-          31902
+          28,
+          "CEMITERIO DE TEIS",
+          "10",
+          4792
         ],
         [
-          128,
+          87,
+          "CEMITERIO DE TEIS",
+          "10",
+          28872
+        ],
+        [
+          93,
+          "CHAPELA por GARCIA BARBON",
+          "C3d",
+          29272
+        ],
+        [
+          113,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          30239
+          26560
         ]
       ],
       "p": {
@@ -6679,7 +8561,26 @@
       }
     },
     "005570": {
-      "e": [],
+      "e": [
+        [
+          11,
+          "Praia do Vao",
+          "10",
+          4205
+        ],
+        [
+          12,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          3690
+        ],
+        [
+          52,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          13571
+        ]
+      ],
       "p": {
         "lat": 42.237003397,
         "lon": -8.713586994,
@@ -6690,16 +8591,28 @@
     "005580": {
       "e": [
         [
-          111,
-          "CHAPELA por GARCIA BARBON",
-          "C3d",
-          32110
+          29,
+          "CEMITERIO DE TEIS",
+          "10",
+          5035
         ],
         [
-          129,
+          88,
+          "CEMITERIO DE TEIS",
+          "10",
+          29080
+        ],
+        [
+          94,
+          "CHAPELA por GARCIA BARBON",
+          "C3d",
+          29485
+        ],
+        [
+          114,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          30460
+          26794
         ]
       ],
       "p": {
@@ -6712,10 +8625,16 @@
     "005590": {
       "e": [
         [
-          40,
+          25,
           "SAMIL por T. ALONSO",
           "15C",
-          14386
+          9050
+        ],
+        [
+          112,
+          "SAMIL por BERBES",
+          "15B",
+          32046
         ]
       ],
       "p": {
@@ -6728,10 +8647,16 @@
     "00560": {
       "e": [
         [
-          85,
+          70,
           "SAN MIGUEL por FLORIDA",
           "11",
-          27151
+          24098
+        ],
+        [
+          89,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          29456
         ]
       ],
       "p": {
@@ -6744,16 +8669,28 @@
     "005600": {
       "e": [
         [
-          19,
+          1,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          3806
+          214
+        ],
+        [
+          27,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          9241
+        ],
+        [
+          89,
+          "R. NIETO - CABRAL",
+          "15A",
+          30354
         ],
         [
           105,
-          "R. NIETO - CABRAL",
-          "15A",
-          35766
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          38133
         ]
       ],
       "p": {
@@ -6766,10 +8703,22 @@
     "005610": {
       "e": [
         [
-          64,
+          39,
+          "ZAMANS por CAMELIAS",
+          "7",
+          12483
+        ],
+        [
+          48,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          15705
+          11918
+        ],
+        [
+          92,
+          "COIA por CAMELIAS",
+          "4A",
+          23309
         ]
       ],
       "p": {
@@ -6782,16 +8731,10 @@
     "005620": {
       "e": [
         [
-          6,
-          "Citroën - PSA",
-          "PSA",
-          1809
-        ],
-        [
-          59,
+          41,
           "PRAZA AMERICA",
           "15A",
-          17072
+          13769
         ]
       ],
       "p": {
@@ -6804,16 +8747,22 @@
     "005630": {
       "e": [
         [
-          18,
-          "VIA TRANVIA - FIGUEIRAS",
+          26,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          8959
+        ],
+        [
+          88,
+          "R. NIETO - CABRAL",
           "15A",
-          3509
+          30077
         ],
         [
           104,
-          "R. NIETO - CABRAL",
-          "15A",
-          35510
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          37860
         ]
       ],
       "p": {
@@ -6826,16 +8775,10 @@
     "005640": {
       "e": [
         [
-          8,
-          "Citroën - PSA",
-          "PSA",
-          2186
-        ],
-        [
-          59,
+          42,
           "PRAZA AMERICA",
           "15A",
-          17419
+          14109
         ]
       ],
       "p": {
@@ -6848,16 +8791,22 @@
     "005650": {
       "e": [
         [
-          16,
-          "VIA TRANVIA - FIGUEIRAS",
-          "15A",
-          3013
+          24,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          8541
         ],
         [
-          103,
+          87,
           "R. NIETO - CABRAL",
           "15A",
-          35101
+          29665
+        ],
+        [
+          102,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          37445
         ]
       ],
       "p": {
@@ -6870,16 +8819,28 @@
     "005660": {
       "e": [
         [
-          19,
+          3,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          4347
+          637
         ],
         [
-          122,
+          33,
+          "ZAMANS por CAMELIAS",
+          "7",
+          10880
+        ],
+        [
+          53,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          15367
+        ],
+        [
+          106,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          28908
+          25229
         ]
       ],
       "p": {
@@ -6901,16 +8862,10 @@
     "005680": {
       "e": [
         [
-          4,
-          "Citroën - PSA",
-          "PSA",
-          1109
-        ],
-        [
-          57,
+          39,
           "PRAZA AMERICA",
           "15A",
-          16234
+          12950
         ]
       ],
       "p": {
@@ -6923,16 +8878,28 @@
     "005690": {
       "e": [
         [
-          19,
+          2,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          4025
+          436
+        ],
+        [
+          28,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          9627
+        ],
+        [
+          90,
+          "R. NIETO - CABRAL",
+          "15A",
+          30577
         ],
         [
           106,
-          "R. NIETO - CABRAL",
-          "15A",
-          35985
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          38358
         ]
       ],
       "p": {
@@ -6945,16 +8912,10 @@
     "005700": {
       "e": [
         [
-          5,
-          "Citroën - PSA",
-          "PSA",
-          1376
-        ],
-        [
-          58,
+          40,
           "PRAZA AMERICA",
           "15A",
-          16682
+          13386
         ]
       ],
       "p": {
@@ -6974,7 +8935,14 @@
       }
     },
     "00572": {
-      "e": [],
+      "e": [
+        [
+          112,
+          "SAMIL por BERBES",
+          "15B",
+          31194
+        ]
+      ],
       "p": {
         "lat": 42.214058797,
         "lon": -8.672946954,
@@ -7019,7 +8987,20 @@
       }
     },
     "005760": {
-      "e": [],
+      "e": [
+        [
+          3,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          1310
+        ],
+        [
+          81,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          29749
+        ]
+      ],
       "p": {
         "lat": 42.16929549,
         "lon": -8.723249687,
@@ -7028,7 +9009,14 @@
       }
     },
     "005770": {
-      "e": [],
+      "e": [
+        [
+          63,
+          "ZAMANS por CAMELIAS",
+          "7",
+          20737
+        ]
+      ],
       "p": {
         "lat": 42.16911061,
         "lon": -8.723904146,
@@ -7037,7 +9025,14 @@
       }
     },
     "005790": {
-      "e": [],
+      "e": [
+        [
+          108,
+          "SAMIL por BERBES",
+          "15B",
+          29331
+        ]
+      ],
       "p": {
         "lat": 42.214534062,
         "lon": -8.684756053,
@@ -7057,40 +9052,58 @@
     "005800": {
       "e": [
         [
-          50,
+          10,
+          "SAMIL por BERBES",
+          "15B",
+          2496
+        ],
+        [
+          34,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          13158
+          9402
         ],
         [
-          53,
+          36,
           "PRAZA AMERICA",
           "15A",
-          14637
+          11378
         ],
         [
-          55,
+          41,
           "SAMIL por T. ALONSO",
           "15C",
-          19649
+          14357
         ],
         [
-          59,
+          42,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          22461
+          18175
         ],
         [
-          60,
+          45,
           "Beiramar - Pescadores",
           "9B",
-          17896
+          15910
         ],
         [
-          124,
+          79,
+          "COIA por CAMELIAS",
+          "4A",
+          20790
+        ],
+        [
+          106,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          34958
+          28809
+        ],
+        [
+          128,
+          "SAMIL por BERBES",
+          "15B",
+          36913
         ]
       ],
       "p": {
@@ -7103,46 +9116,58 @@
     "005810": {
       "e": [
         [
-          23,
-          "XESTOSO",
-          "15B",
-          7343
-        ],
-        [
-          24,
+          6,
           "PEINADOR - AEROPORTO",
           "A",
-          5244
+          1206
         ],
         [
-          25,
+          7,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          5214
+          2042
         ],
         [
-          25,
+          7,
           "RABADEIRA por RINXELA",
           "9B",
-          4161
+          2057
         ],
         [
-          32,
+          8,
+          "XESTOSO",
+          "15B",
+          1592
+        ],
+        [
+          16,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          6694
+          2877
         ],
         [
-          89,
+          65,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          17721
+        ],
+        [
+          71,
           "PEINADOR - AEROPORTO",
           "A",
-          18490
+          11761
         ],
         [
-          112,
+          77,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          22049
+        ],
+        [
+          96,
           "R. NIETO - CABRAL",
           "15A",
-          37634
+          32224
         ]
       ],
       "p": {
@@ -7155,46 +9180,58 @@
     "005820": {
       "e": [
         [
-          23,
-          "XESTOSO",
-          "15B",
-          7404
-        ],
-        [
-          24,
+          6,
           "PEINADOR - AEROPORTO",
           "A",
-          5341
+          1315
         ],
         [
-          25,
-          "RABADEIRA por RINXELA",
-          "9B",
-          4272
-        ],
-        [
-          26,
+          8,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          5315
+          2139
         ],
         [
-          32,
+          8,
+          "XESTOSO",
+          "15B",
+          1707
+        ],
+        [
+          8,
+          "RABADEIRA por RINXELA",
+          "9B",
+          2357
+        ],
+        [
+          17,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          6795
+          3254
         ],
         [
-          89,
+          65,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          17819
+        ],
+        [
+          71,
           "PEINADOR - AEROPORTO",
           "A",
-          18587
+          11889
         ],
         [
-          112,
+          76,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          21300
+        ],
+        [
+          96,
           "R. NIETO - CABRAL",
           "15A",
-          37696
+          32305
         ]
       ],
       "p": {
@@ -7207,40 +9244,58 @@
     "005830": {
       "e": [
         [
-          51,
+          11,
+          "SAMIL por BERBES",
+          "15B",
+          2722
+        ],
+        [
+          35,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          13402
+          9635
         ],
         [
-          54,
+          36,
           "PRAZA AMERICA",
           "15A",
-          14881
+          11616
         ],
         [
-          56,
+          41,
           "SAMIL por T. ALONSO",
           "15C",
-          19925
+          14626
         ],
         [
-          60,
+          43,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          22745
+          18455
         ],
         [
-          61,
+          46,
           "Beiramar - Pescadores",
           "9B",
-          18151
+          16317
         ],
         [
-          125,
+          80,
+          "COIA por CAMELIAS",
+          "4A",
+          21020
+        ],
+        [
+          107,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          35208
+          29040
+        ],
+        [
+          128,
+          "SAMIL por BERBES",
+          "15B",
+          37149
         ]
       ],
       "p": {
@@ -7271,10 +9326,10 @@
     "005880": {
       "e": [
         [
-          110,
+          95,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          26464
+          22798
         ]
       ],
       "p": {
@@ -7296,10 +9351,10 @@
     "005900": {
       "e": [
         [
-          89,
+          74,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          26692
+          24154
         ]
       ],
       "p": {
@@ -7312,10 +9367,10 @@
     "005910": {
       "e": [
         [
-          91,
+          76,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          27400
+          24841
         ]
       ],
       "p": {
@@ -7364,10 +9419,10 @@
     "005960": {
       "e": [
         [
-          87,
+          72,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          25574
+          23073
         ]
       ],
       "p": {
@@ -7389,10 +9444,10 @@
     "005980": {
       "e": [
         [
-          88,
+          73,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          25874
+          23363
         ]
       ],
       "p": {
@@ -7405,10 +9460,10 @@
     "00600": {
       "e": [
         [
-          82,
+          67,
           "SAN MIGUEL por FLORIDA",
           "11",
-          25724
+          22789
         ]
       ],
       "p": {
@@ -7416,6 +9471,24 @@
         "lon": -8.800634184,
         "n": "Avda. de Ricardo Mella  273",
         "sv": 600
+      }
+    },
+    "006000": {
+      "e": [],
+      "p": {
+        "lat": 42.220887532,
+        "lon": -8.685059571,
+        "n": "Rúa de Manuel Álvarez  185",
+        "sv": 6000
+      }
+    },
+    "006010": {
+      "e": [],
+      "p": {
+        "lat": 42.223077231,
+        "lon": -8.675499751,
+        "n": "Rúa de Manuel Álvarez (cruce Camiño Sulevada)",
+        "sv": 6010
       }
     },
     "006020": {
@@ -7475,10 +9548,10 @@
     "006110": {
       "e": [
         [
-          46,
+          31,
           "Beiramar - Pescadores",
           "9B",
-          13018
+          10476
         ]
       ],
       "p": {
@@ -7489,7 +9562,14 @@
       }
     },
     "006150": {
-      "e": [],
+      "e": [
+        [
+          73,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          26224
+        ]
+      ],
       "p": {
         "lat": 42.160616846,
         "lon": -8.691088401,
@@ -7498,7 +9578,14 @@
       }
     },
     "006160": {
-      "e": [],
+      "e": [
+        [
+          70,
+          "ZAMANS por CAMELIAS",
+          "7",
+          24324
+        ]
+      ],
       "p": {
         "lat": 42.160635942,
         "lon": -8.69145083,
@@ -7509,10 +9596,10 @@
     "006180": {
       "e": [
         [
-          101,
+          86,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          23490
+          19828
         ]
       ],
       "p": {
@@ -7624,28 +9711,58 @@
     "006300": {
       "e": [
         [
-          67,
+          18,
+          "Praia do Vao",
+          "10",
+          5645
+        ],
+        [
+          18,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          5166
+        ],
+        [
+          23,
+          "SAMIL por BERBES",
+          "15B",
+          5622
+        ],
+        [
+          52,
           "SAMIL por T. ALONSO",
           "15C",
-          22402
+          17394
         ],
         [
-          70,
+          53,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          20948
+        ],
+        [
+          55,
           "Beiramar - Pescadores",
           "9B",
-          20625
+          19179
         ],
         [
-          70,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          25387
+          58,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          15020
         ],
         [
-          135,
+          117,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          37712
+          31552
+        ],
+        [
+          140,
+          "SAMIL por BERBES",
+          "15B",
+          39666
         ]
       ],
       "p": {
@@ -7676,16 +9793,16 @@
     "006440": {
       "e": [
         [
-          41,
+          24,
           "PEINADOR - AEROPORTO",
           "A",
-          13133
+          9128
         ],
         [
-          106,
+          88,
           "PEINADOR - AEROPORTO",
           "A",
-          26421
+          20011
         ]
       ],
       "p": {
@@ -7698,10 +9815,10 @@
     "006450": {
       "e": [
         [
-          92,
+          75,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          26561
+          23895
         ]
       ],
       "p": {
@@ -7723,10 +9840,10 @@
     "006480": {
       "e": [
         [
-          111,
+          95,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          26731
+          23067
         ]
       ],
       "p": {
@@ -7748,10 +9865,10 @@
     "00650": {
       "e": [
         [
-          100,
+          84,
           "CABRAL por VIA TRANVIA",
           "11",
-          27474
+          24419
         ]
       ],
       "p": {
@@ -7764,10 +9881,10 @@
     "006500": {
       "e": [
         [
-          113,
+          98,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          27261
+          23597
         ]
       ],
       "p": {
@@ -7789,10 +9906,10 @@
     "006520": {
       "e": [
         [
-          112,
+          97,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          27090
+          23426
         ]
       ],
       "p": {
@@ -7805,16 +9922,16 @@
     "006550": {
       "e": [
         [
-          21,
+          3,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          4556
+          974
         ],
         [
-          108,
+          92,
           "R. NIETO - CABRAL",
           "15A",
-          36563
+          31141
         ]
       ],
       "p": {
@@ -7827,16 +9944,16 @@
     "006560": {
       "e": [
         [
-          23,
+          5,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          4607
+          1488
         ],
         [
-          110,
+          94,
           "R. NIETO - CABRAL",
           "15A",
-          36954
+          31562
         ]
       ],
       "p": {
@@ -7849,16 +9966,10 @@
     "006570": {
       "e": [
         [
-          1,
-          "Citroën - PSA",
-          "PSA",
-          256
-        ],
-        [
-          55,
+          38,
           "PRAZA AMERICA",
           "15A",
-          15559
+          12283
         ]
       ],
       "p": {
@@ -7871,16 +9982,10 @@
     "006580": {
       "e": [
         [
-          2,
-          "Citroën - PSA",
-          "PSA",
-          747
-        ],
-        [
-          56,
+          39,
           "PRAZA AMERICA",
           "15A",
-          15895
+          12619
         ]
       ],
       "p": {
@@ -7891,7 +9996,20 @@
       }
     },
     "00660": {
-      "e": [],
+      "e": [
+        [
+          18,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          7459
+        ],
+        [
+          96,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          36553
+        ]
+      ],
       "p": {
         "lat": 42.211494566,
         "lon": -8.736022397,
@@ -7902,16 +10020,22 @@
     "006640": {
       "e": [
         [
-          8,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          3320
+          31,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          9554
         ],
         [
-          84,
+          68,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          20447
+          16671
+        ],
+        [
+          113,
+          "COIA por CAMELIAS",
+          "4A",
+          28065
         ]
       ],
       "p": {
@@ -7924,16 +10048,10 @@
     "006650": {
       "e": [
         [
-          1,
-          "XESTOSO",
-          "15B",
-          549
-        ],
-        [
-          101,
+          85,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          23212
+          19537
         ]
       ],
       "p": {
@@ -7946,10 +10064,10 @@
     "006670": {
       "e": [
         [
-          58,
+          41,
           "PEINADOR - AEROPORTO",
           "A",
-          6861
+          869
         ]
       ],
       "p": {
@@ -7980,10 +10098,10 @@
     "006700": {
       "e": [
         [
-          61,
+          44,
           "PEINADOR - AEROPORTO",
           "A",
-          9915
+          3837
         ]
       ],
       "p": {
@@ -7996,10 +10114,10 @@
     "006720": {
       "e": [
         [
-          62,
+          45,
           "PEINADOR - AEROPORTO",
           "A",
-          10174
+          4185
         ]
       ],
       "p": {
@@ -8021,10 +10139,10 @@
     "006740": {
       "e": [
         [
-          36,
+          20,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          8664
+          4885
         ]
       ],
       "p": {
@@ -8037,10 +10155,34 @@
     "006750": {
       "e": [
         [
-          81,
+          36,
+          "Praia do Vao",
+          "10",
+          12570
+        ],
+        [
+          37,
+          "SAMIL por BERBES",
+          "15B",
+          11477
+        ],
+        [
+          66,
           "SAMIL por T. ALONSO",
           "15C",
-          27960
+          22783
+        ],
+        [
+          76,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          21943
+        ],
+        [
+          154,
+          "SAMIL por BERBES",
+          "15B",
+          45283
         ]
       ],
       "p": {
@@ -8051,7 +10193,20 @@
       }
     },
     "006760": {
-      "e": [],
+      "e": [
+        [
+          41,
+          "Praia do Vao",
+          "10",
+          15302
+        ],
+        [
+          81,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          24676
+        ]
+      ],
       "p": {
         "lat": 42.201847037,
         "lon": -8.782205633,
@@ -8060,7 +10215,20 @@
       }
     },
     "006780": {
-      "e": [],
+      "e": [
+        [
+          39,
+          "Praia do Vao",
+          "10",
+          13913
+        ],
+        [
+          79,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          23286
+        ]
+      ],
       "p": {
         "lat": 42.210256843,
         "lon": -8.774740625,
@@ -8069,7 +10237,20 @@
       }
     },
     "006790": {
-      "e": [],
+      "e": [
+        [
+          38,
+          "Praia do Vao",
+          "10",
+          13534
+        ],
+        [
+          78,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          22906
+        ]
+      ],
       "p": {
         "lat": 42.215083354,
         "lon": -8.774738608,
@@ -8080,16 +10261,16 @@
     "00680": {
       "e": [
         [
-          45,
+          29,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          14799
+          10784
         ],
         [
-          110,
+          92,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          27890
+          21593
         ]
       ],
       "p": {
@@ -8100,7 +10281,20 @@
       }
     },
     "006810": {
-      "e": [],
+      "e": [
+        [
+          39,
+          "Praia do Vao",
+          "10",
+          14248
+        ],
+        [
+          79,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          23621
+        ]
+      ],
       "p": {
         "lat": 42.207405928,
         "lon": -8.776153122,
@@ -8109,7 +10303,20 @@
       }
     },
     "006820": {
-      "e": [],
+      "e": [
+        [
+          40,
+          "Praia do Vao",
+          "10",
+          14676
+        ],
+        [
+          80,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          24050
+        ]
+      ],
       "p": {
         "lat": 42.20362713,
         "lon": -8.777027535,
@@ -8118,7 +10325,20 @@
       }
     },
     "006830": {
-      "e": [],
+      "e": [
+        [
+          82,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          25505
+        ],
+        [
+          142,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          49773
+        ]
+      ],
       "p": {
         "lat": 42.197495083,
         "lon": -8.790235556,
@@ -8129,28 +10349,58 @@
     "006860": {
       "e": [
         [
-          66,
+          16,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          4736
+        ],
+        [
+          17,
+          "Praia do Vao",
+          "10",
+          5234
+        ],
+        [
+          21,
+          "SAMIL por BERBES",
+          "15B",
+          4806
+        ],
+        [
+          51,
           "SAMIL por T. ALONSO",
           "15C",
-          22014
+          16987
         ],
         [
-          69,
+          52,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          20560
+        ],
+        [
+          54,
           "Beiramar - Pescadores",
           "9B",
-          20227
+          18781
         ],
         [
-          69,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          22996
+          57,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          14588
         ],
         [
-          134,
+          116,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          37306
+          31123
+        ],
+        [
+          139,
+          "SAMIL por BERBES",
+          "15B",
+          39243
         ]
       ],
       "p": {
@@ -8163,22 +10413,16 @@
     "006880": {
       "e": [
         [
-          0,
-          "POULO - ARAGÓN por URZÁIZ",
+          34,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          20
+          10692
         ],
         [
-          7,
-          "VIA TRANVIA - FIGUEIRAS",
-          "15A",
-          1101
-        ],
-        [
-          94,
+          79,
           "R. NIETO - CABRAL",
           "15A",
-          32978
+          27745
         ]
       ],
       "p": {
@@ -8191,16 +10435,16 @@
     "00690": {
       "e": [
         [
-          38,
+          21,
           "PEINADOR - AEROPORTO",
           "A",
-          11550
+          7894
         ],
         [
-          103,
+          85,
           "PEINADOR - AEROPORTO",
           "A",
-          24980
+          18483
         ]
       ],
       "p": {
@@ -8231,22 +10475,34 @@
     "006940": {
       "e": [
         [
-          4,
-          "4 STELLANTIS por CAMELIAS",
-          "PSA",
-          1676
+          26,
+          "Praia do Vao",
+          "10",
+          8335
         ],
         [
-          64,
+          49,
           "SAN MIGUEL por FLORIDA",
           "11",
-          18200
+          14876
         ],
         [
-          79,
+          63,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          18596
+          14796
+        ],
+        [
+          66,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          17687
+        ],
+        [
+          108,
+          "COIA por CAMELIAS",
+          "4A",
+          26196
         ]
       ],
       "p": {
@@ -8257,7 +10513,20 @@
       }
     },
     "006950": {
-      "e": [],
+      "e": [
+        [
+          30,
+          "ZAMANS por CAMELIAS",
+          "7",
+          10292
+        ],
+        [
+          107,
+          "SOBREIRA por CAMELIAS",
+          "7",
+          38623
+        ]
+      ],
       "p": {
         "lat": 42.229280401,
         "lon": -8.719123549,
@@ -8277,10 +10546,22 @@
     "006960": {
       "e": [
         [
-          68,
+          42,
+          "ZAMANS por CAMELIAS",
+          "7",
+          13565
+        ],
+        [
+          52,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          16670
+          12882
+        ],
+        [
+          97,
+          "COIA por CAMELIAS",
+          "4A",
+          24274
         ]
       ],
       "p": {
@@ -8293,16 +10574,22 @@
     "006970": {
       "e": [
         [
-          4,
-          "PEINADOR - AEROPORTO",
-          "A",
-          912
+          16,
+          "CEMITERIO DE TEIS",
+          "10",
+          1062
         ],
         [
-          69,
+          53,
           "PEINADOR - AEROPORTO",
           "A",
-          12992
+          7354
+        ],
+        [
+          75,
+          "CEMITERIO DE TEIS",
+          "10",
+          25201
         ]
       ],
       "p": {
@@ -8315,10 +10602,28 @@
     "006980": {
       "e": [
         [
-          73,
+          25,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          7245
+        ],
+        [
+          29,
+          "SAMIL por BERBES",
+          "15B",
+          7585
+        ],
+        [
+          58,
           "SAMIL por T. ALONSO",
           "15C",
-          24468
+          19473
+        ],
+        [
+          146,
+          "SAMIL por BERBES",
+          "15B",
+          41788
         ]
       ],
       "p": {
@@ -8331,22 +10636,16 @@
     "006990": {
       "e": [
         [
-          8,
-          "XESTOSO",
-          "15B",
-          3022
+          55,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          17539
         ],
         [
-          9,
-          "RABADEIRA por RINXELA",
-          "9B",
-          0
-        ],
-        [
-          97,
+          80,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          28354
+          25698
         ]
       ],
       "p": {
@@ -8368,16 +10667,16 @@
     "00700": {
       "e": [
         [
-          40,
+          24,
           "PEINADOR - AEROPORTO",
           "A",
-          12607
+          8618
         ],
         [
-          105,
+          87,
           "PEINADOR - AEROPORTO",
           "A",
-          25867
+          19398
         ]
       ],
       "p": {
@@ -8390,34 +10689,46 @@
     "007000": {
       "e": [
         [
-          20,
+          4,
+          "PEINADOR - AEROPORTO",
+          "A",
+          632
+        ],
+        [
+          5,
           "XESTOSO",
           "15B",
-          6648
+          1051
         ],
         [
-          21,
-          "PEINADOR - AEROPORTO",
-          "A",
-          4522
-        ],
-        [
-          23,
+          6,
           "RABADEIRA por RINXELA",
           "9B",
-          3590
+          1693
         ],
         [
-          29,
+          13,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          6079
+          2295
         ],
         [
-          86,
+          62,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          17092
+        ],
+        [
+          68,
           "PEINADOR - AEROPORTO",
           "A",
-          17880
+          11184
+        ],
+        [
+          72,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          20575
         ]
       ],
       "p": {
@@ -8448,10 +10759,10 @@
     "007090": {
       "e": [
         [
-          93,
+          78,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          28979
+          26507
         ]
       ],
       "p": {
@@ -8464,28 +10775,28 @@
     "00710": {
       "e": [
         [
-          25,
+          8,
+          "PEINADOR - AEROPORTO",
+          "A",
+          1719
+        ],
+        [
+          9,
           "RABADEIRA por RINXELA",
           "9B",
-          4556
+          2663
         ],
         [
-          25,
-          "PEINADOR - AEROPORTO",
-          "A",
-          5660
-        ],
-        [
-          33,
+          17,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          7102
+          3353
         ],
         [
-          90,
+          72,
           "PEINADOR - AEROPORTO",
           "A",
-          18888
+          12158
         ]
       ],
       "p": {
@@ -8498,10 +10809,10 @@
     "007100": {
       "e": [
         [
-          91,
+          76,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          27543
+          24980
         ]
       ],
       "p": {
@@ -8514,10 +10825,10 @@
     "007110": {
       "e": [
         [
-          91,
+          77,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          27960
+          25377
         ]
       ],
       "p": {
@@ -8539,10 +10850,10 @@
     "007130": {
       "e": [
         [
-          92,
+          77,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          28382
+          25773
         ]
       ],
       "p": {
@@ -8564,10 +10875,10 @@
     "007150": {
       "e": [
         [
-          92,
+          77,
           "BEADE por AVDA. CASTRELOS",
           "27",
-          28552
+          25941
         ]
       ],
       "p": {
@@ -8598,22 +10909,22 @@
     "00720": {
       "e": [
         [
-          54,
+          37,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          16102
+        ],
+        [
+          39,
           "Beiramar - Pescadores",
           "9B",
-          15811
+          14859
         ],
         [
-          55,
+          102,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          20208
-        ],
-        [
-          120,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          32871
+          26662
         ]
       ],
       "p": {
@@ -8626,16 +10937,28 @@
     "007200": {
       "e": [
         [
-          51,
-          "PRAZA AMERICA",
-          "15A",
-          13674
+          6,
+          "SAMIL por BERBES",
+          "15B",
+          1522
         ],
         [
-          52,
+          34,
+          "PRAZA AMERICA",
+          "15A",
+          10440
+        ],
+        [
+          37,
           "SAMIL por T. ALONSO",
           "15C",
-          18644
+          13280
+        ],
+        [
+          124,
+          "SAMIL por BERBES",
+          "15B",
+          35931
         ]
       ],
       "p": {
@@ -8648,22 +10971,28 @@
     "007210": {
       "e": [
         [
-          25,
+          11,
           "XESTOSO",
           "15B",
-          8555
+          2870
         ],
         [
-          29,
+          12,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          7022
+          3284
         ],
         [
-          116,
+          80,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          22486
+        ],
+        [
+          100,
           "R. NIETO - CABRAL",
           "15A",
-          38870
+          33486
         ]
       ],
       "p": {
@@ -8676,16 +11005,28 @@
     "007220": {
       "e": [
         [
-          50,
-          "PRAZA AMERICA",
-          "15A",
-          13397
+          5,
+          "SAMIL por BERBES",
+          "15B",
+          1236
         ],
         [
-          51,
+          33,
+          "PRAZA AMERICA",
+          "15A",
+          10169
+        ],
+        [
+          36,
           "SAMIL por T. ALONSO",
           "15C",
-          18356
+          12959
+        ],
+        [
+          123,
+          "SAMIL por BERBES",
+          "15B",
+          35645
         ]
       ],
       "p": {
@@ -8698,22 +11039,28 @@
     "007230": {
       "e": [
         [
-          26,
+          11,
           "XESTOSO",
           "15B",
-          8843
+          3223
         ],
         [
-          30,
+          13,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          6753
+          3563
         ],
         [
-          117,
+          81,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          22779
+        ],
+        [
+          100,
           "R. NIETO - CABRAL",
           "15A",
-          39163
+          33779
         ]
       ],
       "p": {
@@ -8726,22 +11073,28 @@
     "007240": {
       "e": [
         [
-          27,
+          12,
           "XESTOSO",
           "15B",
-          9110
+          3415
         ],
         [
-          31,
+          13,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          7020
+          3826
         ],
         [
-          118,
+          82,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          23053
+        ],
+        [
+          101,
           "R. NIETO - CABRAL",
           "15A",
-          39436
+          34054
         ]
       ],
       "p": {
@@ -8754,16 +11107,28 @@
     "007250": {
       "e": [
         [
-          49,
-          "SAMIL por T. ALONSO",
-          "15C",
-          17921
+          4,
+          "SAMIL por BERBES",
+          "15B",
+          992
         ],
         [
-          50,
+          32,
           "PRAZA AMERICA",
           "15A",
-          12935
+          9838
+        ],
+        [
+          34,
+          "SAMIL por T. ALONSO",
+          "15C",
+          12570
+        ],
+        [
+          121,
+          "SAMIL por BERBES",
+          "15B",
+          35271
         ]
       ],
       "p": {
@@ -8776,22 +11141,28 @@
     "007260": {
       "e": [
         [
-          27,
+          12,
           "XESTOSO",
           "15B",
-          9392
+          3691
         ],
         [
-          32,
+          14,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          7299
+          4106
         ],
         [
-          118,
+          83,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          23338
+        ],
+        [
+          102,
           "R. NIETO - CABRAL",
           "15A",
-          39722
+          34340
         ]
       ],
       "p": {
@@ -8804,16 +11175,28 @@
     "007270": {
       "e": [
         [
-          47,
-          "SAMIL por T. ALONSO",
-          "15C",
-          17434
+          1,
+          "SAMIL por BERBES",
+          "15B",
+          331
         ],
         [
-          48,
+          31,
           "PRAZA AMERICA",
           "15A",
-          12512
+          9312
+        ],
+        [
+          32,
+          "SAMIL por T. ALONSO",
+          "15C",
+          11938
+        ],
+        [
+          119,
+          "SAMIL por BERBES",
+          "15B",
+          34738
         ]
       ],
       "p": {
@@ -8826,16 +11209,28 @@
     "007280": {
       "e": [
         [
-          46,
-          "SAMIL por T. ALONSO",
-          "15C",
-          17156
+          0,
+          "SAMIL por BERBES",
+          "15B",
+          70
         ],
         [
-          48,
+          30,
           "PRAZA AMERICA",
           "15A",
-          12243
+          9052
+        ],
+        [
+          31,
+          "SAMIL por T. ALONSO",
+          "15C",
+          11635
+        ],
+        [
+          118,
+          "SAMIL por BERBES",
+          "15B",
+          34462
         ]
       ],
       "p": {
@@ -8848,22 +11243,28 @@
     "007290": {
       "e": [
         [
-          28,
+          13,
           "XESTOSO",
           "15B",
-          9654
+          4020
         ],
         [
-          33,
+          15,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          7559
+          4362
         ],
         [
-          119,
+          84,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          23604
+        ],
+        [
+          103,
           "R. NIETO - CABRAL",
           "15A",
-          39988
+          34606
         ]
       ],
       "p": {
@@ -8876,22 +11277,22 @@
     "00730": {
       "e": [
         [
-          27,
-          "PEINADOR - AEROPORTO",
-          "A",
-          6478
-        ],
-        [
-          28,
+          10,
           "RABADEIRA por RINXELA",
           "9B",
-          5812
+          3660
         ],
         [
-          92,
+          10,
           "PEINADOR - AEROPORTO",
           "A",
-          20118
+          2853
+        ],
+        [
+          75,
+          "PEINADOR - AEROPORTO",
+          "A",
+          13437
         ]
       ],
       "p": {
@@ -8904,22 +11305,28 @@
     "007300": {
       "e": [
         [
-          29,
+          15,
           "XESTOSO",
           "15B",
-          10294
+          4655
         ],
         [
-          35,
+          17,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          8195
+          4992
         ],
         [
-          121,
+          86,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          24253
+        ],
+        [
+          105,
           "R. NIETO - CABRAL",
           "15A",
-          40638
+          35257
         ]
       ],
       "p": {
@@ -8932,22 +11339,28 @@
     "007310": {
       "e": [
         [
-          30,
+          15,
           "XESTOSO",
           "15B",
-          10421
+          4782
         ],
         [
-          40,
+          23,
           "PRAZA AMERICA",
           "15A",
-          8773
+          5728
         ],
         [
-          122,
+          86,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          24383
+        ],
+        [
+          105,
           "R. NIETO - CABRAL",
           "15A",
-          40766
+          35386
         ]
       ],
       "p": {
@@ -8960,16 +11373,22 @@
     "007320": {
       "e": [
         [
-          44,
-          "SAMIL por T. ALONSO",
-          "15C",
-          16568
-        ],
-        [
-          47,
+          29,
           "PRAZA AMERICA",
           "15A",
-          11682
+          8512
+        ],
+        [
+          29,
+          "SAMIL por T. ALONSO",
+          "15C",
+          10973
+        ],
+        [
+          116,
+          "SAMIL por BERBES",
+          "15B",
+          33884
         ]
       ],
       "p": {
@@ -8982,22 +11401,28 @@
     "007330": {
       "e": [
         [
-          24,
+          9,
           "XESTOSO",
           "15B",
-          7893
+          2315
         ],
         [
-          27,
+          10,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          6350
+          2864
         ],
         [
-          114,
+          77,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          21814
+        ],
+        [
+          98,
           "R. NIETO - CABRAL",
           "15A",
-          38194
+          32811
         ]
       ],
       "p": {
@@ -9010,16 +11435,22 @@
     "007340": {
       "e": [
         [
-          44,
-          "SAMIL por T. ALONSO",
-          "15C",
-          16561
-        ],
-        [
-          47,
+          29,
           "PRAZA AMERICA",
           "15A",
-          11616
+          8453
+        ],
+        [
+          29,
+          "SAMIL por T. ALONSO",
+          "15C",
+          10954
+        ],
+        [
+          116,
+          "SAMIL por BERBES",
+          "15B",
+          33812
         ]
       ],
       "p": {
@@ -9032,16 +11463,28 @@
     "007350": {
       "e": [
         [
-          52,
-          "PRAZA AMERICA",
-          "15A",
-          13997
+          7,
+          "SAMIL por BERBES",
+          "15B",
+          1854
         ],
         [
-          53,
+          34,
+          "PRAZA AMERICA",
+          "15A",
+          10753
+        ],
+        [
+          38,
           "SAMIL por T. ALONSO",
           "15C",
-          18977
+          13648
+        ],
+        [
+          125,
+          "SAMIL por BERBES",
+          "15B",
+          36263
         ]
       ],
       "p": {
@@ -9054,22 +11497,28 @@
     "007360": {
       "e": [
         [
-          25,
+          10,
           "XESTOSO",
           "15B",
-          8303
+          2633
         ],
         [
-          28,
+          11,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          6767
+          3038
         ],
         [
-          115,
+          79,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          22232
+        ],
+        [
+          99,
           "R. NIETO - CABRAL",
           "15A",
-          38612
+          33229
         ]
       ],
       "p": {
@@ -9082,16 +11531,28 @@
     "007370": {
       "e": [
         [
-          49,
-          "SAMIL por T. ALONSO",
-          "15C",
-          17937
+          3,
+          "SAMIL por BERBES",
+          "15B",
+          829
         ],
         [
-          50,
+          32,
           "PRAZA AMERICA",
           "15A",
-          12995
+          9781
+        ],
+        [
+          34,
+          "SAMIL por T. ALONSO",
+          "15C",
+          12504
+        ],
+        [
+          121,
+          "SAMIL por BERBES",
+          "15B",
+          35234
         ]
       ],
       "p": {
@@ -9113,22 +11574,22 @@
     "00740": {
       "e": [
         [
-          56,
+          41,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          16773
+        ],
+        [
+          42,
           "Beiramar - Pescadores",
           "9B",
-          16385
+          15889
         ],
         [
-          56,
+          106,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          19131
-        ],
-        [
-          121,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          33432
+          27808
         ]
       ],
       "p": {
@@ -9141,10 +11602,10 @@
     "007410": {
       "e": [
         [
-          91,
+          74,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          26309
+          23642
         ]
       ],
       "p": {
@@ -9184,22 +11645,22 @@
     "00750": {
       "e": [
         [
-          28,
+          11,
           "RABADEIRA por RINXELA",
           "9B",
-          6210
+          4029
         ],
         [
-          28,
+          11,
           "PEINADOR - AEROPORTO",
           "A",
-          6870
+          3256
         ],
         [
-          93,
+          75,
           "PEINADOR - AEROPORTO",
           "A",
-          20507
+          13844
         ]
       ],
       "p": {
@@ -9210,14 +11671,7 @@
       }
     },
     "007500": {
-      "e": [
-        [
-          85,
-          "MOLEDO - CHANS",
-          "14",
-          10891
-        ]
-      ],
+      "e": [],
       "p": {
         "lat": 42.196388225,
         "lon": -8.684151676,
@@ -9228,10 +11682,10 @@
     "007540": {
       "e": [
         [
-          42,
+          25,
           "PRAZA AMERICA",
           "15A",
-          10031
+          6905
         ]
       ],
       "p": {
@@ -9244,10 +11698,10 @@
     "007590": {
       "e": [
         [
-          42,
+          24,
           "PRAZA AMERICA",
           "15A",
-          9428
+          6345
         ]
       ],
       "p": {
@@ -9260,22 +11714,22 @@
     "00760": {
       "e": [
         [
-          29,
+          12,
           "RABADEIRA por RINXELA",
           "9B",
-          6842
+          4633
         ],
         [
-          29,
+          12,
           "PEINADOR - AEROPORTO",
           "A",
-          7384
+          3781
         ],
         [
-          95,
+          77,
           "PEINADOR - AEROPORTO",
           "A",
-          21016
+          14371
         ]
       ],
       "p": {
@@ -9315,10 +11769,10 @@
     "007650": {
       "e": [
         [
-          41,
+          26,
           "Beiramar - Pescadores",
           "9B",
-          10660
+          8647
         ]
       ],
       "p": {
@@ -9331,10 +11785,10 @@
     "007660": {
       "e": [
         [
-          41,
+          27,
           "Beiramar - Pescadores",
           "9B",
-          11161
+          9193
         ]
       ],
       "p": {
@@ -9347,10 +11801,10 @@
     "007680": {
       "e": [
         [
-          49,
+          34,
           "Beiramar - Pescadores",
           "9B",
-          13375
+          11996
         ]
       ],
       "p": {
@@ -9363,10 +11817,10 @@
     "007690": {
       "e": [
         [
-          50,
+          35,
           "Beiramar - Pescadores",
           "9B",
-          14058
+          12816
         ]
       ],
       "p": {
@@ -9379,22 +11833,22 @@
     "00770": {
       "e": [
         [
-          53,
+          37,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          15632
+        ],
+        [
+          38,
           "Beiramar - Pescadores",
           "9B",
-          15350
+          14282
         ],
         [
-          54,
+          101,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          19738
-        ],
-        [
-          119,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          32413
+          26196
         ]
       ],
       "p": {
@@ -9407,10 +11861,10 @@
     "007710": {
       "e": [
         [
-          50,
+          35,
           "Beiramar - Pescadores",
           "9B",
-          13820
+          12583
         ]
       ],
       "p": {
@@ -9423,10 +11877,10 @@
     "007740": {
       "e": [
         [
-          43,
+          28,
           "Beiramar - Pescadores",
           "9B",
-          11720
+          9102
         ]
       ],
       "p": {
@@ -9439,10 +11893,10 @@
     "007750": {
       "e": [
         [
-          44,
+          29,
           "Beiramar - Pescadores",
           "9B",
-          12133
+          9497
         ]
       ],
       "p": {
@@ -9464,22 +11918,22 @@
     "00780": {
       "e": [
         [
-          30,
+          13,
           "RABADEIRA por RINXELA",
           "9B",
-          7244
+          5002
         ],
         [
-          30,
+          13,
           "PEINADOR - AEROPORTO",
           "A",
-          7776
+          4182
         ],
         [
-          95,
+          77,
           "PEINADOR - AEROPORTO",
           "A",
-          21404
+          14775
         ]
       ],
       "p": {
@@ -9517,7 +11971,20 @@
       }
     },
     "007870": {
-      "e": [],
+      "e": [
+        [
+          104,
+          "HOSPITAL MEIXOEIRO",
+          "12A",
+          32568
+        ],
+        [
+          163,
+          "HOSPITAL MEIXOEIRO",
+          "12A",
+          57334
+        ]
+      ],
       "p": {
         "lat": 42.166897971,
         "lon": -8.802204658,
@@ -9528,22 +11995,22 @@
     "00790": {
       "e": [
         [
-          52,
+          36,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          15106
+        ],
+        [
+          37,
           "Beiramar - Pescadores",
           "9B",
-          14835
+          13608
         ],
         [
-          53,
+          100,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          19211
-        ],
-        [
-          118,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          31897
+          25671
         ]
       ],
       "p": {
@@ -9592,22 +12059,22 @@
     "00800": {
       "e": [
         [
-          30,
+          14,
           "RABADEIRA por RINXELA",
           "9B",
-          7591
+          5325
         ],
         [
-          31,
+          14,
           "PEINADOR - AEROPORTO",
           "A",
-          8115
+          4530
         ],
         [
-          96,
+          78,
           "PEINADOR - AEROPORTO",
           "A",
-          21739
+          15125
         ]
       ],
       "p": {
@@ -9629,16 +12096,28 @@
     "008010": {
       "e": [
         [
-          116,
-          "CHAPELA por GARCIA BARBON",
-          "C3d",
-          33174
+          32,
+          "CEMITERIO DE TEIS",
+          "10",
+          5871
         ],
         [
-          134,
+          91,
+          "CEMITERIO DE TEIS",
+          "10",
+          30129
+        ],
+        [
+          99,
+          "CHAPELA por GARCIA BARBON",
+          "C3d",
+          30532
+        ],
+        [
+          118,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          31497
+          27819
         ]
       ],
       "p": {
@@ -9649,7 +12128,26 @@
       }
     },
     "008020": {
-      "e": [],
+      "e": [
+        [
+          4,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          1661
+        ],
+        [
+          6,
+          "Praia do Vao",
+          "10",
+          2331
+        ],
+        [
+          46,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          11775
+        ]
+      ],
       "p": {
         "lat": 42.246941664,
         "lon": -8.700376378,
@@ -9660,16 +12158,28 @@
     "008030": {
       "e": [
         [
-          116,
-          "CHAPELA por GARCIA BARBON",
-          "C3d",
-          33197
+          32,
+          "CEMITERIO DE TEIS",
+          "10",
+          5961
         ],
         [
-          134,
+          91,
+          "CEMITERIO DE TEIS",
+          "10",
+          30154
+        ],
+        [
+          99,
+          "CHAPELA por GARCIA BARBON",
+          "C3d",
+          30567
+        ],
+        [
+          119,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          31545
+          27888
         ]
       ],
       "p": {
@@ -9680,7 +12190,26 @@
       }
     },
     "008040": {
-      "e": [],
+      "e": [
+        [
+          3,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          1428
+        ],
+        [
+          5,
+          "Praia do Vao",
+          "10",
+          2005
+        ],
+        [
+          45,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          11460
+        ]
+      ],
       "p": {
         "lat": 42.24874024,
         "lon": -8.697546209,
@@ -9691,16 +12220,28 @@
     "008050": {
       "e": [
         [
-          117,
-          "CHAPELA por GARCIA BARBON",
-          "C3d",
-          33497
+          33,
+          "CEMITERIO DE TEIS",
+          "10",
+          6252
         ],
         [
-          135,
+          92,
+          "CEMITERIO DE TEIS",
+          "10",
+          30450
+        ],
+        [
+          100,
+          "CHAPELA por GARCIA BARBON",
+          "C3d",
+          30864
+        ],
+        [
+          120,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          31842
+          28185
         ]
       ],
       "p": {
@@ -9711,7 +12252,26 @@
       }
     },
     "008060": {
-      "e": [],
+      "e": [
+        [
+          6,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          2075
+        ],
+        [
+          7,
+          "Praia do Vao",
+          "10",
+          2683
+        ],
+        [
+          47,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          12122
+        ]
+      ],
       "p": {
         "lat": 42.244926864,
         "lon": -8.703642393,
@@ -9731,22 +12291,22 @@
     "00810": {
       "e": [
         [
-          31,
+          14,
           "RABADEIRA por RINXELA",
           "9B",
-          7903
+          5613
         ],
         [
-          32,
+          14,
           "PEINADOR - AEROPORTO",
           "A",
-          8421
+          4842
         ],
         [
-          97,
+          79,
           "PEINADOR - AEROPORTO",
           "A",
-          22041
+          15437
         ]
       ],
       "p": {
@@ -9757,7 +12317,14 @@
       }
     },
     "008100": {
-      "e": [],
+      "e": [
+        [
+          77,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          28236
+        ]
+      ],
       "p": {
         "lat": 42.160735669,
         "lon": -8.709771124,
@@ -9766,7 +12333,14 @@
       }
     },
     "008110": {
-      "e": [],
+      "e": [
+        [
+          66,
+          "ZAMANS por CAMELIAS",
+          "7",
+          22294
+        ]
+      ],
       "p": {
         "lat": 42.160670051,
         "lon": -8.709878412,
@@ -9801,6 +12375,15 @@
         "sv": 8150
       }
     },
+    "008180": {
+      "e": [],
+      "p": {
+        "lat": 42.173993336,
+        "lon": -8.70329684,
+        "n": "Estrada da Garrida  291",
+        "sv": 8180
+      }
+    },
     "008190": {
       "e": [],
       "p": {
@@ -9813,16 +12396,16 @@
     "00820": {
       "e": [
         [
-          52,
+          35,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          18518
+          14588
         ],
         [
-          117,
+          99,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          31391
+          25157
         ]
       ],
       "p": {
@@ -9835,10 +12418,10 @@
     "008200": {
       "e": [
         [
-          63,
+          46,
           "PEINADOR - AEROPORTO",
           "A",
-          11009
+          5141
         ]
       ],
       "p": {
@@ -9851,10 +12434,10 @@
     "008210": {
       "e": [
         [
-          63,
+          46,
           "PEINADOR - AEROPORTO",
           "A",
-          11243
+          5374
         ]
       ],
       "p": {
@@ -9885,10 +12468,10 @@
     "008240": {
       "e": [
         [
-          47,
+          33,
           "Beiramar - Pescadores",
           "9B",
-          12733
+          11355
         ]
       ],
       "p": {
@@ -9901,10 +12484,10 @@
     "008250": {
       "e": [
         [
-          48,
+          34,
           "Beiramar - Pescadores",
           "9B",
-          13129
+          11750
         ]
       ],
       "p": {
@@ -9926,22 +12509,22 @@
     "00830": {
       "e": [
         [
-          31,
+          14,
           "RABADEIRA por RINXELA",
           "9B",
-          8200
+          5883
         ],
         [
-          32,
+          15,
           "PEINADOR - AEROPORTO",
           "A",
-          8713
+          5140
         ],
         [
-          97,
+          79,
           "PEINADOR - AEROPORTO",
           "A",
-          22329
+          15737
         ]
       ],
       "p": {
@@ -9954,10 +12537,28 @@
     "008330": {
       "e": [
         [
-          74,
+          27,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          7722
+        ],
+        [
+          30,
+          "SAMIL por BERBES",
+          "15B",
+          8053
+        ],
+        [
+          59,
           "SAMIL por T. ALONSO",
           "15C",
-          24990
+          19949
+        ],
+        [
+          147,
+          "SAMIL por BERBES",
+          "15B",
+          42269
         ]
       ],
       "p": {
@@ -9970,16 +12571,16 @@
     "008340": {
       "e": [
         [
-          6,
-          "XESTOSO",
-          "15B",
-          2145
+          52,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          16248
         ],
         [
-          95,
+          77,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          27798
+          25236
         ]
       ],
       "p": {
@@ -9992,16 +12593,16 @@
     "008390": {
       "e": [
         [
-          4,
-          "XESTOSO",
-          "15B",
-          1334
+          50,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          15437
         ],
         [
-          93,
+          75,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          26999
+          24425
         ]
       ],
       "p": {
@@ -10014,28 +12615,28 @@
     "00840": {
       "e": [
         [
-          42,
+          27,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          10703
+          7057
         ],
         [
-          59,
+          43,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          20828
+          18134
         ],
         [
-          61,
+          46,
           "Beiramar - Pescadores",
           "9B",
-          18057
+          16022
         ],
         [
-          125,
+          108,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          35075
+          29195
         ]
       ],
       "p": {
@@ -10048,10 +12649,16 @@
     "008410": {
       "e": [
         [
-          1,
-          "XESTOSO",
-          "15B",
-          475
+          30,
+          "Praia do Vao",
+          "10",
+          10029
+        ],
+        [
+          70,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          19410
         ]
       ],
       "p": {
@@ -10062,7 +12669,20 @@
       }
     },
     "008420": {
-      "e": [],
+      "e": [
+        [
+          30,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          9221
+        ],
+        [
+          68,
+          "CEMITERIO DE TEIS",
+          "10",
+          22594
+        ]
+      ],
       "p": {
         "lat": 42.218031265,
         "lon": -8.754258995,
@@ -10073,10 +12693,16 @@
     "008430": {
       "e": [
         [
-          4,
-          "XESTOSO",
-          "15B",
-          1270
+          31,
+          "Praia do Vao",
+          "10",
+          10566
+        ],
+        [
+          71,
+          "SAMIL - VAO - SAIANS",
+          "10",
+          19917
         ]
       ],
       "p": {
@@ -10087,7 +12713,20 @@
       }
     },
     "008440": {
-      "e": [],
+      "e": [
+        [
+          30,
+          "COIA por GARCIA BARBON",
+          "C3i",
+          9135
+        ],
+        [
+          68,
+          "CEMITERIO DE TEIS",
+          "10",
+          22517
+        ]
+      ],
       "p": {
         "lat": 42.220192578,
         "lon": -8.754164587,
@@ -10098,28 +12737,22 @@
     "008450": {
       "e": [
         [
-          7,
+          56,
           "PEINADOR - AEROPORTO",
           "A",
-          1809
+          8199
         ],
         [
-          12,
-          "RABADEIRA por RINXELA",
-          "9B",
-          787
+          57,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          17531
         ],
         [
-          72,
-          "PEINADOR - AEROPORTO",
-          "A",
-          13806
-        ],
-        [
-          99,
+          82,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          29073
+          26469
         ]
       ],
       "p": {
@@ -10132,28 +12765,22 @@
     "008460": {
       "e": [
         [
-          6,
+          54,
           "PEINADOR - AEROPORTO",
           "A",
-          1331
+          7728
         ],
         [
-          10,
-          "RABADEIRA por RINXELA",
-          "9B",
-          357
+          55,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          17049
         ],
         [
-          70,
-          "PEINADOR - AEROPORTO",
-          "A",
-          13329
-        ],
-        [
-          97,
+          80,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          28588
+          26033
         ]
       ],
       "p": {
@@ -10166,28 +12793,22 @@
     "008470": {
       "e": [
         [
-          9,
+          57,
           "PEINADOR - AEROPORTO",
           "A",
-          2105
+          8491
         ],
         [
-          13,
-          "RABADEIRA por RINXELA",
-          "9B",
-          1059
+          59,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          17828
         ],
         [
-          73,
-          "PEINADOR - AEROPORTO",
-          "A",
-          14101
-        ],
-        [
-          100,
+          83,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          29370
+          26766
         ]
       ],
       "p": {
@@ -10200,28 +12821,22 @@
     "008480": {
       "e": [
         [
-          7,
+          55,
           "PEINADOR - AEROPORTO",
           "A",
-          1484
+          7984
         ],
         [
-          11,
-          "RABADEIRA por RINXELA",
-          "9B",
-          590
+          56,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          17312
         ],
         [
-          71,
-          "PEINADOR - AEROPORTO",
-          "A",
-          13588
-        ],
-        [
-          98,
+          81,
           "CHAPELA por GARCIA BARBON",
           "C3d",
-          28851
+          26249
         ]
       ],
       "p": {
@@ -10243,16 +12858,16 @@
     "00850": {
       "e": [
         [
-          51,
+          34,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          17976
+          14045
         ],
         [
-          116,
+          98,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          30859
+          24615
         ]
       ],
       "p": {
@@ -10301,10 +12916,10 @@
     "008540": {
       "e": [
         [
-          142,
+          127,
           "Rúa da Pedra Seixa (fronte Colexio)",
           "5A",
-          33624
+          29969
         ]
       ],
       "p": {
@@ -10362,22 +12977,22 @@
     "00860": {
       "e": [
         [
-          33,
+          17,
           "RABADEIRA por RINXELA",
           "9B",
-          8364
+          7052
         ],
         [
-          35,
+          19,
           "PEINADOR - AEROPORTO",
           "A",
-          9786
+          6143
         ],
         [
-          100,
+          84,
           "PEINADOR - AEROPORTO",
           "A",
-          23180
+          16934
         ]
       ],
       "p": {
@@ -10399,46 +13014,58 @@
     "008610": {
       "e": [
         [
-          22,
-          "XESTOSO",
-          "15B",
-          7121
-        ],
-        [
-          23,
+          6,
           "PEINADOR - AEROPORTO",
           "A",
-          5027
+          1002
         ],
         [
-          24,
-          "RABADEIRA por RINXELA",
-          "9B",
-          3949
-        ],
-        [
-          25,
+          7,
           "VIA TRANVIA - FIGUEIRAS",
           "15A",
-          4999
+          1820
         ],
         [
-          31,
+          7,
+          "XESTOSO",
+          "15B",
+          1448
+        ],
+        [
+          7,
+          "RABADEIRA por RINXELA",
+          "9B",
+          1869
+        ],
+        [
+          15,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          6478
+          2661
         ],
         [
-          88,
+          65,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          17499
+        ],
+        [
+          70,
           "PEINADOR - AEROPORTO",
           "A",
-          18281
+          11543
         ],
         [
-          111,
+          76,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          21827
+        ],
+        [
+          95,
           "R. NIETO - CABRAL",
           "15A",
-          37410
+          31999
         ]
       ],
       "p": {
@@ -10460,40 +13087,58 @@
     "008630": {
       "e": [
         [
-          52,
+          12,
+          "SAMIL por BERBES",
+          "15B",
+          2999
+        ],
+        [
+          36,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          13683
+          9914
         ],
         [
-          54,
+          37,
           "PRAZA AMERICA",
           "15A",
-          15154
+          11881
         ],
         [
-          57,
+          42,
           "SAMIL por T. ALONSO",
           "15C",
-          20204
+          14932
         ],
         [
-          61,
+          44,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          23021
+          18732
         ],
         [
-          62,
+          47,
           "Beiramar - Pescadores",
           "9B",
-          18427
+          16599
         ],
         [
-          126,
+          81,
+          "COIA por CAMELIAS",
+          "4A",
+          21299
+        ],
+        [
+          108,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          35486
+          29317
+        ],
+        [
+          130,
+          "SAMIL por BERBES",
+          "15B",
+          37426
         ]
       ],
       "p": {
@@ -10506,16 +13151,16 @@
     "00870": {
       "e": [
         [
-          50,
+          33,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          17641
+          13710
         ],
         [
-          116,
+          98,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          30530
+          24282
         ]
       ],
       "p": {
@@ -10528,34 +13173,52 @@
     "008750": {
       "e": [
         [
-          56,
+          15,
+          "SAMIL por BERBES",
+          "15B",
+          3556
+        ],
+        [
+          40,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          14251
+          10476
         ],
         [
-          60,
+          45,
           "SAMIL por T. ALONSO",
           "15C",
-          20767
+          15581
         ],
         [
-          64,
+          46,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          19296
+        ],
+        [
+          49,
           "Beiramar - Pescadores",
           "9B",
-          18995
+          17209
         ],
         [
-          64,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          23577
+          84,
+          "COIA por CAMELIAS",
+          "4A",
+          21862
         ],
         [
-          129,
+          111,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          36047
+          29873
+        ],
+        [
+          133,
+          "SAMIL por BERBES",
+          "15B",
+          37986
         ]
       ],
       "p": {
@@ -10568,34 +13231,58 @@
     "008770": {
       "e": [
         [
-          58,
+          17,
+          "SAMIL por BERBES",
+          "15B",
+          3953
+        ],
+        [
+          34,
+          "ZAMANS por CAMELIAS",
+          "7",
+          11436
+        ],
+        [
+          42,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          14657
+          10876
         ],
         [
-          62,
+          47,
           "SAMIL por T. ALONSO",
           "15C",
-          21169
+          16046
         ],
         [
-          65,
+          48,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          23974
+          19696
         ],
         [
-          66,
+          51,
           "Beiramar - Pescadores",
           "9B",
-          19401
+          17794
         ],
         [
-          130,
+          87,
+          "COIA por CAMELIAS",
+          "4A",
+          22265
+        ],
+        [
+          112,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          36446
+          30269
+        ],
+        [
+          135,
+          "SAMIL por BERBES",
+          "15B",
+          38385
         ]
       ],
       "p": {
@@ -10608,22 +13295,22 @@
     "00880": {
       "e": [
         [
-          32,
+          15,
           "RABADEIRA por RINXELA",
           "9B",
-          9034
+          6641
         ],
         [
-          34,
+          17,
           "PEINADOR - AEROPORTO",
           "A",
-          9666
+          5981
         ],
         [
-          99,
+          81,
           "PEINADOR - AEROPORTO",
           "A",
-          23139
+          16578
         ]
       ],
       "p": {
@@ -10636,34 +13323,46 @@
     "008820": {
       "e": [
         [
-          15,
+          1,
           "XESTOSO",
           "15B",
-          5838
+          368
         ],
         [
-          17,
-          "PEINADOR - AEROPORTO",
-          "A",
-          4143
-        ],
-        [
-          20,
+          3,
           "RABADEIRA por RINXELA",
           "9B",
-          3144
+          882
         ],
         [
-          25,
+          9,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          5373
+          1612
         ],
         [
-          82,
+          37,
+          "ZAMANS por CAMELIAS",
+          "7",
+          12018
+        ],
+        [
+          58,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          16380
+        ],
+        [
+          64,
           "PEINADOR - AEROPORTO",
           "A",
-          17174
+          10505
+        ],
+        [
+          67,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          19873
         ]
       ],
       "p": {
@@ -10676,34 +13375,46 @@
     "008840": {
       "e": [
         [
-          17,
+          1,
+          "PEINADOR - AEROPORTO",
+          "A",
+          124
+        ],
+        [
+          3,
           "XESTOSO",
           "15B",
-          6169
+          664
         ],
         [
-          18,
-          "PEINADOR - AEROPORTO",
-          "A",
-          4426
-        ],
-        [
-          21,
+          5,
           "RABADEIRA por RINXELA",
           "9B",
-          3204
+          1292
         ],
         [
-          26,
+          10,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          5659
+          1892
         ],
         [
-          83,
+          60,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          16667
+        ],
+        [
+          66,
           "PEINADOR - AEROPORTO",
           "A",
-          17457
+          10785
+        ],
+        [
+          69,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          20156
         ]
       ],
       "p": {
@@ -10716,34 +13427,52 @@
     "008850": {
       "e": [
         [
-          53,
+          12,
+          "SAMIL por BERBES",
+          "15B",
+          3091
+        ],
+        [
+          37,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          13747
+          9996
         ],
         [
-          58,
+          43,
           "SAMIL por T. ALONSO",
           "15C",
-          20209
+          15012
         ],
         [
-          61,
+          44,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          23007
+          18734
         ],
         [
-          62,
+          47,
           "Beiramar - Pescadores",
           "9B",
-          18467
+          16660
         ],
         [
-          127,
+          82,
+          "COIA por CAMELIAS",
+          "4A",
+          21386
+        ],
+        [
+          109,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          35533
+          29395
+        ],
+        [
+          129,
+          "SAMIL por BERBES",
+          "15B",
+          37103
         ]
       ],
       "p": {
@@ -10756,16 +13485,16 @@
     "008870": {
       "e": [
         [
-          14,
-          "POULO - ARAGÓN por URZÁIZ",
+          48,
+          "ARAGÓN por URZÁIZ",
           "4A",
-          3766
+          14450
         ],
         [
-          117,
+          102,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          28017
+          24363
         ]
       ],
       "p": {
@@ -10778,16 +13507,22 @@
     "008880": {
       "e": [
         [
-          16,
+          1,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          4195
+          162
         ],
         [
-          119,
+          50,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          14876
+        ],
+        [
+          104,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          28427
+          24748
         ]
       ],
       "p": {
@@ -10800,10 +13535,22 @@
     "008890": {
       "e": [
         [
-          65,
+          40,
+          "ZAMANS por CAMELIAS",
+          "7",
+          12783
+        ],
+        [
+          49,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          16023
+          12259
+        ],
+        [
+          94,
+          "COIA por CAMELIAS",
+          "4A",
+          23649
         ]
       ],
       "p": {
@@ -10816,16 +13563,16 @@
     "00890": {
       "e": [
         [
-          49,
+          32,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          16807
+          12588
         ],
         [
-          114,
+          96,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          29710
+          23446
         ]
       ],
       "p": {
@@ -10838,10 +13585,22 @@
     "008900": {
       "e": [
         [
-          64,
+          39,
+          "ZAMANS por CAMELIAS",
+          "7",
+          12519
+        ],
+        [
+          48,
           "Rúa do Porriño (fronte 9)",
           "4A",
-          15759
+          11995
+        ],
+        [
+          93,
+          "COIA por CAMELIAS",
+          "4A",
+          23385
         ]
       ],
       "p": {
@@ -10854,16 +13613,22 @@
     "008910": {
       "e": [
         [
-          17,
+          1,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          4307
+          190
         ],
         [
-          120,
+          51,
+          "ARAGÓN por URZÁIZ",
+          "4A",
+          14963
+        ],
+        [
+          105,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          28515
+          24861
         ]
       ],
       "p": {
@@ -10885,10 +13650,10 @@
     "008930": {
       "e": [
         [
-          103,
+          88,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          24254
+          20601
         ]
       ],
       "p": {
@@ -10901,10 +13666,10 @@
     "008950": {
       "e": [
         [
-          102,
+          87,
           "S. BADIA - TVA DE VIGO",
           "5B",
-          23796
+          20144
         ]
       ],
       "p": {
@@ -10926,10 +13691,10 @@
     "008980": {
       "e": [
         [
-          60,
+          43,
           "PEINADOR - AEROPORTO",
           "A",
-          8494
+          2999
         ]
       ],
       "p": {
@@ -10951,16 +13716,16 @@
     "0090": {
       "e": [
         [
-          44,
+          28,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          14386
+          10382
         ],
         [
-          110,
+          92,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          27478
+          21170
         ]
       ],
       "p": {
@@ -10973,16 +13738,16 @@
     "00900": {
       "e": [
         [
-          48,
+          31,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          16299
+          12092
         ],
         [
-          113,
+          95,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          29211
+          22938
         ]
       ],
       "p": {
@@ -10995,10 +13760,10 @@
     "009000": {
       "e": [
         [
-          60,
+          44,
           "PEINADOR - AEROPORTO",
           "A",
-          9406
+          3342
         ]
       ],
       "p": {
@@ -11020,10 +13785,16 @@
     "009020": {
       "e": [
         [
-          39,
+          24,
           "SAMIL por T. ALONSO",
           "15C",
-          13809
+          8033
+        ],
+        [
+          111,
+          "SAMIL por BERBES",
+          "15B",
+          31440
         ]
       ],
       "p": {
@@ -11036,10 +13807,16 @@
     "009040": {
       "e": [
         [
-          35,
+          20,
           "XESTOSO",
           "15B",
-          13230
+          7505
+        ],
+        [
+          111,
+          "SAMIL por BERBES",
+          "15B",
+          31355
         ]
       ],
       "p": {
@@ -11050,7 +13827,14 @@
       }
     },
     "009050": {
-      "e": [],
+      "e": [
+        [
+          71,
+          "PZA. ESPAÑA - COLON por G. VIA",
+          "7",
+          25145
+        ]
+      ],
       "p": {
         "lat": 42.154646971,
         "lon": -8.688349062,
@@ -11061,28 +13845,28 @@
     "00910": {
       "e": [
         [
-          27,
+          10,
           "PEINADOR - AEROPORTO",
           "A",
-          5840
+          2572
         ],
         [
-          28,
+          11,
           "RABADEIRA por RINXELA",
           "9B",
-          4768
+          3508
         ],
         [
-          35,
+          20,
           "POULO - ARAGÓN por URZÁIZ",
           "4A",
-          7813
+          4412
         ],
         [
-          92,
+          76,
           "PEINADOR - AEROPORTO",
           "A",
-          19576
+          13200
         ]
       ],
       "p": {
@@ -11095,16 +13879,16 @@
     "00920": {
       "e": [
         [
-          47,
+          30,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          15832
+          11635
         ],
         [
-          112,
+          94,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          28752
+          22473
         ]
       ],
       "p": {
@@ -11117,16 +13901,16 @@
     "00930": {
       "e": [
         [
-          36,
+          19,
           "PEINADOR - AEROPORTO",
           "A",
-          10526
+          6852
         ],
         [
-          101,
+          83,
           "PEINADOR - AEROPORTO",
           "A",
-          23982
+          17450
         ]
       ],
       "p": {
@@ -11139,16 +13923,16 @@
     "00940": {
       "e": [
         [
-          46,
+          29,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          15124
+          11104
         ],
         [
-          111,
+          93,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          28215
+          21927
         ]
       ],
       "p": {
@@ -11161,16 +13945,16 @@
     "00950": {
       "e": [
         [
-          37,
+          20,
           "PEINADOR - AEROPORTO",
           "A",
-          11057
+          7392
         ],
         [
-          102,
+          84,
           "PEINADOR - AEROPORTO",
           "A",
-          24501
+          17988
         ]
       ],
       "p": {
@@ -11183,16 +13967,16 @@
     "00960": {
       "e": [
         [
-          39,
+          22,
           "PEINADOR - AEROPORTO",
           "A",
-          11949
+          8294
         ],
         [
-          104,
+          86,
           "PEINADOR - AEROPORTO",
           "A",
-          25373
+          18889
         ]
       ],
       "p": {
@@ -11205,22 +13989,22 @@
     "00970": {
       "e": [
         [
-          57,
+          39,
+          "AEROPUERTO - P. E. FADRIQUE",
+          "A",
+          17202
+        ],
+        [
+          42,
           "Beiramar - Pescadores",
           "9B",
-          16894
+          14741
         ],
         [
-          57,
+          104,
           "AEROPUERTO - P. E. FADRIQUE",
           "A",
-          21309
-        ],
-        [
-          122,
-          "AEROPUERTO - P. E. FADRIQUE",
-          "A",
-          33954
+          27766
         ]
       ],
       "p": {
@@ -11231,7 +14015,14 @@
       }
     },
     "00980": {
-      "e": [],
+      "e": [
+        [
+          48,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          14985
+        ]
+      ],
       "p": {
         "lat": 42.221170087,
         "lon": -8.763656977,
@@ -11240,7 +14031,14 @@
       }
     },
     "00990": {
-      "e": [],
+      "e": [
+        [
+          47,
+          "XESTOSO por HOSPITAL",
+          "15C",
+          14490
+        ]
+      ],
       "p": {
         "lat": 42.222451366,
         "lon": -8.769134894,
