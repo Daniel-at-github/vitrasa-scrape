@@ -3,13 +3,13 @@
   "format_version": 1,
   "meta": {
     "counts": {
-      "estimaciones": 168,
+      "estimaciones": 155,
       "failed": 0,
-      "ok": 1002,
-      "requested": 1002,
+      "ok": 1019,
+      "requested": 1019,
       "skipped_no_realtime_id": 78,
-      "skipped_no_scheduled_service": 75,
-      "stops_with_estimations": 76
+      "skipped_no_scheduled_service": 58,
+      "stops_with_estimations": 78
     },
     "description": "Vitrasa realtime snapshot: next-arrival estimations for every queried stop. Git-scraped: one commit per run.",
     "encoding": "ISO-8859-1",
@@ -176,28 +176,28 @@
     "001150": {
       "e": [
         [
-          14,
+          3,
+          "P. AMERICA - URZAIZ - G.ESPINO",
+          "N4",
+          831
+        ],
+        [
+          4,
           "PRAZA AMÉRICA",
           "C1",
-          3826
+          1237
         ],
         [
-          30,
+          15,
           "Praza de América, 1",
           "C1",
-          4950
+          2039
         ],
         [
-          54,
+          53,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          7189
-        ],
-        [
-          62,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          14998
+          13401
         ]
       ],
       "p": {
@@ -300,16 +300,16 @@
     "001290": {
       "e": [
         [
-          15,
+          9,
           "Rúa das Teixugueiras, 38",
           "N4",
-          5207
+          3459
         ],
         [
-          68,
+          48,
           "Rúa das Teixugueiras, 38",
           "N4",
-          19054
+          12804
         ]
       ],
       "p": {
@@ -331,16 +331,16 @@
     "001300": {
       "e": [
         [
-          16,
+          10,
           "Rúa das Teixugueiras, 38",
           "N4",
-          5663
+          3917
         ],
         [
-          69,
+          50,
           "Rúa das Teixugueiras, 38",
           "N4",
-          19508
+          13258
         ]
       ],
       "p": {
@@ -353,16 +353,10 @@
     "001310": {
       "e": [
         [
-          38,
+          39,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          2943
-        ],
-        [
-          46,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          10586
+          9138
         ]
       ],
       "p": {
@@ -573,16 +567,10 @@
     "0014123": {
       "e": [
         [
-          35,
+          36,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          2095
-        ],
-        [
-          44,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          9802
+          7766
         ]
       ],
       "p": {
@@ -676,10 +664,16 @@
     "0014135": {
       "e": [
         [
-          6,
+          13,
           "PRAZA AMÉRICA",
           "C1",
-          750
+          3039
+        ],
+        [
+          25,
+          "Praza de América, 1",
+          "C1",
+          4391
         ]
       ],
       "p": {
@@ -728,16 +722,16 @@
     "0014140": {
       "e": [
         [
-          37,
+          16,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          9969
+          3806
         ],
         [
-          78,
+          68,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          18373
+          16265
         ]
       ],
       "p": {
@@ -894,16 +888,16 @@
     "0014169": {
       "e": [
         [
-          5,
+          21,
           "PRAZA AMÉRICA",
           "C1",
-          1173
+          4712
         ],
         [
-          11,
-          "PRAZA AMÉRICA",
+          32,
+          "Praza de América, 1",
           "C1",
-          1971
+          5295
         ]
       ],
       "p": {
@@ -934,28 +928,22 @@
     "0014173": {
       "e": [
         [
-          12,
+          1,
           "PRAZA AMÉRICA",
           "C1",
-          3115
+          306
         ],
         [
-          20,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          6054
-        ],
-        [
-          26,
+          12,
           "Praza de América, 1",
           "C1",
-          3948
+          1622
         ],
         [
-          60,
+          51,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          14535
+          12433
         ]
       ],
       "p": {
@@ -1013,16 +1001,16 @@
     "0014180": {
       "e": [
         [
-          39,
+          18,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          10685
+          4509
         ],
         [
-          80,
+          70,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          19093
+          16988
         ]
       ],
       "p": {
@@ -1341,16 +1329,16 @@
     "0014223": {
       "e": [
         [
-          4,
+          38,
           "Rúa das Teixugueiras, 38",
           "N4",
-          1390
+          8719
         ],
         [
-          54,
+          88,
           "Rúa das Teixugueiras, 38",
           "N4",
-          14657
+          20967
         ]
       ],
       "p": {
@@ -1363,16 +1351,16 @@
     "0014224": {
       "e": [
         [
-          4,
+          38,
           "Rúa das Teixugueiras, 38",
           "N4",
-          1709
+          8801
         ],
         [
-          55,
+          89,
           "Rúa das Teixugueiras, 38",
           "N4",
-          14977
+          21269
         ]
       ],
       "p": {
@@ -1385,16 +1373,16 @@
     "0014225": {
       "e": [
         [
-          5,
+          39,
           "Rúa das Teixugueiras, 38",
           "N4",
-          1994
+          9113
         ],
         [
-          56,
+          91,
           "Rúa das Teixugueiras, 38",
           "N4",
-          15268
+          21584
         ]
       ],
       "p": {
@@ -1407,16 +1395,16 @@
     "0014226": {
       "e": [
         [
-          5,
+          0,
           "Rúa das Teixugueiras, 38",
           "N4",
-          2238
+          53
         ],
         [
-          56,
+          39,
           "Rúa das Teixugueiras, 38",
           "N4",
-          15510
+          9358
         ]
       ],
       "p": {
@@ -1429,16 +1417,16 @@
     "0014227": {
       "e": [
         [
-          6,
+          1,
           "Rúa das Teixugueiras, 38",
           "N4",
-          2570
+          381
         ],
         [
-          57,
+          40,
           "Rúa das Teixugueiras, 38",
           "N4",
-          15838
+          9682
         ]
       ],
       "p": {
@@ -1658,28 +1646,28 @@
     "0014264": {
       "e": [
         [
-          18,
+          7,
           "PRAZA AMÉRICA",
           "C1",
-          4855
+          2483
         ],
         [
-          26,
+          7,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          7739
+          1899
         ],
         [
-          33,
+          19,
           "Praza de América, 1",
           "C1",
-          5603
+          3330
         ],
         [
-          67,
+          58,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          16188
+          14662
         ]
       ],
       "p": {
@@ -1851,15 +1839,6 @@
         "sv": 14296
       }
     },
-    "0014298": {
-      "e": [],
-      "p": {
-        "lat": 42.215865535,
-        "lon": -8.774911658,
-        "n": "Avda. de Samil (fronte 15)",
-        "sv": 14298
-      }
-    },
     "0014299": {
       "e": [],
       "p": {
@@ -1959,6 +1938,60 @@
         "sv": 14311
       }
     },
+    "0014314": {
+      "e": [],
+      "p": {
+        "lat": 42.227212568,
+        "lon": -8.720183032,
+        "n": "Rúa das Mantelas (cruce Avda. da Gran Vía)",
+        "sv": 14314
+      }
+    },
+    "0014315": {
+      "e": [],
+      "p": {
+        "lat": 42.22393338,
+        "lon": -8.716924148,
+        "n": "Rúa das Mantelas  92",
+        "sv": 14315
+      }
+    },
+    "0014317": {
+      "e": [],
+      "p": {
+        "lat": 42.222723933,
+        "lon": -8.719150283,
+        "n": "Rúa da Salgueira Entrada (Igrexa)",
+        "sv": 14317
+      }
+    },
+    "0014318": {
+      "e": [],
+      "p": {
+        "lat": 42.222591256,
+        "lon": -8.717753486,
+        "n": "Rúa da Salguera Entrada (fronte 5)",
+        "sv": 14318
+      }
+    },
+    "0014319": {
+      "e": [],
+      "p": {
+        "lat": 42.221002214,
+        "lon": -8.72027208,
+        "n": "Rúa das Coutadas (Fonte)",
+        "sv": 14319
+      }
+    },
+    "0014320": {
+      "e": [],
+      "p": {
+        "lat": 42.220799025,
+        "lon": -8.723345356,
+        "n": "Rúa do Miradoiro (Rotonda Centro Comercial)",
+        "sv": 14320
+      }
+    },
     "0014328": {
       "e": [],
       "p": {
@@ -1998,28 +2031,28 @@
     "0014333": {
       "e": [
         [
-          14,
+          3,
           "PRAZA AMÉRICA",
           "C1",
-          3753
+          1231
         ],
         [
-          22,
+          3,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          6742
+          775
         ],
         [
-          28,
+          15,
           "Praza de América, 1",
           "C1",
-          4776
+          2279
         ],
         [
-          63,
+          54,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          15206
+          13544
         ]
       ],
       "p": {
@@ -2050,10 +2083,10 @@
     "0014337": {
       "e": [
         [
-          41,
+          34,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8853
+          6925
         ]
       ],
       "p": {
@@ -2129,16 +2162,16 @@
     "0014358": {
       "e": [
         [
-          20,
+          13,
           "Rúa das Teixugueiras, 38",
           "N4",
-          7282
+          5028
         ],
         [
-          72,
+          53,
           "Rúa das Teixugueiras, 38",
           "N4",
-          20678
+          14490
         ]
       ],
       "p": {
@@ -2151,16 +2184,16 @@
     "0014359": {
       "e": [
         [
-          19,
+          11,
           "Rúa das Teixugueiras, 38",
           "N4",
-          6993
+          4554
         ],
         [
-          70,
+          51,
           "Rúa das Teixugueiras, 38",
           "N4",
-          20216
+          14032
         ]
       ],
       "p": {
@@ -2173,10 +2206,10 @@
     "0014360": {
       "e": [
         [
-          40,
+          32,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8222
+          6171
         ]
       ],
       "p": {
@@ -2189,10 +2222,10 @@
     "0014361": {
       "e": [
         [
-          40,
+          32,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8492
+          6334
         ]
       ],
       "p": {
@@ -2218,6 +2251,24 @@
         "lon": -8.671074371,
         "n": "Estrada das Prantas (fronte Cidade Deportiva)",
         "sv": 14364
+      }
+    },
+    "0014365": {
+      "e": [],
+      "p": {
+        "lat": 42.181650197,
+        "lon": -8.667515723,
+        "n": "Estrada das Prantas (Viveiros)",
+        "sv": 14365
+      }
+    },
+    "0014372": {
+      "e": [],
+      "p": {
+        "lat": 42.221887526,
+        "lon": -8.720011371,
+        "n": "Barrio da Salgueira  22",
+        "sv": 14372
       }
     },
     "0014376": {
@@ -2286,10 +2337,10 @@
     "0014388": {
       "e": [
         [
-          41,
+          33,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8714
+          6551
         ]
       ],
       "p": {
@@ -2302,16 +2353,16 @@
     "0014389": {
       "e": [
         [
-          21,
+          12,
           "Rúa das Teixugueiras, 38",
           "N4",
-          7409
+          4797
         ],
         [
-          71,
+          52,
           "Rúa das Teixugueiras, 38",
           "N4",
-          20454
+          14267
         ]
       ],
       "p": {
@@ -2456,6 +2507,15 @@
         "sv": 14409
       }
     },
+    "0014410": {
+      "e": [],
+      "p": {
+        "lat": 42.204639457,
+        "lon": -8.670329545,
+        "n": "Estrada das Prantas (cruce Avda. do Rebullón)",
+        "sv": 14410
+      }
+    },
     "0014411": {
       "e": [],
       "p": {
@@ -2537,6 +2597,15 @@
         "sv": 14421
       }
     },
+    "0014422": {
+      "e": [],
+      "p": {
+        "lat": 42.18695315,
+        "lon": -8.669514066,
+        "n": "Estrada das Prantas (Campo de Béisbol)",
+        "sv": 14422
+      }
+    },
     "0014425": {
       "e": [],
       "p": {
@@ -2585,10 +2654,10 @@
     "0014890": {
       "e": [
         [
-          40,
+          31,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8202
+          5951
         ]
       ],
       "p": {
@@ -2601,28 +2670,22 @@
     "0014892": {
       "e": [
         [
-          9,
-          "PRAZA AMÉRICA",
-          "C1",
-          1935
-        ],
-        [
-          15,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          4736
-        ],
-        [
-          23,
+          10,
           "Praza de América, 1",
           "C1",
-          2788
+          457
         ],
         [
-          56,
+          28,
+          "PRAZA AMÉRICA",
+          "C1",
+          5488
+        ],
+        [
+          46,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          13234
+          11608
         ]
       ],
       "p": {
@@ -2693,6 +2756,28 @@
         "lon": -8.732057664,
         "n": "Avda. de Castrelos  67",
         "sv": 1490
+      }
+    },
+    "0014900": {
+      "e": [
+        [
+          7,
+          "Rúa das Teixugueiras, 38",
+          "N4",
+          2692
+        ],
+        [
+          46,
+          "Rúa das Teixugueiras, 38",
+          "N4",
+          12146
+        ]
+      ],
+      "p": {
+        "lat": 42.217196117,
+        "lon": -8.743726669,
+        "n": "Rúa de Martín Echegaray  24",
+        "sv": 14900
       }
     },
     "0014901": {
@@ -3382,16 +3467,16 @@
     "0020024": {
       "e": [
         [
-          22,
+          13,
           "Rúa das Teixugueiras, 38",
           "N4",
-          7821
+          5215
         ],
         [
-          72,
+          53,
           "Rúa das Teixugueiras, 38",
           "N4",
-          20870
+          14684
         ]
       ],
       "p": {
@@ -3413,10 +3498,10 @@
     "0020026": {
       "e": [
         [
-          39,
+          32,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          7800
+          5976
         ]
       ],
       "p": {
@@ -3429,16 +3514,16 @@
     "0020027": {
       "e": [
         [
-          16,
+          8,
           "Rúa das Teixugueiras, 38",
           "N4",
-          5562
+          3294
         ],
         [
-          67,
+          48,
           "Rúa das Teixugueiras, 38",
           "N4",
-          18976
+          12800
         ]
       ],
       "p": {
@@ -3460,16 +3545,10 @@
     "0020044": {
       "e": [
         [
-          6,
+          40,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          2222
-        ],
-        [
-          48,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          11025
+          9089
         ]
       ],
       "p": {
@@ -3590,16 +3669,10 @@
     "0020061": {
       "e": [
         [
-          5,
+          38,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          1630
-        ],
-        [
-          46,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          10660
+          8583
         ]
       ],
       "p": {
@@ -3639,16 +3712,10 @@
     "0020075": {
       "e": [
         [
-          4,
+          38,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          1468
-        ],
-        [
-          46,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          10502
+          8427
         ]
       ],
       "p": {
@@ -3782,6 +3849,15 @@
         "lon": -8.711212761,
         "n": "Camiño da Miragaia  11-13",
         "sv": 20091
+      }
+    },
+    "0020094": {
+      "e": [],
+      "p": {
+        "lat": 42.22518736,
+        "lon": -8.717399288,
+        "n": "Rúa das Mantelas (fronte 63)",
+        "sv": 20094
       }
     },
     "0020095": {
@@ -4174,16 +4250,16 @@
     "002430": {
       "e": [
         [
-          5,
+          18,
           "PRAZA AMÉRICA",
           "C1",
-          1228
+          4376
         ],
         [
-          8,
-          "PRAZA AMÉRICA",
+          29,
+          "Praza de América, 1",
           "C1",
-          1692
+          5265
         ]
       ],
       "p": {
@@ -4196,16 +4272,16 @@
     "002440": {
       "e": [
         [
-          3,
+          16,
           "PRAZA AMÉRICA",
           "C1",
-          652
+          3752
         ],
         [
-          6,
-          "PRAZA AMÉRICA",
+          27,
+          "Praza de América, 1",
           "C1",
-          1089
+          4431
         ]
       ],
       "p": {
@@ -4218,16 +4294,16 @@
     "002450": {
       "e": [
         [
-          4,
+          16,
           "PRAZA AMÉRICA",
           "C1",
-          909
+          3982
         ],
         [
-          7,
-          "PRAZA AMÉRICA",
+          28,
+          "Praza de América, 1",
           "C1",
-          1354
+          4925
         ]
       ],
       "p": {
@@ -4753,16 +4829,16 @@
     "003240": {
       "e": [
         [
-          8,
+          2,
           "Rúa das Teixugueiras, 38",
           "N4",
-          3244
+          1127
         ],
         [
-          91,
+          42,
           "Rúa das Teixugueiras, 38",
           "N4",
-          17075
+          10506
         ]
       ],
       "p": {
@@ -4775,28 +4851,22 @@
     "003250": {
       "e": [
         [
-          10,
-          "PRAZA AMÉRICA",
-          "C1",
-          2055
-        ],
-        [
-          24,
+          8,
           "Praza de América, 1",
           "C1",
-          2805
+          189
+        ],
+        [
+          26,
+          "PRAZA AMÉRICA",
+          "C1",
+          5193
         ],
         [
           46,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          5217
-        ],
-        [
-          55,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          13031
+          10981
         ]
       ],
       "p": {
@@ -5355,6 +5425,15 @@
         "sv": 3830
       }
     },
+    "003840": {
+      "e": [],
+      "p": {
+        "lat": 42.181019011,
+        "lon": -8.696918009,
+        "n": "Rúa do Falcoído (cruce Camiño das Presas)",
+        "sv": 3840
+      }
+    },
     "003850": {
       "e": [],
       "p": {
@@ -5371,6 +5450,15 @@
         "lon": -8.692608608,
         "n": "Estrada Clara Campoamor (cruce Rúa do Falcoído)",
         "sv": 3860
+      }
+    },
+    "003870": {
+      "e": [],
+      "p": {
+        "lat": 42.182749988,
+        "lon": -8.699953254,
+        "n": "Rúa do Falcoído  13",
+        "sv": 3870
       }
     },
     "003880": {
@@ -5745,16 +5833,16 @@
     "00430": {
       "e": [
         [
-          0,
+          34,
           "Rúa das Teixugueiras, 38",
           "N4",
-          157
+          8250
         ],
         [
-          84,
+          83,
           "Rúa das Teixugueiras, 38",
           "N4",
-          14063
+          20184
         ]
       ],
       "p": {
@@ -5879,6 +5967,15 @@
         "lon": -8.670789023,
         "n": "Estrada das Prantas (Cidade Deportiva)",
         "sv": 4520
+      }
+    },
+    "004530": {
+      "e": [],
+      "p": {
+        "lat": 42.199681015,
+        "lon": -8.668860289,
+        "n": "Estrada das Prantas (fronte cruce Camiño do Pouso)",
+        "sv": 4530
       }
     },
     "004540": {
@@ -6325,16 +6422,10 @@
     "005060": {
       "e": [
         [
-          9,
+          41,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          3125
-        ],
-        [
-          50,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          11625
+          9392
         ]
       ],
       "p": {
@@ -6602,13 +6693,7 @@
           41,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          4057
-        ],
-        [
-          51,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          11839
+          10117
         ]
       ],
       "p": {
@@ -6621,16 +6706,16 @@
     "005410": {
       "e": [
         [
-          8,
+          3,
           "Rúa das Teixugueiras, 38",
           "N4",
-          3277
+          1460
         ],
         [
-          92,
+          42,
           "Rúa das Teixugueiras, 38",
           "N4",
-          17396
+          10823
         ]
       ],
       "p": {
@@ -6643,16 +6728,10 @@
     "005420": {
       "e": [
         [
-          13,
+          45,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          4217
-        ],
-        [
-          54,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          12692
+          10460
         ]
       ],
       "p": {
@@ -6665,16 +6744,16 @@
     "005430": {
       "e": [
         [
-          9,
+          3,
           "Rúa das Teixugueiras, 38",
           "N4",
-          3568
+          1645
         ],
         [
-          93,
+          43,
           "Rúa das Teixugueiras, 38",
           "N4",
-          17672
+          11098
         ]
       ],
       "p": {
@@ -6687,16 +6766,10 @@
     "005440": {
       "e": [
         [
-          11,
+          43,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          3845
-        ],
-        [
-          52,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          12332
+          10099
         ]
       ],
       "p": {
@@ -6709,16 +6782,16 @@
     "005450": {
       "e": [
         [
-          10,
+          4,
           "Rúa das Teixugueiras, 38",
           "N4",
-          3927
+          1929
         ],
         [
-          94,
+          44,
           "Rúa das Teixugueiras, 38",
           "N4",
-          17936
+          11361
         ]
       ],
       "p": {
@@ -6731,16 +6804,10 @@
     "005460": {
       "e": [
         [
-          11,
+          42,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          3582
-        ],
-        [
-          51,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          12074
+          9955
         ]
       ],
       "p": {
@@ -6753,16 +6820,16 @@
     "005470": {
       "e": [
         [
-          11,
+          5,
           "Rúa das Teixugueiras, 38",
           "N4",
-          4234
+          2114
         ],
         [
-          63,
+          45,
           "Rúa das Teixugueiras, 38",
           "N4",
-          17800
+          11590
         ]
       ],
       "p": {
@@ -6811,10 +6878,16 @@
     "005520": {
       "e": [
         [
-          83,
+          30,
           "Rúa das Teixugueiras, 38",
           "N4",
-          13649
+          7074
+        ],
+        [
+          81,
+          "Rúa das Teixugueiras, 38",
+          "N4",
+          19843
         ]
       ],
       "p": {
@@ -6899,10 +6972,16 @@
     "005610": {
       "e": [
         [
-          7,
+          11,
           "PRAZA AMÉRICA",
           "C1",
-          442
+          2862
+        ],
+        [
+          22,
+          "Praza de América, 1",
+          "C1",
+          3710
         ]
       ],
       "p": {
@@ -6960,16 +7039,16 @@
     "005670": {
       "e": [
         [
-          2,
+          13,
           "PRAZA AMÉRICA",
           "C1",
-          246
+          3143
         ],
         [
-          9,
-          "PRAZA AMÉRICA",
+          24,
+          "Praza de América, 1",
           "C1",
-          729
+          4096
         ]
       ],
       "p": {
@@ -7054,16 +7133,16 @@
     "005740": {
       "e": [
         [
-          73,
+          20,
           "Rúa das Teixugueiras, 38",
           "N4",
-          11715
+          5096
         ],
         [
-          82,
+          71,
           "Rúa das Teixugueiras, 38",
           "N4",
-          19630
+          17858
         ]
       ],
       "p": {
@@ -7076,16 +7155,16 @@
     "005750": {
       "e": [
         [
-          73,
+          20,
           "Rúa das Teixugueiras, 38",
           "N4",
-          11475
+          4858
         ],
         [
-          81,
+          70,
           "Rúa das Teixugueiras, 38",
           "N4",
-          19390
+          17621
         ]
       ],
       "p": {
@@ -7143,16 +7222,16 @@
     "005810": {
       "e": [
         [
-          66,
+          15,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          9849
+          3365
         ],
         [
-          76,
+          65,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          17658
+          15911
         ]
       ],
       "p": {
@@ -7165,16 +7244,16 @@
     "005820": {
       "e": [
         [
-          36,
+          16,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          9439
+          3465
         ],
         [
-          76,
+          66,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          17824
+          16006
         ]
       ],
       "p": {
@@ -7400,6 +7479,15 @@
         "sv": 6060
       }
     },
+    "006070": {
+      "e": [],
+      "p": {
+        "lat": 42.199197066,
+        "lon": -8.736588816,
+        "n": "Rúa de Manuel Cominges  15",
+        "sv": 6070
+      }
+    },
     "006080": {
       "e": [],
       "p": {
@@ -7407,6 +7495,15 @@
         "lon": -8.732267294,
         "n": "Rúa de Manuel Cominges  64",
         "sv": 6080
+      }
+    },
+    "006090": {
+      "e": [],
+      "p": {
+        "lat": 42.197626151,
+        "lon": -8.732546841,
+        "n": "Rúa de Manuel Cominges  77",
+        "sv": 6090
       }
     },
     "006100": {
@@ -7472,6 +7569,28 @@
         "sv": 6180
       }
     },
+    "006187": {
+      "e": [
+        [
+          6,
+          "Rúa das Teixugueiras, 38",
+          "N4",
+          2670
+        ],
+        [
+          46,
+          "Rúa das Teixugueiras, 38",
+          "N4",
+          12054
+        ]
+      ],
+      "p": {
+        "lat": 42.215244712,
+        "lon": -8.74244225,
+        "n": "Rúa de Martín Echegaray (Parque)",
+        "sv": 6187
+      }
+    },
     "00620": {
       "e": [],
       "p": {
@@ -7493,16 +7612,16 @@
     "006210": {
       "e": [
         [
-          37,
+          16,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          9957
+          3767
         ],
         [
-          78,
+          67,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          18348
+          16522
         ]
       ],
       "p": {
@@ -7542,16 +7661,16 @@
     "006250": {
       "e": [
         [
-          38,
+          17,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          10351
+          4155
         ],
         [
-          79,
+          68,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          18743
+          16913
         ]
       ],
       "p": {
@@ -7600,16 +7719,16 @@
     "006300": {
       "e": [
         [
-          2,
+          36,
           "Rúa das Teixugueiras, 38",
           "N4",
-          834
+          8333
         ],
         [
-          54,
+          87,
           "Rúa das Teixugueiras, 38",
           "N4",
-          14224
+          20379
         ]
       ],
       "p": {
@@ -7748,16 +7867,16 @@
     "006530": {
       "e": [
         [
-          5,
+          19,
           "PRAZA AMÉRICA",
           "C1",
-          1237
+          4479
         ],
         [
-          11,
-          "PRAZA AMÉRICA",
+          30,
+          "Praza de América, 1",
           "C1",
-          1904
+          5489
         ]
       ],
       "p": {
@@ -7968,16 +8087,16 @@
     "006860": {
       "e": [
         [
-          1,
+          34,
           "Rúa das Teixugueiras, 38",
           "N4",
-          339
+          7604
         ],
         [
-          53,
+          84,
           "Rúa das Teixugueiras, 38",
           "N4",
-          13869
+          20259
         ]
       ],
       "p": {
@@ -7990,16 +8109,10 @@
     "006880": {
       "e": [
         [
-          4,
+          37,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          1347
-        ],
-        [
-          45,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          10126
+          7900
         ]
       ],
       "p": {
@@ -8040,27 +8153,21 @@
       "e": [
         [
           7,
-          "PRAZA AMÉRICA",
-          "C1",
-          1579
-        ],
-        [
-          13,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          3965
-        ],
-        [
-          22,
           "Praza de América, 1",
           "C1",
-          2244
+          0
         ],
         [
-          54,
+          25,
+          "PRAZA AMÉRICA",
+          "C1",
+          4854
+        ],
+        [
+          45,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          12788
+          10673
         ]
       ],
       "p": {
@@ -8073,16 +8180,16 @@
     "006940": {
       "e": [
         [
-          8,
+          2,
           "Rúa das Teixugueiras, 38",
           "N4",
-          3215
+          1166
         ],
         [
-          91,
+          42,
           "Rúa das Teixugueiras, 38",
           "N4",
-          17264
+          10689
         ]
       ],
       "p": {
@@ -8122,28 +8229,22 @@
     "006970": {
       "e": [
         [
-          10,
-          "PRAZA AMÉRICA",
-          "C1",
-          2228
-        ],
-        [
-          25,
+          9,
           "Praza de América, 1",
           "C1",
-          2889
+          363
+        ],
+        [
+          27,
+          "PRAZA AMÉRICA",
+          "C1",
+          5393
         ],
         [
           46,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          5393
-        ],
-        [
-          56,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          13208
+          11441
         ]
       ],
       "p": {
@@ -8192,16 +8293,16 @@
     "007000": {
       "e": [
         [
-          32,
+          12,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8700
+          2505
         ],
         [
-          73,
+          62,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          17098
+          15280
         ]
       ],
       "p": {
@@ -8214,16 +8315,16 @@
     "007030": {
       "e": [
         [
-          11,
+          5,
           "Rúa das Teixugueiras, 38",
           "N4",
-          4309
+          2191
         ],
         [
-          63,
+          45,
           "Rúa das Teixugueiras, 38",
           "N4",
-          17885
+          11684
         ]
       ],
       "p": {
@@ -9398,27 +9499,15 @@
       "e": [
         [
           11,
-          "PRAZA AMÉRICA",
-          "C1",
-          2668
-        ],
-        [
-          18,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          5571
-        ],
-        [
-          25,
           "Praza de América, 1",
           "C1",
-          3680
+          1205
         ],
         [
-          59,
+          49,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          14048
+          11933
         ]
       ],
       "p": {
@@ -9432,27 +9521,21 @@
       "e": [
         [
           10,
-          "PRAZA AMÉRICA",
-          "C1",
-          2233
-        ],
-        [
-          16,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          5085
-        ],
-        [
-          24,
           "Praza de América, 1",
           "C1",
-          3072
+          755
         ],
         [
-          57,
+          28,
+          "PRAZA AMÉRICA",
+          "C1",
+          5519
+        ],
+        [
+          47,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          13568
+          11455
         ]
       ],
       "p": {
@@ -9465,28 +9548,22 @@
     "008470": {
       "e": [
         [
-          11,
+          0,
           "PRAZA AMÉRICA",
           "C1",
-          2936
+          100
         ],
         [
-          19,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          5870
-        ],
-        [
-          26,
+          12,
           "Praza de América, 1",
           "C1",
-          3815
+          1427
         ],
         [
-          60,
+          50,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          14344
+          12125
         ]
       ],
       "p": {
@@ -9499,28 +9576,22 @@
     "008480": {
       "e": [
         [
-          10,
-          "PRAZA AMÉRICA",
-          "C1",
-          2471
-        ],
-        [
-          17,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          5349
-        ],
-        [
-          25,
+          11,
           "Praza de América, 1",
           "C1",
-          3367
+          1044
         ],
         [
-          58,
+          29,
+          "PRAZA AMÉRICA",
+          "C1",
+          5650
+        ],
+        [
+          48,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          13829
+          11717
         ]
       ],
       "p": {
@@ -9659,16 +9730,16 @@
     "008610": {
       "e": [
         [
+          15,
+          "P. AMERICA - URZAIZ - G.ESPINO",
+          "N4",
+          3150
+        ],
+        [
           65,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          9632
-        ],
-        [
-          75,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          17435
+          15691
         ]
       ],
       "p": {
@@ -9690,16 +9761,16 @@
     "008630": {
       "e": [
         [
+          27,
+          "Rúa das Teixugueiras, 38",
+          "N4",
+          5827
+        ],
+        [
           77,
           "Rúa das Teixugueiras, 38",
           "N4",
-          12425
-        ],
-        [
-          86,
-          "Rúa das Teixugueiras, 38",
-          "N4",
-          20330
+          18478
         ]
       ],
       "p": {
@@ -9784,16 +9855,16 @@
     "008750": {
       "e": [
         [
+          28,
+          "Rúa das Teixugueiras, 38",
+          "N4",
+          6371
+        ],
+        [
           79,
           "Rúa das Teixugueiras, 38",
           "N4",
-          12968
-        ],
-        [
-          88,
-          "Rúa das Teixugueiras, 38",
-          "N4",
-          20884
+          19140
         ]
       ],
       "p": {
@@ -9806,16 +9877,16 @@
     "008770": {
       "e": [
         [
+          29,
+          "Rúa das Teixugueiras, 38",
+          "N4",
+          6761
+        ],
+        [
           80,
           "Rúa das Teixugueiras, 38",
           "N4",
-          13425
-        ],
-        [
-          89,
-          "Rúa das Teixugueiras, 38",
-          "N4",
-          21159
+          19528
         ]
       ],
       "p": {
@@ -9837,22 +9908,28 @@
     "008820": {
       "e": [
         [
-          23,
+          8,
+          "P. AMERICA - URZAIZ - G.ESPINO",
+          "N4",
+          1999
+        ],
+        [
+          9,
           "PRAZA AMÉRICA",
           "C1",
-          5423
+          2478
         ],
         [
-          29,
-          "P. AMERICA - URZAIZ - G.ESPINO",
-          "N4",
-          8151
+          21,
+          "Praza de América, 1",
+          "C1",
+          3451
         ],
         [
-          69,
+          59,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          16548
+          14759
         ]
       ],
       "p": {
@@ -9865,16 +9942,16 @@
     "008840": {
       "e": [
         [
-          30,
+          9,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          8245
+          2071
         ],
         [
-          70,
+          60,
           "P. AMERICA - URZAIZ - G.ESPINO",
           "N4",
-          16665
+          14842
         ]
       ],
       "p": {
@@ -9887,16 +9964,16 @@
     "008850": {
       "e": [
         [
-          46,
+          26,
           "Rúa das Teixugueiras, 38",
           "N4",
-          12060
+          5901
         ],
         [
-          87,
+          77,
           "Rúa das Teixugueiras, 38",
           "N4",
-          20571
+          18658
         ]
       ],
       "p": {
